@@ -1,4 +1,93 @@
 [{
+		"run_id":	"z1e194wy",
+		"verified_epoch":	1795936002,
+		"verified_iso":	"2026-11-29T07:06:42Z",
+		"game":	"Peggle Nights",
+		"game_cover":	"https://www.speedrun.com/static/game/pd07z36e/cover.png?v=e0911fa",
+		"category":	"Individual Masters",
+		"level":	"",
+		"subcats":	"Masters: Claude Lobster",
+		"primary_t":	3521,
+		"players":	"WhaleEleven",
+		"players_data":	[{
+				"name":	"WhaleEleven",
+				"weblink":	"https://www.speedrun.com/users/WhaleEleven",
+				"image":	"https://www.speedrun.com/static/user/xym2gdzx/image.png?v=ebfef92"
+			}],
+		"weblink":	"https://www.speedrun.com/pegglen/runs/z1e194wy"
+	}, {
+		"run_id":	"y2oqwdwm",
+		"verified_epoch":	1795935509,
+		"verified_iso":	"2026-11-29T06:58:29Z",
+		"game":	"Nullscape",
+		"game_cover":	"https://www.speedrun.com/static/game/9d3779e6/cover.png?v=1a1781b",
+		"category":	"Level 12",
+		"level":	"",
+		"subcats":	"Difficulty: Casual, Lobby Size: Duo, Version: Dɘlusional Descens¡on",
+		"primary_t":	769.7,
+		"players":	"Thekat411, onemoreperson5",
+		"players_data":	[{
+				"name":	"Thekat411",
+				"weblink":	"https://www.speedrun.com/users/Thekat411",
+				"image":	"https://www.speedrun.com/static/user/8gy5om18/image.png?v=f2b19ee"
+			}, {
+				"name":	"onemoreperson5",
+				"weblink":	"https://www.speedrun.com/users/onemoreperson5",
+				"image":	"https://www.speedrun.com/static/user/xknmr49x/image.png?v=449c8ab"
+			}],
+		"weblink":	"https://www.speedrun.com/nullscape/runs/y2oqwdwm"
+	}, {
+		"run_id":	"zx14q1ky",
+		"verified_epoch":	1795935471,
+		"verified_iso":	"2026-11-29T06:57:51Z",
+		"game":	"Animal Hospital",
+		"game_cover":	"https://www.speedrun.com/static/game/m1z339xd/cover.png?v=7f7c3fc",
+		"category":	"10th shift",
+		"level":	"",
+		"subcats":	"Players: Solo, classes: Classes, Version: Lore Expansion Update",
+		"primary_t":	1830.833,
+		"players":	"Canalha",
+		"players_data":	[{
+				"name":	"Canalha",
+				"weblink":	"https://www.speedrun.com/users/Canalha",
+				"image":	"https://www.speedrun.com/static/user/8lppw7rj/image.png?v=b98134a"
+			}],
+		"weblink":	"https://www.speedrun.com/Animal_Hospital/runs/zx14q1ky"
+	}, {
+		"run_id":	"yl84evrz",
+		"verified_epoch":	1795935148,
+		"verified_iso":	"2026-11-29T06:52:28Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=e60b5bf",
+		"category":	"ve1.4",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: v1.9, Seed System: Set Seed, Sub-category: Any% Glitchless, Difficulty: No Granny, Grandpa: No Grandpa, Difficulty (No Granny): Easy",
+		"primary_t":	14,
+		"players":	"wrsus",
+		"players_data":	[{
+				"name":	"wrsus",
+				"weblink":	"https://www.speedrun.com/users/wrsus",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/yl84evrz"
+	}, {
+		"run_id":	"m7kpow0z",
+		"verified_epoch":	1795934726,
+		"verified_iso":	"2026-11-29T06:45:26Z",
+		"game":	"Minecraft Hielke Maps",
+		"game_cover":	"https://www.speedrun.com/static/game/pd0wpq21/cover.png?v=8c1390f",
+		"category":	"Any% Glitchless",
+		"level":	"Parkour Egg",
+		"subcats":	"Edition (Any% Glitchless): Java, Version: 26.2+",
+		"primary_t":	639,
+		"players":	"McChallengerNr1",
+		"players_data":	[{
+				"name":	"McChallengerNr1",
+				"weblink":	"https://www.speedrun.com/users/McChallengerNr1",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/mcm_hielke_maps/runs/m7kpow0z"
+	}, {
 		"run_id":	"zql3dqry",
 		"verified_epoch":	1795934290,
 		"verified_iso":	"2026-11-29T06:38:10Z",
@@ -19008,259 +19097,4 @@
 				"image":	""
 			}],
 		"weblink":	"https://www.speedrun.com/Boltgun_II/runs/meq8kx0m"
-	}, {
-		"run_id":	"zpjqejxz",
-		"verified_epoch":	1795849759,
-		"verified_iso":	"2026-11-28T07:09:19Z",
-		"game":	"Warhammer 40,000: Boltgun II",
-		"game_cover":	"https://www.speedrun.com/static/game/yd47r2kd/cover.png?v=79eb4b0",
-		"category":	"Major Glitches",
-		"level":	"2-5 Dilapidated Prison",
-		"subcats":	"Input: KBAM, Character: Malum Caedo, Challenge: Any%, Difficulty: Low",
-		"primary_t":	14.1,
-		"players":	"Lunatic1337",
-		"players_data":	[{
-				"name":	"Lunatic1337",
-				"weblink":	"https://www.speedrun.com/users/Lunatic1337",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Boltgun_II/runs/zpjqejxz"
-	}, {
-		"run_id":	"mk69vg1z",
-		"verified_epoch":	1795849755,
-		"verified_iso":	"2026-11-28T07:09:15Z",
-		"game":	"Star Wars: Republic Commando",
-		"game_cover":	"https://www.speedrun.com/static/game/76r9lv68/cover.png?v=07e9b24",
-		"category":	"Assault Ship",
-		"level":	"",
-		"subcats":	"Difficulty RAS: Easy%",
-		"primary_t":	1917,
-		"players":	"kram1138",
-		"players_data":	[{
-				"name":	"kram1138",
-				"weblink":	"https://www.speedrun.com/users/kram1138",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/swrc/runs/mk69vg1z"
-	}, {
-		"run_id":	"zg05x3nm",
-		"verified_epoch":	1795849575,
-		"verified_iso":	"2026-11-28T07:06:15Z",
-		"game":	"Warhammer 40,000: Boltgun II",
-		"game_cover":	"https://www.speedrun.com/static/game/yd47r2kd/cover.png?v=79eb4b0",
-		"category":	"Restricted",
-		"level":	"4-1 Crushing Heresy",
-		"subcats":	"Input: KBAM, Character: Nyra Veyrath, Challenge: Any%, Difficulty: Low",
-		"primary_t":	63.667,
-		"players":	"Lunatic1337",
-		"players_data":	[{
-				"name":	"Lunatic1337",
-				"weblink":	"https://www.speedrun.com/users/Lunatic1337",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Boltgun_II/runs/zg05x3nm"
-	}, {
-		"run_id":	"mknn1xxm",
-		"verified_epoch":	1795849485,
-		"verified_iso":	"2026-11-28T07:04:45Z",
-		"game":	"Warhammer 40,000: Boltgun II",
-		"game_cover":	"https://www.speedrun.com/static/game/yd47r2kd/cover.png?v=79eb4b0",
-		"category":	"NMG",
-		"level":	"3-2A Breaking the Ice",
-		"subcats":	"Input: KBAM, Character: Nyra Veyrath, Challenge: Any%, Difficulty: Low",
-		"primary_t":	143.817,
-		"players":	"Lunatic1337",
-		"players_data":	[{
-				"name":	"Lunatic1337",
-				"weblink":	"https://www.speedrun.com/users/Lunatic1337",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Boltgun_II/runs/mknn1xxm"
-	}, {
-		"run_id":	"znn4qnlz",
-		"verified_epoch":	1795849423,
-		"verified_iso":	"2026-11-28T07:03:43Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=e60b5bf",
-		"category":	"ve1.8",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: v1.9, Seed System: Preset, Sub-category: Any% Glitchless, Difficulty: Easy, Grandpa: No Grandpa, Ending: Door Ending",
-		"primary_t":	73.1,
-		"players":	"Giovapro7YT",
-		"players_data":	[{
-				"name":	"Giovapro7YT",
-				"weblink":	"https://www.speedrun.com/users/Giovapro7YT",
-				"image":	"https://www.speedrun.com/static/user/jpywvz2j/image.png?v=582d6db"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/znn4qnlz"
-	}, {
-		"run_id":	"yoggle0m",
-		"verified_epoch":	1795849389,
-		"verified_iso":	"2026-11-28T07:03:09Z",
-		"game":	"Warhammer 40,000: Boltgun II",
-		"game_cover":	"https://www.speedrun.com/static/game/yd47r2kd/cover.png?v=79eb4b0",
-		"category":	"Glitchless",
-		"level":	"2-3A Festering Bog",
-		"subcats":	"Input: KBAM, Character: Malum Caedo, Challenge: Any%, Difficulty: Low",
-		"primary_t":	32.217,
-		"players":	"Lunatic1337",
-		"players_data":	[{
-				"name":	"Lunatic1337",
-				"weblink":	"https://www.speedrun.com/users/Lunatic1337",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Boltgun_II/runs/yoggle0m"
-	}, {
-		"run_id":	"yog478jm",
-		"verified_epoch":	1795849360,
-		"verified_iso":	"2026-11-28T07:02:40Z",
-		"game":	"Sound Shapes",
-		"game_cover":	"https://www.speedrun.com/static/game/m1m0k462/cover.png?v=0dd26a4",
-		"category":	"Single Album",
-		"level":	"",
-		"subcats":	"Album: CORPOREAL, 100%: 100%",
-		"primary_t":	583.54,
-		"players":	"CaramelT",
-		"players_data":	[{
-				"name":	"CaramelT",
-				"weblink":	"https://www.speedrun.com/users/CaramelT",
-				"image":	"https://www.speedrun.com/static/user/jm6k0ez8/image.png?v=250730f"
-			}],
-		"weblink":	"https://www.speedrun.com/sound_shapes/runs/yog478jm"
-	}, {
-		"run_id":	"z0ge66ey",
-		"verified_epoch":	1795849347,
-		"verified_iso":	"2026-11-28T07:02:27Z",
-		"game":	"Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island",
-		"game_cover":	"https://www.speedrun.com/static/game/ldewknxd/cover.png?v=b3e7c8d",
-		"category":	"Dungeons +",
-		"level":	"",
-		"subcats":	"Game Version: 2.2.3 (2025/1/28～), Language: Japanese, Turbo: no, Dungeons + (フロア拡張追加ありダンジョン): Training Path of Hiding (やりすごしの修験道), Floor: Expanded, Character: Shiren (シレン)",
-		"primary_t":	4388,
-		"players":	"aiRia_jp",
-		"players_data":	[{
-				"name":	"aiRia_jp",
-				"weblink":	"https://www.speedrun.com/users/aiRia_jp",
-				"image":	"https://www.speedrun.com/static/user/8lk00d2x/image.png?v=81f4746"
-			}],
-		"weblink":	"https://www.speedrun.com/shiren6/runs/z0ge66ey"
-	}, {
-		"run_id":	"z0g3924y",
-		"verified_epoch":	1795849336,
-		"verified_iso":	"2026-11-28T07:02:16Z",
-		"game":	"Diablo II: Resurrected",
-		"game_cover":	"https://www.speedrun.com/static/game/76r3jnq6/cover.png?v=f3ab58d",
-		"category":	"Any% Baal",
-		"level":	"",
-		"subcats":	"Difficulty: Normal, Core: HC, Players: PX, Class: Druid, Patch: 2.4+",
-		"primary_t":	4054,
-		"players":	"BeerWins_Qc",
-		"players_data":	[{
-				"name":	"BeerWins_Qc",
-				"weblink":	"https://www.speedrun.com/users/BeerWins_Qc",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/d2r/runs/z0g3924y"
-	}, {
-		"run_id":	"yw9p699m",
-		"verified_epoch":	1795849204,
-		"verified_iso":	"2026-11-28T07:00:04Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=e60b5bf",
-		"category":	"ve1.0",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: v1.9, Seed System: Set Seed, Difficulty: No Granny, Grandpa: No Grandpa, Difficulty (No Granny): Easy",
-		"primary_t":	17.533,
-		"players":	"Giovapro7YT",
-		"players_data":	[{
-				"name":	"Giovapro7YT",
-				"weblink":	"https://www.speedrun.com/users/Giovapro7YT",
-				"image":	"https://www.speedrun.com/static/user/jpywvz2j/image.png?v=582d6db"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/yw9p699m"
-	}, {
-		"run_id":	"yw9pkq3m",
-		"verified_epoch":	1795848723,
-		"verified_iso":	"2026-11-28T06:52:03Z",
-		"game":	"Eternal Towers of Hell",
-		"game_cover":	"https://www.speedrun.com/static/game/v1pozgp6/cover.png?v=7256bfa",
-		"category":	"Glitchless",
-		"level":	"Tower of Friendly Jumps",
-		"subcats":	"FPS: 165",
-		"primary_t":	163.13,
-		"players":	"Chanlanino",
-		"players_data":	[{
-				"name":	"Chanlanino",
-				"weblink":	"https://www.speedrun.com/users/Chanlanino",
-				"image":	"https://www.speedrun.com/static/user/xkow6e68/image.png?v=dc77997"
-			}],
-		"weblink":	"https://www.speedrun.com/etoh/runs/yw9pkq3m"
-	}, {
-		"run_id":	"m7kp7qez",
-		"verified_epoch":	1795848477,
-		"verified_iso":	"2026-11-28T06:47:57Z",
-		"game":	"Eternal Towers of Hell",
-		"game_cover":	"https://www.speedrun.com/static/game/v1pozgp6/cover.png?v=7256bfa",
-		"category":	"Glitchless",
-		"level":	"Tower of Broken Bricks",
-		"subcats":	"FPS: 165",
-		"primary_t":	345.87,
-		"players":	"Chanlanino",
-		"players_data":	[{
-				"name":	"Chanlanino",
-				"weblink":	"https://www.speedrun.com/users/Chanlanino",
-				"image":	"https://www.speedrun.com/static/user/xkow6e68/image.png?v=dc77997"
-			}],
-		"weblink":	"https://www.speedrun.com/etoh/runs/m7kp7qez"
-	}, {
-		"run_id":	"z0g3p2jy",
-		"verified_epoch":	1795848430,
-		"verified_iso":	"2026-11-28T06:47:10Z",
-		"game":	"Hitman WoA: Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/v1ponx76/cover.png?v=edccfbd",
-		"category":	"Sniper (ballistic)",
-		"level":	"Nightcall (Hawke's Bay)",
-		"subcats":	"Rating: SA/SO, Difficulty Variable: Pro, Server: Peacock",
-		"primary_t":	35.362,
-		"players":	"Yelmin223",
-		"players_data":	[{
-				"name":	"Yelmin223",
-				"weblink":	"https://www.speedrun.com/users/Yelmin223",
-				"image":	"https://www.speedrun.com/static/user/8wg3dqzx/image.png?v=d7f3cef"
-			}],
-		"weblink":	"https://www.speedrun.com/hitman_woa_extensions/runs/z0g3p2jy"
-	}, {
-		"run_id":	"yow2ro5z",
-		"verified_epoch":	1795848345,
-		"verified_iso":	"2026-11-28T06:45:45Z",
-		"game":	"Hitman WoA: Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/v1ponx76/cover.png?v=edccfbd",
-		"category":	"No Loadout",
-		"level":	"Nightcall (Hawke's Bay)",
-		"subcats":	"Rating: SA, Difficulty Variable: Pro, Server: Peacock",
-		"primary_t":	40.92,
-		"players":	"Yelmin223",
-		"players_data":	[{
-				"name":	"Yelmin223",
-				"weblink":	"https://www.speedrun.com/users/Yelmin223",
-				"image":	"https://www.speedrun.com/static/user/8wg3dqzx/image.png?v=d7f3cef"
-			}],
-		"weblink":	"https://www.speedrun.com/hitman_woa_extensions/runs/yow2ro5z"
-	}, {
-		"run_id":	"meq8j02m",
-		"verified_epoch":	1795848268,
-		"verified_iso":	"2026-11-28T06:44:28Z",
-		"game":	"Hitman WoA: Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/v1ponx76/cover.png?v=edccfbd",
-		"category":	"No Loadout",
-		"level":	"Nightcall (Hawke's Bay)",
-		"subcats":	"Rating: SA/SO, Difficulty Variable: Pro, Server: Peacock",
-		"primary_t":	40.92,
-		"players":	"Yelmin223",
-		"players_data":	[{
-				"name":	"Yelmin223",
-				"weblink":	"https://www.speedrun.com/users/Yelmin223",
-				"image":	"https://www.speedrun.com/static/user/8wg3dqzx/image.png?v=d7f3cef"
-			}],
-		"weblink":	"https://www.speedrun.com/hitman_woa_extensions/runs/meq8j02m"
 	}]
