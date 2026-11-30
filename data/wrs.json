@@ -1,4 +1,837 @@
 [{
+		"run_id":	"mrg83l7z",
+		"verified_epoch":	1796074522,
+		"verified_iso":	"2026-11-30T21:35:22Z",
+		"game":	"Parking Garage Rally Circuit",
+		"game_cover":	"https://www.speedrun.com/static/game/v1plegp6/cover.png?v=2e8bf4b",
+		"category":	"EU Tour All Tracks (One Car)",
+		"level":	"",
+		"subcats":	"Mode (All Tracks): Ultra Car",
+		"primary_t":	614.964,
+		"players":	"FrappeFGC",
+		"players_data":	[{
+				"name":	"FrappeFGC",
+				"weblink":	"https://www.speedrun.com/users/FrappeFGC",
+				"image":	"https://www.speedrun.com/static/user/xk65kr78/image.png?v=34842a3"
+			}],
+		"weblink":	"https://www.speedrun.com/PGRC/runs/mrg83l7z"
+	}, {
+		"run_id":	"yw9p9k9m",
+		"verified_epoch":	1796074489,
+		"verified_iso":	"2026-11-30T21:34:49Z",
+		"game":	"Red and Black's Adventure",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gwrkx1/cover.png?v=555813b",
+		"category":	"Level",
+		"level":	"Level 1",
+		"subcats":	"",
+		"primary_t":	27.616,
+		"players":	"RockieSpeedruns",
+		"players_data":	[{
+				"name":	"RockieSpeedruns",
+				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
+				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
+			}],
+		"weblink":	"https://www.speedrun.com/RnB/runs/yw9p9k9m"
+	}, {
+		"run_id":	"zpj0jlnz",
+		"verified_epoch":	1796074478,
+		"verified_iso":	"2026-11-30T21:34:38Z",
+		"game":	"Red and Black's Adventure",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gwrkx1/cover.png?v=555813b",
+		"category":	"Level",
+		"level":	"Level 4",
+		"subcats":	"",
+		"primary_t":	32.604,
+		"players":	"kittyluv",
+		"players_data":	[{
+				"name":	"kittyluv",
+				"weblink":	"https://www.speedrun.com/users/kittyluv",
+				"image":	"https://www.speedrun.com/static/user/8ezd7d78/image.png?v=bbfb265"
+			}],
+		"weblink":	"https://www.speedrun.com/RnB/runs/zpj0jlnz"
+	}, {
+		"run_id":	"yow2wk1z",
+		"verified_epoch":	1796074476,
+		"verified_iso":	"2026-11-30T21:34:36Z",
+		"game":	"Red and Black's Adventure",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gwrkx1/cover.png?v=555813b",
+		"category":	"Level",
+		"level":	"Level 2",
+		"subcats":	"",
+		"primary_t":	23.209,
+		"players":	"kittyluv",
+		"players_data":	[{
+				"name":	"kittyluv",
+				"weblink":	"https://www.speedrun.com/users/kittyluv",
+				"image":	"https://www.speedrun.com/static/user/8ezd7d78/image.png?v=bbfb265"
+			}],
+		"weblink":	"https://www.speedrun.com/RnB/runs/yow2wk1z"
+	}, {
+		"run_id":	"meq8qoqm",
+		"verified_epoch":	1796074473,
+		"verified_iso":	"2026-11-30T21:34:33Z",
+		"game":	"Red and Black's Adventure",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gwrkx1/cover.png?v=555813b",
+		"category":	"Level",
+		"level":	"Level 3",
+		"subcats":	"",
+		"primary_t":	28.43,
+		"players":	"kittyluv",
+		"players_data":	[{
+				"name":	"kittyluv",
+				"weblink":	"https://www.speedrun.com/users/kittyluv",
+				"image":	"https://www.speedrun.com/static/user/8ezd7d78/image.png?v=bbfb265"
+			}],
+		"weblink":	"https://www.speedrun.com/RnB/runs/meq8qoqm"
+	}, {
+		"run_id":	"yj040l7z",
+		"verified_epoch":	1796074471,
+		"verified_iso":	"2026-11-30T21:34:31Z",
+		"game":	"Red and Black's Adventure",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gwrkx1/cover.png?v=555813b",
+		"category":	"Level",
+		"level":	"Level 1",
+		"subcats":	"",
+		"primary_t":	28.153,
+		"players":	"kittyluv",
+		"players_data":	[{
+				"name":	"kittyluv",
+				"weblink":	"https://www.speedrun.com/users/kittyluv",
+				"image":	"https://www.speedrun.com/static/user/8ezd7d78/image.png?v=bbfb265"
+			}],
+		"weblink":	"https://www.speedrun.com/RnB/runs/yj040l7z"
+	}, {
+		"run_id":	"yw9p982m",
+		"verified_epoch":	1796074469,
+		"verified_iso":	"2026-11-30T21:34:29Z",
+		"game":	"Red and Black's Adventure",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gwrkx1/cover.png?v=555813b",
+		"category":	"All Levels",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	112.396,
+		"players":	"kittyluv",
+		"players_data":	[{
+				"name":	"kittyluv",
+				"weblink":	"https://www.speedrun.com/users/kittyluv",
+				"image":	"https://www.speedrun.com/static/user/8ezd7d78/image.png?v=bbfb265"
+			}],
+		"weblink":	"https://www.speedrun.com/RnB/runs/yw9p982m"
+	}, {
+		"run_id":	"zpj07wrz",
+		"verified_epoch":	1796074417,
+		"verified_iso":	"2026-11-30T21:33:37Z",
+		"game":	"Happy-HG Network",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7wpn67/cover.png?v=51161ec",
+		"category":	"Parkour",
+		"level":	"Volcano Parkour",
+		"subcats":	"Minecraft Version: 26.3+, Type: Any%",
+		"primary_t":	25.35,
+		"players":	"Stavab",
+		"players_data":	[{
+				"name":	"Stavab",
+				"weblink":	"https://www.speedrun.com/users/Stavab",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/hhgn/runs/zpj07wrz"
+	}, {
+		"run_id":	"m3poe66z",
+		"verified_epoch":	1796074394,
+		"verified_iso":	"2026-11-30T21:33:14Z",
+		"game":	"Poppy Playtime: Chapter 1",
+		"game_cover":	"https://www.speedrun.com/static/game/w6j7vpx6/cover.png?v=b416d7e",
+		"category":	"PC",
+		"level":	"Huggy Chase",
+		"subcats":	"Route: Unrestricted",
+		"primary_t":	96.216,
+		"players":	"Modergame",
+		"players_data":	[{
+				"name":	"Modergame",
+				"weblink":	"https://www.speedrun.com/users/Modergame",
+				"image":	"https://www.speedrun.com/static/user/8e507wd8/image.png?v=8370248"
+			}],
+		"weblink":	"https://www.speedrun.com/ppt_c1/runs/m3poe66z"
+	}, {
+		"run_id":	"mk69j73z",
+		"verified_epoch":	1796074359,
+		"verified_iso":	"2026-11-30T21:32:39Z",
+		"game":	"TANUKI: Pon's Summer",
+		"game_cover":	"https://www.speedrun.com/static/game/k6q998z1/cover.png?v=e68a9ed",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	11863,
+		"players":	"Bomi",
+		"players_data":	[{
+				"name":	"Bomi",
+				"weblink":	"https://www.speedrun.com/users/Bomi",
+				"image":	"https://www.speedrun.com/static/user/68wgvgvx/image.png?v=522faf0"
+			}],
+		"weblink":	"https://www.speedrun.com/TANUKI/runs/mk69j73z"
+	}, {
+		"run_id":	"zx14rnqy",
+		"verified_epoch":	1796074309,
+		"verified_iso":	"2026-11-30T21:31:49Z",
+		"game":	"Connect the Dots 3D",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2794e1/cover.png?v=368dc1a",
+		"category":	"Level",
+		"level":	"Classic Starter 54",
+		"subcats":	"",
+		"primary_t":	1.1,
+		"players":	"t300850",
+		"players_data":	[{
+				"name":	"t300850",
+				"weblink":	"https://www.speedrun.com/users/t300850",
+				"image":	"https://www.speedrun.com/static/user/jm3vm3y8/image.png?v=181173b"
+			}],
+		"weblink":	"https://www.speedrun.com/Connect_the_Dots_3D/runs/zx14rnqy"
+	}, {
+		"run_id":	"yd73xgwy",
+		"verified_epoch":	1796074306,
+		"verified_iso":	"2026-11-30T21:31:46Z",
+		"game":	"Connect the Dots 3D",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2794e1/cover.png?v=368dc1a",
+		"category":	"Level",
+		"level":	"Classic Starter 52",
+		"subcats":	"",
+		"primary_t":	1.15,
+		"players":	"t300850",
+		"players_data":	[{
+				"name":	"t300850",
+				"weblink":	"https://www.speedrun.com/users/t300850",
+				"image":	"https://www.speedrun.com/static/user/jm3vm3y8/image.png?v=181173b"
+			}],
+		"weblink":	"https://www.speedrun.com/Connect_the_Dots_3D/runs/yd73xgwy"
+	}, {
+		"run_id":	"zpj0eg8z",
+		"verified_epoch":	1796074303,
+		"verified_iso":	"2026-11-30T21:31:43Z",
+		"game":	"Connect the Dots 3D",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2794e1/cover.png?v=368dc1a",
+		"category":	"Level",
+		"level":	"Classic Starter 44",
+		"subcats":	"",
+		"primary_t":	0.883,
+		"players":	"t300850",
+		"players_data":	[{
+				"name":	"t300850",
+				"weblink":	"https://www.speedrun.com/users/t300850",
+				"image":	"https://www.speedrun.com/static/user/jm3vm3y8/image.png?v=181173b"
+			}],
+		"weblink":	"https://www.speedrun.com/Connect_the_Dots_3D/runs/zpj0eg8z"
+	}, {
+		"run_id":	"zg5702vy",
+		"verified_epoch":	1796074300,
+		"verified_iso":	"2026-11-30T21:31:40Z",
+		"game":	"Connect the Dots 3D",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2794e1/cover.png?v=368dc1a",
+		"category":	"Level",
+		"level":	"Classic Starter 39",
+		"subcats":	"",
+		"primary_t":	0.583,
+		"players":	"t300850",
+		"players_data":	[{
+				"name":	"t300850",
+				"weblink":	"https://www.speedrun.com/users/t300850",
+				"image":	"https://www.speedrun.com/static/user/jm3vm3y8/image.png?v=181173b"
+			}],
+		"weblink":	"https://www.speedrun.com/Connect_the_Dots_3D/runs/zg5702vy"
+	}, {
+		"run_id":	"y61pkxjm",
+		"verified_epoch":	1796074244,
+		"verified_iso":	"2026-11-30T21:30:44Z",
+		"game":	"Func Key",
+		"game_cover":	"https://www.speedrun.com/static/game/m1z3myxd/cover.png?v=937e54c",
+		"category":	"Week 24% Unseeded Blue Badge",
+		"level":	"",
+		"subcats":	"Game Version: 1.0.3",
+		"primary_t":	569,
+		"players":	"aardvak001",
+		"players_data":	[{
+				"name":	"aardvak001",
+				"weblink":	"https://www.speedrun.com/users/aardvak001",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Func_Key/runs/y61pkxjm"
+	}, {
+		"run_id":	"yj040egz",
+		"verified_epoch":	1796074012,
+		"verified_iso":	"2026-11-30T21:26:52Z",
+		"game":	"Poppy Playtime: Chapter 1",
+		"game_cover":	"https://www.speedrun.com/static/game/w6j7vpx6/cover.png?v=b416d7e",
+		"category":	"PC",
+		"level":	"Storage",
+		"subcats":	"Route: Unrestricted",
+		"primary_t":	23.949,
+		"players":	"Modergame",
+		"players_data":	[{
+				"name":	"Modergame",
+				"weblink":	"https://www.speedrun.com/users/Modergame",
+				"image":	"https://www.speedrun.com/static/user/8e507wd8/image.png?v=8370248"
+			}],
+		"weblink":	"https://www.speedrun.com/ppt_c1/runs/yj040egz"
+	}, {
+		"run_id":	"y8795dwz",
+		"verified_epoch":	1796074011,
+		"verified_iso":	"2026-11-30T21:26:51Z",
+		"game":	"Sky lands",
+		"game_cover":	"https://www.speedrun.com/static/game/o1yro9k6/cover.png?v=5654bc4",
+		"category":	"Stage",
+		"level":	"Stage 2",
+		"subcats":	"Extra: No Damage",
+		"primary_t":	22.7,
+		"players":	"drdrdrAxler",
+		"players_data":	[{
+				"name":	"drdrdrAxler",
+				"weblink":	"https://www.speedrun.com/users/drdrdrAxler",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Skylands/runs/y8795dwz"
+	}, {
+		"run_id":	"y2oqo69m",
+		"verified_epoch":	1796073988,
+		"verified_iso":	"2026-11-30T21:26:28Z",
+		"game":	"Neon White",
+		"game_cover":	"https://www.speedrun.com/static/game/pdv27nv6/cover.png?v=fcbf150",
+		"category":	"PC (Steam)",
+		"level":	"The Burn That Cures",
+		"subcats":	"The Burn That Cures: Ringer, Run Type: Normal",
+		"primary_t":	9.609,
+		"players":	"coooper",
+		"players_data":	[{
+				"name":	"coooper",
+				"weblink":	"https://www.speedrun.com/users/coooper",
+				"image":	"https://www.speedrun.com/static/user/8w3n1w3j/image.png?v=4070e41"
+			}],
+		"weblink":	"https://www.speedrun.com/neon_white/runs/y2oqo69m"
+	}, {
+		"run_id":	"m3poen6z",
+		"verified_epoch":	1796073963,
+		"verified_iso":	"2026-11-30T21:26:03Z",
+		"game":	"Sky lands",
+		"game_cover":	"https://www.speedrun.com/static/game/o1yro9k6/cover.png?v=5654bc4",
+		"category":	"Stage",
+		"level":	"Stage 1",
+		"subcats":	"Extra: No Damage",
+		"primary_t":	27.1,
+		"players":	"drdrdrAxler",
+		"players_data":	[{
+				"name":	"drdrdrAxler",
+				"weblink":	"https://www.speedrun.com/users/drdrdrAxler",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Skylands/runs/m3poen6z"
+	}, {
+		"run_id":	"z0g3kg9y",
+		"verified_epoch":	1796073914,
+		"verified_iso":	"2026-11-30T21:25:14Z",
+		"game":	"Spider-Man (2000)",
+		"game_cover":	"https://www.speedrun.com/static/game/y654y0de/cover.png?v=3f19828",
+		"category":	"100%",
+		"level":	"",
+		"subcats":	"Platform: PC, Version: Hardware",
+		"primary_t":	3606,
+		"players":	"Niloquì",
+		"players_data":	[{
+				"name":	"Niloquì",
+				"weblink":	"https://www.speedrun.com/users/Niloqui",
+				"image":	"https://www.speedrun.com/static/user/qj2m1vo8/image.png?v=bcacea2"
+			}],
+		"weblink":	"https://www.speedrun.com/sm2000/runs/z0g3kg9y"
+	}, {
+		"run_id":	"yj04qlnz",
+		"verified_epoch":	1796073910,
+		"verified_iso":	"2026-11-30T21:25:10Z",
+		"game":	"Spider-Man (2000)",
+		"game_cover":	"https://www.speedrun.com/static/game/y654y0de/cover.png?v=3f19828",
+		"category":	"All Comics",
+		"level":	"",
+		"subcats":	"Platform: PS, Version: Emulator",
+		"primary_t":	2025,
+		"players":	"Sotaleer",
+		"players_data":	[{
+				"name":	"Sotaleer",
+				"weblink":	"https://www.speedrun.com/users/Sotaleer",
+				"image":	"https://www.speedrun.com/static/user/8r3w4m38/image.png?v=60881f9"
+			}],
+		"weblink":	"https://www.speedrun.com/sm2000/runs/yj04qlnz"
+	}, {
+		"run_id":	"zx14qgqy",
+		"verified_epoch":	1796073904,
+		"verified_iso":	"2026-11-30T21:25:04Z",
+		"game":	"Spider-Man (2000)",
+		"game_cover":	"https://www.speedrun.com/static/game/y654y0de/cover.png?v=3f19828",
+		"category":	"Any% No Skips",
+		"level":	"",
+		"subcats":	"Platform: PS, Version: Emulator",
+		"primary_t":	1941,
+		"players":	"Sotaleer",
+		"players_data":	[{
+				"name":	"Sotaleer",
+				"weblink":	"https://www.speedrun.com/users/Sotaleer",
+				"image":	"https://www.speedrun.com/static/user/8r3w4m38/image.png?v=60881f9"
+			}],
+		"weblink":	"https://www.speedrun.com/sm2000/runs/zx14qgqy"
+	}, {
+		"run_id":	"m3pokp6z",
+		"verified_epoch":	1796073895,
+		"verified_iso":	"2026-11-30T21:24:55Z",
+		"game":	"Spider-Man (2000)",
+		"game_cover":	"https://www.speedrun.com/static/game/y654y0de/cover.png?v=3f19828",
+		"category":	"Any% (Easy)",
+		"level":	"",
+		"subcats":	"Platform: PC, Version: Hardware",
+		"primary_t":	1368,
+		"players":	"Niloquì",
+		"players_data":	[{
+				"name":	"Niloquì",
+				"weblink":	"https://www.speedrun.com/users/Niloqui",
+				"image":	"https://www.speedrun.com/static/user/qj2m1vo8/image.png?v=bcacea2"
+			}],
+		"weblink":	"https://www.speedrun.com/sm2000/runs/m3pokp6z"
+	}, {
+		"run_id":	"zx1404gy",
+		"verified_epoch":	1796073787,
+		"verified_iso":	"2026-11-30T21:23:07Z",
+		"game":	"Multiple LOTR Runs",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx20gg1/cover.png?v=4d42758",
+		"category":	"The Return of the Two Towers",
+		"level":	"",
+		"subcats":	"RoTT: NG+, Difficulty: Easy, Two Towers Console: PS2/Xbox, Return of the King Console: PC",
+		"primary_t":	6273,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/mlotrr/runs/zx1404gy"
+	}, {
+		"run_id":	"mk690qxz",
+		"verified_epoch":	1796073758,
+		"verified_iso":	"2026-11-30T21:22:38Z",
+		"game":	"Multiple LOTR Runs",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx20gg1/cover.png?v=4d42758",
+		"category":	"The Return of the Two Towers",
+		"level":	"",
+		"subcats":	"RoTT: NG+, Difficulty: Easy, Two Towers Console: PS2/Xbox, Return of the King Console: PC (No Cutscenes)",
+		"primary_t":	6266,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/mlotrr/runs/mk690qxz"
+	}, {
+		"run_id":	"z5q124dz",
+		"verified_epoch":	1796073734,
+		"verified_iso":	"2026-11-30T21:22:14Z",
+		"game":	"Multiple LOTR Runs",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx20gg1/cover.png?v=4d42758",
+		"category":	"The Return of the Two Towers",
+		"level":	"",
+		"subcats":	"RoTT: NG+, Difficulty: Easy, Two Towers Console: Gamecube, Return of the King Console: PC (No Cutscenes)",
+		"primary_t":	6329,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/mlotrr/runs/z5q124dz"
+	}, {
+		"run_id":	"m7kpw09z",
+		"verified_epoch":	1796073701,
+		"verified_iso":	"2026-11-30T21:21:41Z",
+		"game":	"Multiple LOTR Runs",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx20gg1/cover.png?v=4d42758",
+		"category":	"The Return of the Two Towers",
+		"level":	"",
+		"subcats":	"RoTT: NG+, Difficulty: Easy, Two Towers Console: Gamecube, Return of the King Console: PC",
+		"primary_t":	6390,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/mlotrr/runs/m7kpw09z"
+	}, {
+		"run_id":	"y9r224ky",
+		"verified_epoch":	1796073657,
+		"verified_iso":	"2026-11-30T21:20:57Z",
+		"game":	"The Lord of The Rings: The Return of The King Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/9d3r539d/cover.png?v=0fc98a0",
+		"category":	"Palantir of Sauron All Characters",
+		"level":	"",
+		"subcats":	"Console: Console, Player Count: Solo",
+		"primary_t":	14879,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/the_lord_of_the_rings_the_return_of_the_king_category_extensions/runs/y9r224ky"
+	}, {
+		"run_id":	"z1e3wrjy",
+		"verified_epoch":	1796073654,
+		"verified_iso":	"2026-11-30T21:20:54Z",
+		"game":	"The Lord of The Rings: The Return of The King Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/9d3r539d/cover.png?v=0fc98a0",
+		"category":	"NG++",
+		"level":	"",
+		"subcats":	"Console: PC, Player Count: Solo",
+		"primary_t":	3454,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/the_lord_of_the_rings_the_return_of_the_king_category_extensions/runs/z1e3wrjy"
+	}, {
+		"run_id":	"znn8d3vz",
+		"verified_epoch":	1796073652,
+		"verified_iso":	"2026-11-30T21:20:52Z",
+		"game":	"The Lord of The Rings: The Return of The King Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/9d3r539d/cover.png?v=0fc98a0",
+		"category":	"NG++",
+		"level":	"",
+		"subcats":	"Console: PC (No Cutscenes), Player Count: Solo",
+		"primary_t":	3579,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/the_lord_of_the_rings_the_return_of_the_king_category_extensions/runs/znn8d3vz"
+	}, {
+		"run_id":	"mk64n6xz",
+		"verified_epoch":	1796073648,
+		"verified_iso":	"2026-11-30T21:20:48Z",
+		"game":	"The Lord of The Rings: The Return of The King Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/9d3r539d/cover.png?v=0fc98a0",
+		"category":	"Nobody Tosses a Dwarf",
+		"level":	"",
+		"subcats":	"Console: PC, Player Count: Solo",
+		"primary_t":	4387,
+		"players":	"Kuplajuusto",
+		"players_data":	[{
+				"name":	"Kuplajuusto",
+				"weblink":	"https://www.speedrun.com/users/Kuplajuusto",
+				"image":	"https://www.speedrun.com/static/user/86pp723j/image.png?v=2bf5a16"
+			}],
+		"weblink":	"https://www.speedrun.com/the_lord_of_the_rings_the_return_of_the_king_category_extensions/runs/mk64n6xz"
+	}, {
+		"run_id":	"mrgqppgz",
+		"verified_epoch":	1796073645,
+		"verified_iso":	"2026-11-30T21:20:45Z",
+		"game":	"The Lord of The Rings: The Return of The King Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/9d3r539d/cover.png?v=0fc98a0",
+		"category":	"Ranger%",
+		"level":	"",
+		"subcats":	"Console: PC, Player Count: Solo",
+		"primary_t":	3872,
+		"players":	"Kuplajuusto",
+		"players_data":	[{
+				"name":	"Kuplajuusto",
+				"weblink":	"https://www.speedrun.com/users/Kuplajuusto",
+				"image":	"https://www.speedrun.com/static/user/86pp723j/image.png?v=2bf5a16"
+			}],
+		"weblink":	"https://www.speedrun.com/the_lord_of_the_rings_the_return_of_the_king_category_extensions/runs/mrgqppgz"
+	}, {
+		"run_id":	"meqk550m",
+		"verified_epoch":	1796073641,
+		"verified_iso":	"2026-11-30T21:20:41Z",
+		"game":	"The Lord of The Rings: The Return of The King Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/9d3r539d/cover.png?v=0fc98a0",
+		"category":	"Second Breakfast",
+		"level":	"",
+		"subcats":	"Console: PC, Player Count: Solo",
+		"primary_t":	4389,
+		"players":	"Kuplajuusto",
+		"players_data":	[{
+				"name":	"Kuplajuusto",
+				"weblink":	"https://www.speedrun.com/users/Kuplajuusto",
+				"image":	"https://www.speedrun.com/static/user/86pp723j/image.png?v=2bf5a16"
+			}],
+		"weblink":	"https://www.speedrun.com/the_lord_of_the_rings_the_return_of_the_king_category_extensions/runs/meqk550m"
+	}, {
+		"run_id":	"zpe77wry",
+		"verified_epoch":	1796073639,
+		"verified_iso":	"2026-11-30T21:20:39Z",
+		"game":	"The Lord of The Rings: The Return of The King Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/9d3r539d/cover.png?v=0fc98a0",
+		"category":	"Palantir of Sauron All Characters",
+		"level":	"",
+		"subcats":	"Console: Emulator, Player Count: Solo",
+		"primary_t":	16048,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/the_lord_of_the_rings_the_return_of_the_king_category_extensions/runs/zpe77wry"
+	}, {
+		"run_id":	"meq8pg3m",
+		"verified_epoch":	1796073635,
+		"verified_iso":	"2026-11-30T21:20:35Z",
+		"game":	"The Lord of the Rings: The Return of the King",
+		"game_cover":	"https://www.speedrun.com/static/game/76roll68/cover.png?v=5df783f",
+		"category":	"Sam/Merry",
+		"level":	"Palantir of Saruman",
+		"subcats":	"Console: PC, Difficulty: Easy, Player Count: Solo",
+		"primary_t":	839,
+		"players":	"Kuplajuusto",
+		"players_data":	[{
+				"name":	"Kuplajuusto",
+				"weblink":	"https://www.speedrun.com/users/Kuplajuusto",
+				"image":	"https://www.speedrun.com/static/user/86pp723j/image.png?v=2bf5a16"
+			}],
+		"weblink":	"https://www.speedrun.com/lotr3/runs/meq8pg3m"
+	}, {
+		"run_id":	"yl845xrz",
+		"verified_epoch":	1796073630,
+		"verified_iso":	"2026-11-30T21:20:30Z",
+		"game":	"The Lord of the Rings: The Return of the King",
+		"game_cover":	"https://www.speedrun.com/static/game/76roll68/cover.png?v=5df783f",
+		"category":	"Gandalf",
+		"level":	"Palantir of Saruman",
+		"subcats":	"Console: PC, Difficulty: Easy, Player Count: Solo",
+		"primary_t":	542,
+		"players":	"Kuplajuusto",
+		"players_data":	[{
+				"name":	"Kuplajuusto",
+				"weblink":	"https://www.speedrun.com/users/Kuplajuusto",
+				"image":	"https://www.speedrun.com/static/user/86pp723j/image.png?v=2bf5a16"
+			}],
+		"weblink":	"https://www.speedrun.com/lotr3/runs/yl845xrz"
+	}, {
+		"run_id":	"yvdj5x6y",
+		"verified_epoch":	1796073628,
+		"verified_iso":	"2026-11-30T21:20:28Z",
+		"game":	"The Lord of the Rings: The Return of the King",
+		"game_cover":	"https://www.speedrun.com/static/game/76roll68/cover.png?v=5df783f",
+		"category":	"Gimli",
+		"level":	"Palantir of Saruman",
+		"subcats":	"Console: PC, Difficulty: Easy, Player Count: Solo",
+		"primary_t":	745,
+		"players":	"Kuplajuusto",
+		"players_data":	[{
+				"name":	"Kuplajuusto",
+				"weblink":	"https://www.speedrun.com/users/Kuplajuusto",
+				"image":	"https://www.speedrun.com/static/user/86pp723j/image.png?v=2bf5a16"
+			}],
+		"weblink":	"https://www.speedrun.com/lotr3/runs/yvdj5x6y"
+	}, {
+		"run_id":	"y879np1z",
+		"verified_epoch":	1796073626,
+		"verified_iso":	"2026-11-30T21:20:26Z",
+		"game":	"The Lord of the Rings: The Return of the King",
+		"game_cover":	"https://www.speedrun.com/static/game/76roll68/cover.png?v=5df783f",
+		"category":	"Legolas",
+		"level":	"Palantir of Saruman",
+		"subcats":	"Console: PC, Difficulty: Easy, Player Count: Solo",
+		"primary_t":	646,
+		"players":	"Kuplajuusto",
+		"players_data":	[{
+				"name":	"Kuplajuusto",
+				"weblink":	"https://www.speedrun.com/users/Kuplajuusto",
+				"image":	"https://www.speedrun.com/static/user/86pp723j/image.png?v=2bf5a16"
+			}],
+		"weblink":	"https://www.speedrun.com/lotr3/runs/y879np1z"
+	}, {
+		"run_id":	"zpj089xz",
+		"verified_epoch":	1796073624,
+		"verified_iso":	"2026-11-30T21:20:24Z",
+		"game":	"The Lord of the Rings: The Return of the King",
+		"game_cover":	"https://www.speedrun.com/static/game/76roll68/cover.png?v=5df783f",
+		"category":	"Aragorn",
+		"level":	"Palantir of Saruman",
+		"subcats":	"Console: PC, Difficulty: Easy, Player Count: Solo",
+		"primary_t":	613,
+		"players":	"Kuplajuusto",
+		"players_data":	[{
+				"name":	"Kuplajuusto",
+				"weblink":	"https://www.speedrun.com/users/Kuplajuusto",
+				"image":	"https://www.speedrun.com/static/user/86pp723j/image.png?v=2bf5a16"
+			}],
+		"weblink":	"https://www.speedrun.com/lotr3/runs/zpj089xz"
+	}, {
+		"run_id":	"y4d354dy",
+		"verified_epoch":	1796073620,
+		"verified_iso":	"2026-11-30T21:20:20Z",
+		"game":	"The Lord of the Rings: The Return of the King",
+		"game_cover":	"https://www.speedrun.com/static/game/76roll68/cover.png?v=5df783f",
+		"category":	"Faramir",
+		"level":	"Palantir of Saruman",
+		"subcats":	"Console: Emulator, Difficulty: Hard, Player Count: Solo",
+		"primary_t":	890,
+		"players":	"starrazer",
+		"players_data":	[{
+				"name":	"starrazer",
+				"weblink":	"https://www.speedrun.com/users/starrazer",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/lotr3/runs/y4d354dy"
+	}, {
+		"run_id":	"zql6x09y",
+		"verified_epoch":	1796073618,
+		"verified_iso":	"2026-11-30T21:20:18Z",
+		"game":	"The Lord of the Rings: The Return of the King",
+		"game_cover":	"https://www.speedrun.com/static/game/76roll68/cover.png?v=5df783f",
+		"category":	"Frodo",
+		"level":	"Palantir of Sauron",
+		"subcats":	"Console: PC, Difficulty: Easy, Player Count: Solo",
+		"primary_t":	1854,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/lotr3/runs/zql6x09y"
+	}, {
+		"run_id":	"yw91lk2m",
+		"verified_epoch":	1796073617,
+		"verified_iso":	"2026-11-30T21:20:17Z",
+		"game":	"The Lord of the Rings: The Return of the King",
+		"game_cover":	"https://www.speedrun.com/static/game/76roll68/cover.png?v=5df783f",
+		"category":	"Pippin",
+		"level":	"Palantir of Sauron",
+		"subcats":	"Console: PC, Difficulty: Easy, Player Count: Solo",
+		"primary_t":	1270,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/lotr3/runs/yw91lk2m"
+	}, {
+		"run_id":	"zpjq78nz",
+		"verified_epoch":	1796073615,
+		"verified_iso":	"2026-11-30T21:20:15Z",
+		"game":	"The Lord of the Rings: The Return of the King",
+		"game_cover":	"https://www.speedrun.com/static/game/76roll68/cover.png?v=5df783f",
+		"category":	"Sam/Merry",
+		"level":	"Palantir of Sauron",
+		"subcats":	"Console: PC, Difficulty: Easy, Player Count: Solo",
+		"primary_t":	1636,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/lotr3/runs/zpjq78nz"
+	}, {
+		"run_id":	"y87q5dwz",
+		"verified_epoch":	1796073613,
+		"verified_iso":	"2026-11-30T21:20:13Z",
+		"game":	"The Lord of the Rings: The Return of the King",
+		"game_cover":	"https://www.speedrun.com/static/game/76roll68/cover.png?v=5df783f",
+		"category":	"Gandalf",
+		"level":	"Palantir of Sauron",
+		"subcats":	"Console: PC, Difficulty: Easy, Player Count: Solo",
+		"primary_t":	1082,
+		"players":	"IncorporatedMysteries",
+		"players_data":	[{
+				"name":	"IncorporatedMysteries",
+				"weblink":	"https://www.speedrun.com/users/IncorporatedMysteries",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/lotr3/runs/y87q5dwz"
+	}, {
+		"run_id":	"zql3p5ry",
+		"verified_epoch":	1796073491,
+		"verified_iso":	"2026-11-30T21:18:11Z",
+		"game":	"Winter Gifts",
+		"game_cover":	"https://www.speedrun.com/static/game/j1n483x6/cover.png?v=6d1f62b",
+		"category":	"Speedrun Mode",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	90.86,
+		"players":	"retrozy",
+		"players_data":	[{
+				"name":	"retrozy",
+				"weblink":	"https://www.speedrun.com/users/retrozy",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/wintergifts/runs/zql3p5ry"
+	}, {
+		"run_id":	"y6132j0m",
+		"verified_epoch":	1796073440,
+		"verified_iso":	"2026-11-30T21:17:20Z",
+		"game":	"The Legend of Zelda: Ocarina of Time",
+		"game_cover":	"https://www.speedrun.com/static/game/j1l9qz1g/cover.png?v=67e956c",
+		"category":	"No Wrong Warp",
+		"level":	"",
+		"subcats":	"No Wrong Warp: Unrestricted SRM",
+		"primary_t":	350,
+		"players":	"bradyONE",
+		"players_data":	[{
+				"name":	"bradyONE",
+				"weblink":	"https://www.speedrun.com/users/bradyONE",
+				"image":	"https://www.speedrun.com/static/user/8v5k90nj/image.png?v=288c013"
+			}],
+		"weblink":	"https://www.speedrun.com/oot/runs/y6132j0m"
+	}, {
+		"run_id":	"zpj07drz",
+		"verified_epoch":	1796073313,
+		"verified_iso":	"2026-11-30T21:15:13Z",
+		"game":	"Tama and Friends: 3 Choume Daibouken",
+		"game_cover":	"https://www.speedrun.com/static/game/j1l7znzd/cover.png?v=06c4ac8",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	703.133,
+		"players":	"Hawkamoto",
+		"players_data":	[{
+				"name":	"Hawkamoto",
+				"weblink":	"https://www.speedrun.com/users/Hawkamoto",
+				"image":	"https://www.speedrun.com/static/user/8wkg19l8/image.png?v=c2c0dcc"
+			}],
+		"weblink":	"https://www.speedrun.com/Tama_and_Friends_3_Choume_Daibouken/runs/zpj07drz"
+	}, {
+		"run_id":	"mrg8lg4z",
+		"verified_epoch":	1796073229,
+		"verified_iso":	"2026-11-30T21:13:49Z",
+		"game":	"UnMetal",
+		"game_cover":	"https://www.speedrun.com/static/game/y6555p86/cover.png?v=40bb668",
+		"category":	"PC",
+		"level":	"",
+		"subcats":	"PC Patch: 1.0.13, PC Category: Perfect, PC Difficulty: Easy",
+		"primary_t":	4220,
+		"players":	"sobacha",
+		"players_data":	[{
+				"name":	"sobacha",
+				"weblink":	"https://www.speedrun.com/users/sobacha",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/unmetal/runs/mrg8lg4z"
+	}, {
+		"run_id":	"mrg83r7z",
+		"verified_epoch":	1796073139,
+		"verified_iso":	"2026-11-30T21:12:19Z",
+		"game":	"Impossible Chess",
+		"game_cover":	"https://www.speedrun.com/static/game/w6j93g5d/cover.png?v=0057b99",
+		"category":	"Levels",
+		"level":	"Level 3",
+		"subcats":	"",
+		"primary_t":	1,
+		"players":	"KonohaZ",
+		"players_data":	[{
+				"name":	"KonohaZ",
+				"weblink":	"https://www.speedrun.com/users/KonohaZ",
+				"image":	"https://www.speedrun.com/static/user/xznneerx/image.png?v=e79bc50"
+			}],
+		"weblink":	"https://www.speedrun.com/Impossible_Chess/runs/mrg83r7z"
+	}, {
 		"run_id":	"mk69o6lz",
 		"verified_epoch":	1796072768,
 		"verified_iso":	"2026-11-30T21:06:08Z",
@@ -12640,837 +13473,4 @@
 				"image":	"https://www.speedrun.com/static/user/8wl9wrvj/image.png?v=516e5dc"
 			}],
 		"weblink":	"https://www.speedrun.com/Scott_Pilgrim_EX/runs/mk691evz"
-	}, {
-		"run_id":	"y9q4k72z",
-		"verified_epoch":	1795988128,
-		"verified_iso":	"2026-11-29T21:35:28Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 12 Chain of Rings",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	8.16,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/y9q4k72z"
-	}, {
-		"run_id":	"yow2xp7z",
-		"verified_epoch":	1795988059,
-		"verified_iso":	"2026-11-29T21:34:19Z",
-		"game":	"Blue Prince",
-		"game_cover":	"https://www.speedrun.com/static/game/369w253d/cover.png?v=5a33014",
-		"category":	"Full%",
-		"level":	"",
-		"subcats":	"Day: 01, Mode: Curse Mode",
-		"primary_t":	2482,
-		"players":	"nirino",
-		"players_data":	[{
-				"name":	"nirino",
-				"weblink":	"https://www.speedrun.com/users/nirino",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/blue_prince/runs/yow2xp7z"
-	}, {
-		"run_id":	"yvdj5d8y",
-		"verified_epoch":	1795988058,
-		"verified_iso":	"2026-11-29T21:34:18Z",
-		"game":	"Superstar Racers",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gk4xn1/cover.png?v=29985e9",
-		"category":	"Recode (V13)",
-		"level":	"Marble Mania",
-		"subcats":	"Events: RSC + LG",
-		"primary_t":	13.5,
-		"players":	"aurikino",
-		"players_data":	[{
-				"name":	"aurikino",
-				"weblink":	"https://www.speedrun.com/users/aurikino",
-				"image":	"https://www.speedrun.com/static/user/j21dopn8/image.png?v=80b2a61"
-			}],
-		"weblink":	"https://www.speedrun.com/Superstar_Racers/runs/yvdj5d8y"
-	}, {
-		"run_id":	"ydxk2qqz",
-		"verified_epoch":	1795988048,
-		"verified_iso":	"2026-11-29T21:34:08Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 11 Perfect Challenge",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	8.39,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/ydxk2qqz"
-	}, {
-		"run_id":	"yog1ov1m",
-		"verified_epoch":	1795988034,
-		"verified_iso":	"2026-11-29T21:33:54Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 10 Collect Rings",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	14.29,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/yog1ov1m"
-	}, {
-		"run_id":	"meq8poqm",
-		"verified_epoch":	1795987979,
-		"verified_iso":	"2026-11-29T21:32:59Z",
-		"game":	"Marathon Recompiled",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9n54d/cover.png?v=377359c",
-		"category":	"Sonic",
-		"level":	"Crisis City",
-		"subcats":	"Category: No Gems, Control Method: Controller",
-		"primary_t":	182.899,
-		"players":	"Nick867",
-		"players_data":	[{
-				"name":	"Nick867",
-				"weblink":	"https://www.speedrun.com/users/Nick867",
-				"image":	"https://www.speedrun.com/static/user/pj0rp59j/image.png?v=52825ba"
-			}],
-		"weblink":	"https://www.speedrun.com/sonic06recompiled/runs/meq8poqm"
-	}, {
-		"run_id":	"y4d3w82y",
-		"verified_epoch":	1795987962,
-		"verified_iso":	"2026-11-29T21:32:42Z",
-		"game":	"Hades 2",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxy5vv6/cover.png?v=ca754c9",
-		"category":	"Any Fear",
-		"level":	"",
-		"subcats":	"Route: Underworld, Game Version: v1.14x, Aspect: Persephone Skull, Unseeded/Seeded: Unseeded, Major Patch: Post-Launch Patch 1 + 2",
-		"primary_t":	237.25,
-		"players":	"kevuto",
-		"players_data":	[{
-				"name":	"kevuto",
-				"weblink":	"https://www.speedrun.com/users/kevuto",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/hades2/runs/y4d3w82y"
-	}, {
-		"run_id":	"m3poo0qz",
-		"verified_epoch":	1795987790,
-		"verified_iso":	"2026-11-29T21:29:50Z",
-		"game":	"Hades 2",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxy5vv6/cover.png?v=ca754c9",
-		"category":	"OwO",
-		"level":	"",
-		"subcats":	"Route: Dream Dive, Game Version: v1.14x, Weapon: Flames, Major Patch: Post-Launch Patch 1 + 2",
-		"primary_t":	4093.767,
-		"players":	"Doktai",
-		"players_data":	[{
-				"name":	"Doktai",
-				"weblink":	"https://www.speedrun.com/users/Doktai",
-				"image":	"https://www.speedrun.com/static/user/jmp39dyj/image.png?v=7d5bae9"
-			}],
-		"weblink":	"https://www.speedrun.com/hades2/runs/m3poo0qz"
-	}, {
-		"run_id":	"z0g3k98y",
-		"verified_epoch":	1795987783,
-		"verified_iso":	"2026-11-29T21:29:43Z",
-		"game":	"Marathon Recompiled",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9n54d/cover.png?v=377359c",
-		"category":	"Sonic",
-		"level":	"Dusty Desert",
-		"subcats":	"Category: Normal, Control Method: Controller",
-		"primary_t":	48.366,
-		"players":	"Nick867",
-		"players_data":	[{
-				"name":	"Nick867",
-				"weblink":	"https://www.speedrun.com/users/Nick867",
-				"image":	"https://www.speedrun.com/static/user/pj0rp59j/image.png?v=52825ba"
-			}],
-		"weblink":	"https://www.speedrun.com/sonic06recompiled/runs/z0g3k98y"
-	}, {
-		"run_id":	"meq8nvqm",
-		"verified_epoch":	1795987775,
-		"verified_iso":	"2026-11-29T21:29:35Z",
-		"game":	"concrete sky",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gwrnx1/cover.png?v=3f5d529",
-		"category":	"any%",
-		"level":	"beams",
-		"subcats":	"",
-		"primary_t":	23.233,
-		"players":	"puredepapa91",
-		"players_data":	[{
-				"name":	"puredepapa91",
-				"weblink":	"https://www.speedrun.com/users/puredepapa91",
-				"image":	"https://www.speedrun.com/static/user/j21p6lp8/image.png?v=948bfc1"
-			}],
-		"weblink":	"https://www.speedrun.com/concrete_sky/runs/meq8nvqm"
-	}, {
-		"run_id":	"me5r0vqm",
-		"verified_epoch":	1795987753,
-		"verified_iso":	"2026-11-29T21:29:13Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 9 Rampage",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	19.49,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/me5r0vqm"
-	}, {
-		"run_id":	"zg04830m",
-		"verified_epoch":	1795987721,
-		"verified_iso":	"2026-11-29T21:28:41Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 8 Perfect Challenge",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	10.26,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/zg04830m"
-	}, {
-		"run_id":	"m7kpv99z",
-		"verified_epoch":	1795987718,
-		"verified_iso":	"2026-11-29T21:28:38Z",
-		"game":	"Marathon Recompiled",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9n54d/cover.png?v=377359c",
-		"category":	"Sonic",
-		"level":	"Egg Wyvern",
-		"subcats":	"Category: Story Style, Control Method: Controller",
-		"primary_t":	4.783,
-		"players":	"Nick867",
-		"players_data":	[{
-				"name":	"Nick867",
-				"weblink":	"https://www.speedrun.com/users/Nick867",
-				"image":	"https://www.speedrun.com/static/user/pj0rp59j/image.png?v=52825ba"
-			}],
-		"weblink":	"https://www.speedrun.com/sonic06recompiled/runs/m7kpv99z"
-	}, {
-		"run_id":	"ylwgl32z",
-		"verified_epoch":	1795987709,
-		"verified_iso":	"2026-11-29T21:28:29Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 7 Hands Off",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	2.2,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/ylwgl32z"
-	}, {
-		"run_id":	"yjvnwj7y",
-		"verified_epoch":	1795987696,
-		"verified_iso":	"2026-11-29T21:28:16Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 6 Stealth Attack",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	8.49,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/yjvnwj7y"
-	}, {
-		"run_id":	"yw7lne2z",
-		"verified_epoch":	1795987683,
-		"verified_iso":	"2026-11-29T21:28:03Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 5 Beat the Clock",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	44.13,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/yw7lne2z"
-	}, {
-		"run_id":	"yvkwv4xm",
-		"verified_epoch":	1795987664,
-		"verified_iso":	"2026-11-29T21:27:44Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 4 Head to Head",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	9.69,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/yvkwv4xm"
-	}, {
-		"run_id":	"z0g30r8y",
-		"verified_epoch":	1795987650,
-		"verified_iso":	"2026-11-29T21:27:30Z",
-		"game":	"Monster Jam: Path of Destruction",
-		"game_cover":	"https://www.speedrun.com/static/game/k6qwjy96/cover.png?v=16dc110",
-		"category":	"Team Race",
-		"level":	"Las Vegas",
-		"subcats":	"Console: Wii/PS3/Xbox 360",
-		"primary_t":	75.28,
-		"players":	"Jeffrey2k3",
-		"players_data":	[{
-				"name":	"Jeffrey2k3",
-				"weblink":	"https://www.speedrun.com/users/Jeffrey2k3",
-				"image":	"https://www.speedrun.com/static/user/j2pze068/image.png?v=01bcefd"
-			}],
-		"weblink":	"https://www.speedrun.com/mjpod/runs/z0g30r8y"
-	}, {
-		"run_id":	"ylwg62xz",
-		"verified_epoch":	1795987649,
-		"verified_iso":	"2026-11-29T21:27:29Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 3 Hands Off",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	9.29,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/ylwg62xz"
-	}, {
-		"run_id":	"yw7lronz",
-		"verified_epoch":	1795987571,
-		"verified_iso":	"2026-11-29T21:26:11Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 2 Diehard Challenge",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	19.19,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/yw7lronz"
-	}, {
-		"run_id":	"zg5799ey",
-		"verified_epoch":	1795987557,
-		"verified_iso":	"2026-11-29T21:25:57Z",
-		"game":	"GoldenEye 007 PC Port",
-		"game_cover":	"https://www.speedrun.com/static/game/268p559d/cover.png?v=2449bbe",
-		"category":	"Levels",
-		"level":	"Depot LTK",
-		"subcats":	"",
-		"primary_t":	58,
-		"players":	"RightRyguy",
-		"players_data":	[{
-				"name":	"RightRyguy",
-				"weblink":	"https://www.speedrun.com/users/RightRyguy",
-				"image":	"https://www.speedrun.com/static/user/xzned1ex/image.png?v=92565c7"
-			}],
-		"weblink":	"https://www.speedrun.com/GoldenEye_007_PC_Port/runs/zg5799ey"
-	}, {
-		"run_id":	"yd7qk3xy",
-		"verified_epoch":	1795987546,
-		"verified_iso":	"2026-11-29T21:25:46Z",
-		"game":	"Hades 2",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxy5vv6/cover.png?v=ca754c9",
-		"category":	"32 Fear",
-		"level":	"",
-		"subcats":	"Route: Underworld, Game Version: v1.14x, Aspect: Melinoe Skull, Unseeded/Seeded: Unseeded, Major Patch: Post-Launch Patch 1 + 2",
-		"primary_t":	252.05,
-		"players":	"nateal",
-		"players_data":	[{
-				"name":	"nateal",
-				"weblink":	"https://www.speedrun.com/users/nateal",
-				"image":	"https://www.speedrun.com/static/user/jpy5kpyj/image.png?v=29a2410"
-			}],
-		"weblink":	"https://www.speedrun.com/hades2/runs/yd7qk3xy"
-	}, {
-		"run_id":	"znn49p8z",
-		"verified_epoch":	1795987539,
-		"verified_iso":	"2026-11-29T21:25:39Z",
-		"game":	"Monster Jam: Urban Assault",
-		"game_cover":	"https://www.speedrun.com/static/game/9d3re50d/cover.png?v=692185e",
-		"category":	"Lose Your Tire%",
-		"level":	"",
-		"subcats":	"Console: PS2",
-		"primary_t":	2.667,
-		"players":	"Chris_the_gamer",
-		"players_data":	[{
-				"name":	"Chris_the_gamer",
-				"weblink":	"https://www.speedrun.com/users/Chris_the_gamer",
-				"image":	"https://www.speedrun.com/static/user/j0n64q98/image.png?v=6cb3acd"
-			}],
-		"weblink":	"https://www.speedrun.com/mjua/runs/znn49p8z"
-	}, {
-		"run_id":	"y8456lxz",
-		"verified_epoch":	1795987528,
-		"verified_iso":	"2026-11-29T21:25:28Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Evil Foundry 1 Go For the Goal",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	82.49,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/y8456lxz"
-	}, {
-		"run_id":	"zqoxjn1y",
-		"verified_epoch":	1795987499,
-		"verified_iso":	"2026-11-29T21:24:59Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Dinosaur Jungle 12 No Pearls",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	33.33,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/zqoxjn1y"
-	}, {
-		"run_id":	"y44pov2y",
-		"verified_epoch":	1795987454,
-		"verified_iso":	"2026-11-29T21:24:14Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Dinosaur Jungle 11 Collect Rings",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	18.63,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/y44pov2y"
-	}, {
-		"run_id":	"y2oq8l7m",
-		"verified_epoch":	1795987432,
-		"verified_iso":	"2026-11-29T21:23:52Z",
-		"game":	"Hyper Dash",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2w745d/cover.png?v=6095a7e",
-		"category":	"50 Kills",
-		"level":	"",
-		"subcats":	"Difficulty: Easy, Game Mode: Deathmatch, Map: Metropolis",
-		"primary_t":	78.1,
-		"players":	"oueeqla",
-		"players_data":	[{
-				"name":	"oueeqla",
-				"weblink":	"https://www.speedrun.com/users/oueeqla",
-				"image":	"https://www.speedrun.com/static/user/819r91px/image.png?v=55524f3"
-			}],
-		"weblink":	"https://www.speedrun.com/hyperdash/runs/y2oq8l7m"
-	}, {
-		"run_id":	"yl84j5nz",
-		"verified_epoch":	1795987427,
-		"verified_iso":	"2026-11-29T21:23:47Z",
-		"game":	"GoldenEye 007 PC Port",
-		"game_cover":	"https://www.speedrun.com/static/game/268p559d/cover.png?v=2449bbe",
-		"category":	"Levels",
-		"level":	"Streets LTK",
-		"subcats":	"",
-		"primary_t":	386,
-		"players":	"RightRyguy",
-		"players_data":	[{
-				"name":	"RightRyguy",
-				"weblink":	"https://www.speedrun.com/users/RightRyguy",
-				"image":	"https://www.speedrun.com/static/user/xzned1ex/image.png?v=92565c7"
-			}],
-		"weblink":	"https://www.speedrun.com/GoldenEye_007_PC_Port/runs/yl84j5nz"
-	}, {
-		"run_id":	"m34eq8gz",
-		"verified_epoch":	1795987416,
-		"verified_iso":	"2026-11-29T21:23:36Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Dinosaur Jungle 10 Special Challenge",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	62.53,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/m34eq8gz"
-	}, {
-		"run_id":	"zg57j30y",
-		"verified_epoch":	1795987398,
-		"verified_iso":	"2026-11-29T21:23:18Z",
-		"game":	"concrete sky",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gwrnx1/cover.png?v=3f5d529",
-		"category":	"any%",
-		"level":	"spiral",
-		"subcats":	"",
-		"primary_t":	38.867,
-		"players":	"puredepapa91",
-		"players_data":	[{
-				"name":	"puredepapa91",
-				"weblink":	"https://www.speedrun.com/users/puredepapa91",
-				"image":	"https://www.speedrun.com/static/user/j21p6lp8/image.png?v=948bfc1"
-			}],
-		"weblink":	"https://www.speedrun.com/concrete_sky/runs/zg57j30y"
-	}, {
-		"run_id":	"zxre3pkz",
-		"verified_epoch":	1795987359,
-		"verified_iso":	"2026-11-29T21:22:39Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Dinosaur Jungle 9 Special Challenge",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	34.79,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/zxre3pkz"
-	}, {
-		"run_id":	"mrp3lw8z",
-		"verified_epoch":	1795987330,
-		"verified_iso":	"2026-11-29T21:22:10Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Dinosaur Jungle 8 Chain of Rings",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	7.36,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/mrp3lw8z"
-	}, {
-		"run_id":	"yj04ej7z",
-		"verified_epoch":	1795987270,
-		"verified_iso":	"2026-11-29T21:21:10Z",
-		"game":	"concrete sky",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gwrnx1/cover.png?v=3f5d529",
-		"category":	"any%",
-		"level":	"islands",
-		"subcats":	"",
-		"primary_t":	20.1,
-		"players":	"puredepapa91",
-		"players_data":	[{
-				"name":	"puredepapa91",
-				"weblink":	"https://www.speedrun.com/users/puredepapa91",
-				"image":	"https://www.speedrun.com/static/user/j21p6lp8/image.png?v=948bfc1"
-			}],
-		"weblink":	"https://www.speedrun.com/concrete_sky/runs/yj04ej7z"
-	}, {
-		"run_id":	"m74r0j9m",
-		"verified_epoch":	1795987243,
-		"verified_iso":	"2026-11-29T21:20:43Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Dinosaur Jungle 7 Head to Head",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	19.99,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/m74r0j9m"
-	}, {
-		"run_id":	"y9q48wrz",
-		"verified_epoch":	1795987186,
-		"verified_iso":	"2026-11-29T21:19:46Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Dinosaur Jungle 6 Stealth Attack",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	19.99,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/y9q48wrz"
-	}, {
-		"run_id":	"znn49w9z",
-		"verified_epoch":	1795987182,
-		"verified_iso":	"2026-11-29T21:19:42Z",
-		"game":	"concrete sky",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gwrnx1/cover.png?v=3f5d529",
-		"category":	"any%",
-		"level":	"bridge",
-		"subcats":	"",
-		"primary_t":	18.35,
-		"players":	"puredepapa91",
-		"players_data":	[{
-				"name":	"puredepapa91",
-				"weblink":	"https://www.speedrun.com/users/puredepapa91",
-				"image":	"https://www.speedrun.com/static/user/j21p6lp8/image.png?v=948bfc1"
-			}],
-		"weblink":	"https://www.speedrun.com/concrete_sky/runs/znn49w9z"
-	}, {
-		"run_id":	"zqoxjdxy",
-		"verified_epoch":	1795987044,
-		"verified_iso":	"2026-11-29T21:17:24Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Dinosaur Jungle 5 Rampage",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	37.69,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/zqoxjdxy"
-	}, {
-		"run_id":	"y879o3wz",
-		"verified_epoch":	1795986973,
-		"verified_iso":	"2026-11-29T21:16:13Z",
-		"game":	"concrete sky",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gwrnx1/cover.png?v=3f5d529",
-		"category":	"any%",
-		"level":	"steps",
-		"subcats":	"",
-		"primary_t":	7.967,
-		"players":	"puredepapa91",
-		"players_data":	[{
-				"name":	"puredepapa91",
-				"weblink":	"https://www.speedrun.com/users/puredepapa91",
-				"image":	"https://www.speedrun.com/static/user/j21p6lp8/image.png?v=948bfc1"
-			}],
-		"weblink":	"https://www.speedrun.com/concrete_sky/runs/y879o3wz"
-	}, {
-		"run_id":	"m34eqk4z",
-		"verified_epoch":	1795986931,
-		"verified_iso":	"2026-11-29T21:15:31Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Dinosaur Jungle 4 Perfect Challenge",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	13.63,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/m34eqk4z"
-	}, {
-		"run_id":	"zxre3w5z",
-		"verified_epoch":	1795986892,
-		"verified_iso":	"2026-11-29T21:14:52Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Dinosaur Jungle 2 Diehard Challenge",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	24.63,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/zxre3w5z"
-	}, {
-		"run_id":	"m74r03em",
-		"verified_epoch":	1795986859,
-		"verified_iso":	"2026-11-29T21:14:19Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Dinosaur Jungle 1 Go for the Goal",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	105.93,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/m74r03em"
-	}, {
-		"run_id":	"z14wlk9z",
-		"verified_epoch":	1795986790,
-		"verified_iso":	"2026-11-29T21:13:10Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Sand Oasis 13 Defeat the Boss",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	2.83,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/z14wlk9z"
-	}, {
-		"run_id":	"z5q1665z",
-		"verified_epoch":	1795986768,
-		"verified_iso":	"2026-11-29T21:12:48Z",
-		"game":	"ROBLOX: Flee The Facility",
-		"game_cover":	"https://www.speedrun.com/static/game/46wpg3dr/cover.png?v=8756144",
-		"category":	"Private Server",
-		"level":	"",
-		"subcats":	"Private Server - Beast/Survivor: Beast, Private Server - Map: Laboratory Complex [2023], Private Server - Player Count/Survivors Captured: 1, Perk: Runner",
-		"primary_t":	236,
-		"players":	"N1ghtmare_ftf",
-		"players_data":	[{
-				"name":	"N1ghtmare_ftf",
-				"weblink":	"https://www.speedrun.com/users/N1ghtmare_ftf",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/roblox_ftf/runs/z5q1665z"
-	}, {
-		"run_id":	"yog1nodm",
-		"verified_epoch":	1795986740,
-		"verified_iso":	"2026-11-29T21:12:20Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Sand Oasis 11 Rampage",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	21.79,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/yog1nodm"
-	}, {
-		"run_id":	"y2oqr65m",
-		"verified_epoch":	1795986727,
-		"verified_iso":	"2026-11-29T21:12:07Z",
-		"game":	"Coraline: Evade The Others",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mell3d/cover.png?v=d87e0d8",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"# of Players: Solo",
-		"primary_t":	359.45,
-		"players":	"AlphaLizardMan",
-		"players_data":	[{
-				"name":	"AlphaLizardMan",
-				"weblink":	"https://www.speedrun.com/users/AlphaLizardMan",
-				"image":	"https://www.speedrun.com/static/user/0jmgg4nj/image.png?v=4794103"
-			}],
-		"weblink":	"https://www.speedrun.com/Coraline_Evade_The_Others/runs/y2oqr65m"
-	}, {
-		"run_id":	"me5rl03m",
-		"verified_epoch":	1795986706,
-		"verified_iso":	"2026-11-29T21:11:46Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Sand Oasis 10 Collect Rings",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	15.13,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/me5rl03m"
-	}, {
-		"run_id":	"yj0jjr3z",
-		"verified_epoch":	1795986633,
-		"verified_iso":	"2026-11-29T21:10:33Z",
-		"game":	"Twisted Metal III",
-		"game_cover":	"https://www.speedrun.com/static/game/k6qo201g/cover.png?v=22dc7f6",
-		"category":	"Defeat All Opponents",
-		"level":	"London",
-		"subcats":	"Character: Club Kid, Difficulties: Cream Puff, Players: No Ally",
-		"primary_t":	126,
-		"players":	"AgentMurks",
-		"players_data":	[{
-				"name":	"AgentMurks",
-				"weblink":	"https://www.speedrun.com/users/AgentMurks",
-				"image":	"https://www.speedrun.com/static/user/8e5ngzo8/image.png?v=42b6083"
-			}],
-		"weblink":	"https://www.speedrun.com/twisted_metal_iii/runs/yj0jjr3z"
-	}, {
-		"run_id":	"zg04e8dm",
-		"verified_epoch":	1795986576,
-		"verified_iso":	"2026-11-29T21:09:36Z",
-		"game":	"Project Reignition",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j9ezed/cover.png?v=7172e4f",
-		"category":	"Mission",
-		"level":	"Sand Oasis 9 Special Challenge",
-		"subcats":	"Version: v1.0.2+",
-		"primary_t":	12.96,
-		"players":	"deezamong",
-		"players_data":	[{
-				"name":	"deezamong",
-				"weblink":	"https://www.speedrun.com/users/deezamong",
-				"image":	"https://www.speedrun.com/static/user/xy2qwvz8/image.png?v=5cc8cff"
-			}],
-		"weblink":	"https://www.speedrun.com/ProjectReignition/runs/zg04e8dm"
-	}, {
-		"run_id":	"mk69rvvz",
-		"verified_epoch":	1795986573,
-		"verified_iso":	"2026-11-29T21:09:33Z",
-		"game":	"Notoriety",
-		"game_cover":	"https://www.speedrun.com/static/game/pdvwr96w/cover.png?v=c4ff02e",
-		"category":	"Nightmare (Solo)",
-		"level":	"Jewelry Shop",
-		"subcats":	"Method: Loud, Bag Collection (Jewelry Shop): Standard, Game Version: Latest, Run Type: Glitchless",
-		"primary_t":	10.273,
-		"players":	"Asillyfemboiii",
-		"players_data":	[{
-				"name":	"Asillyfemboiii",
-				"weblink":	"https://www.speedrun.com/users/Asillyfemboiii",
-				"image":	"https://www.speedrun.com/static/user/xy2mowv8/image.png?v=8e6e43b"
-			}],
-		"weblink":	"https://www.speedrun.com/notoriety/runs/mk69rvvz"
 	}]
