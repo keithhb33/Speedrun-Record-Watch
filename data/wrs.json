@@ -1,4 +1,471 @@
 [{
+		"run_id":	"mk624e3z",
+		"verified_epoch":	1796254652,
+		"verified_iso":	"2026-12-02T23:37:32Z",
+		"game":	"Mario Kart Wave Rush",
+		"game_cover":	"https://www.speedrun.com/static/game/kdkqe0qd/cover.png?v=06231f9",
+		"category":	"Time Trials",
+		"level":	"Boshi Skatepark",
+		"subcats":	"Speed Tier: 150cc",
+		"primary_t":	78.64,
+		"players":	"Lucirinx",
+		"players_data":	[{
+				"name":	"Lucirinx",
+				"weblink":	"https://www.speedrun.com/users/Lucirinx",
+				"image":	"https://www.speedrun.com/static/user/j2e60k6j/image.png?v=b2c2c85"
+			}],
+		"weblink":	"https://www.speedrun.com/wkw/runs/mk624e3z"
+	}, {
+		"run_id":	"y2o1v66m",
+		"verified_epoch":	1796254556,
+		"verified_iso":	"2026-12-02T23:35:56Z",
+		"game":	"SpiderHeck",
+		"game_cover":	"https://www.speedrun.com/static/game/m1mn57pd/cover.png?v=f6bf2fc",
+		"category":	"No Webs",
+		"level":	"Tier 2-2 | No Ammo",
+		"subcats":	"",
+		"primary_t":	31.101,
+		"players":	"EJ-Sucks",
+		"players_data":	[{
+				"name":	"EJ-Sucks",
+				"weblink":	"https://www.speedrun.com/users/EJ-Sucks",
+				"image":	"https://www.speedrun.com/static/user/x3q3d1ej/image.png?v=948ee6e"
+			}],
+		"weblink":	"https://www.speedrun.com/spiderheck/runs/y2o1v66m"
+	}, {
+		"run_id":	"y871vlnz",
+		"verified_epoch":	1796254552,
+		"verified_iso":	"2026-12-02T23:35:52Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"74",
+		"subcats":	"",
+		"primary_t":	17.909,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/y871vlnz"
+	}, {
+		"run_id":	"y2o1v6wm",
+		"verified_epoch":	1796254493,
+		"verified_iso":	"2026-12-02T23:34:53Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"73",
+		"subcats":	"",
+		"primary_t":	11.114,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/y2o1v6wm"
+	}, {
+		"run_id":	"zx1k6p8y",
+		"verified_epoch":	1796254420,
+		"verified_iso":	"2026-12-02T23:33:40Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"72",
+		"subcats":	"",
+		"primary_t":	121.205,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/zx1k6p8y"
+	}, {
+		"run_id":	"yvd329oy",
+		"verified_epoch":	1796254328,
+		"verified_iso":	"2026-12-02T23:32:08Z",
+		"game":	"ROBLOX: Temple Thieves",
+		"game_cover":	"https://www.speedrun.com/static/game/9d3r9mgd/cover.png?v=325e6b2",
+		"category":	"1P - Easy Mode",
+		"level":	"Temple of the Stars",
+		"subcats":	"",
+		"primary_t":	136.65,
+		"players":	"SpookyMeril",
+		"players_data":	[{
+				"name":	"SpookyMeril",
+				"weblink":	"https://www.speedrun.com/users/SpookyMeril",
+				"image":	"https://www.speedrun.com/static/user/j03ep2mj/image.png?v=88efe52"
+			}],
+		"weblink":	"https://www.speedrun.com/roblox_temple_thieves/runs/yvd329oy"
+	}, {
+		"run_id":	"m7k13e4z",
+		"verified_epoch":	1796254266,
+		"verified_iso":	"2026-12-02T23:31:06Z",
+		"game":	"Killing Floor 2",
+		"game_cover":	"https://www.speedrun.com/static/game/268lvo1p/cover.png?v=9f4347e",
+		"category":	"2 Players",
+		"level":	"ZED Landing",
+		"subcats":	"Difficulty: Hard, Game Length: Medium, Perk: Multiple",
+		"primary_t":	1000,
+		"players":	"r00t_b33r, RagingPandaBear",
+		"players_data":	[{
+				"name":	"r00t_b33r",
+				"weblink":	"https://www.speedrun.com/users/r00t_b33r",
+				"image":	"https://www.speedrun.com/static/user/xy5r1zy8/image.png?v=4d33a49"
+			}, {
+				"name":	"RagingPandaBear",
+				"weblink":	"https://www.speedrun.com/users/RagingPandaBear",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/killing_floor_2/runs/m7k13e4z"
+	}, {
+		"run_id":	"yd769p0y",
+		"verified_epoch":	1796254247,
+		"verified_iso":	"2026-12-02T23:30:47Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"71",
+		"subcats":	"",
+		"primary_t":	14.773,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/yd769p0y"
+	}, {
+		"run_id":	"m74k9ewm",
+		"verified_epoch":	1796254123,
+		"verified_iso":	"2026-12-02T23:28:43Z",
+		"game":	"Killing Floor 2",
+		"game_cover":	"https://www.speedrun.com/static/game/268lvo1p/cover.png?v=9f4347e",
+		"category":	"2 Players",
+		"level":	"Burning Paris",
+		"subcats":	"Difficulty: Hard, Game Length: Medium, Perk: Multiple",
+		"primary_t":	950,
+		"players":	"r00t_b33r, YouCanLickMySocks",
+		"players_data":	[{
+				"name":	"r00t_b33r",
+				"weblink":	"https://www.speedrun.com/users/r00t_b33r",
+				"image":	"https://www.speedrun.com/static/user/xy5r1zy8/image.png?v=4d33a49"
+			}, {
+				"name":	"YouCanLickMySocks",
+				"weblink":	"https://www.speedrun.com/users/YouCanLickMySocks",
+				"image":	"https://www.speedrun.com/static/user/jn241yqj/image.png?v=c910635"
+			}],
+		"weblink":	"https://www.speedrun.com/killing_floor_2/runs/m74k9ewm"
+	}, {
+		"run_id":	"zg5kx1ny",
+		"verified_epoch":	1796254052,
+		"verified_iso":	"2026-12-02T23:27:32Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"70",
+		"subcats":	"",
+		"primary_t":	15.705,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/zg5kx1ny"
+	}, {
+		"run_id":	"yl80o23z",
+		"verified_epoch":	1796253999,
+		"verified_iso":	"2026-12-02T23:26:39Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"69",
+		"subcats":	"",
+		"primary_t":	9.545,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/yl80o23z"
+	}, {
+		"run_id":	"yw94059m",
+		"verified_epoch":	1796253865,
+		"verified_iso":	"2026-12-02T23:24:25Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"68",
+		"subcats":	"",
+		"primary_t":	10.364,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/yw94059m"
+	}, {
+		"run_id":	"yvd325ey",
+		"verified_epoch":	1796253770,
+		"verified_iso":	"2026-12-02T23:22:50Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"67",
+		"subcats":	"",
+		"primary_t":	12.114,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/yvd325ey"
+	}, {
+		"run_id":	"zx14l25y",
+		"verified_epoch":	1796253755,
+		"verified_iso":	"2026-12-02T23:22:35Z",
+		"game":	"Celeste",
+		"game_cover":	"https://www.speedrun.com/static/game/o1y9j9v6/cover.png?v=9003452",
+		"category":	"All Hearts",
+		"level":	"",
+		"subcats":	"Version: 1.4.1.0",
+		"primary_t":	7835.028,
+		"players":	"EiergottTV_X2",
+		"players_data":	[{
+				"name":	"EiergottTV_X2",
+				"weblink":	"https://www.speedrun.com/users/EiergottTV_X2",
+				"image":	"https://www.speedrun.com/static/user/8d0o0dlx/image.png?v=0f0d56f"
+			}],
+		"weblink":	"https://www.speedrun.com/celeste/runs/zx14l25y"
+	}, {
+		"run_id":	"zg57670y",
+		"verified_epoch":	1796253753,
+		"verified_iso":	"2026-12-02T23:22:33Z",
+		"game":	"Casualties: Unknown",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qpv20d/cover.png?v=2efecaf",
+		"category":	"Extras",
+		"level":	"",
+		"subcats":	"Difficulties: Relaxed, Endings: Bio-pod, Character: Expie",
+		"primary_t":	1374.599,
+		"players":	"CasualTees",
+		"players_data":	[{
+				"name":	"CasualTees",
+				"weblink":	"https://www.speedrun.com/users/CasualTees",
+				"image":	"https://www.speedrun.com/static/user/8rr4dlw8/image.png?v=b2fad48"
+			}],
+		"weblink":	"https://www.speedrun.com/Casualties_Unknown/runs/zg57670y"
+	}, {
+		"run_id":	"z0g16k8y",
+		"verified_epoch":	1796253704,
+		"verified_iso":	"2026-12-02T23:21:44Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"66",
+		"subcats":	"",
+		"primary_t":	20.75,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/z0g16k8y"
+	}, {
+		"run_id":	"y2o1vrwm",
+		"verified_epoch":	1796253580,
+		"verified_iso":	"2026-12-02T23:19:40Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"65",
+		"subcats":	"",
+		"primary_t":	20.682,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/y2o1vrwm"
+	}, {
+		"run_id":	"zqlrg58y",
+		"verified_epoch":	1796253525,
+		"verified_iso":	"2026-12-02T23:18:45Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"64",
+		"subcats":	"",
+		"primary_t":	21.295,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/zqlrg58y"
+	}, {
+		"run_id":	"z1e1nv7y",
+		"verified_epoch":	1796253460,
+		"verified_iso":	"2026-12-02T23:17:40Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=e60b5bf",
+		"category":	"ve1.4",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: v1.2/v1.3, Seed System: Set Seed, Sub-category: Any% Glitchless, Difficulty: No Granny, Grandpa: No Grandpa, Difficulty (No Granny): Easy",
+		"primary_t":	17.567,
+		"players":	"Whit_The_Man",
+		"players_data":	[{
+				"name":	"Whit_The_Man",
+				"weblink":	"https://www.speedrun.com/users/Whit_The_Man",
+				"image":	"https://www.speedrun.com/static/user/8gyrr618/image.png?v=bbe1d5a"
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/z1e1nv7y"
+	}, {
+		"run_id":	"zx1k658y",
+		"verified_epoch":	1796253437,
+		"verified_iso":	"2026-12-02T23:17:17Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"63",
+		"subcats":	"",
+		"primary_t":	6.386,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/zx1k658y"
+	}, {
+		"run_id":	"mrge457z",
+		"verified_epoch":	1796253392,
+		"verified_iso":	"2026-12-02T23:16:32Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"62",
+		"subcats":	"",
+		"primary_t":	13.227,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/mrge457z"
+	}, {
+		"run_id":	"m7kq8vwz",
+		"verified_epoch":	1796253322,
+		"verified_iso":	"2026-12-02T23:15:22Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"61",
+		"subcats":	"",
+		"primary_t":	9.955,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/m7kq8vwz"
+	}, {
+		"run_id":	"mk627r5z",
+		"verified_epoch":	1796253269,
+		"verified_iso":	"2026-12-02T23:14:29Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"60",
+		"subcats":	"",
+		"primary_t":	22.295,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/mk627r5z"
+	}, {
+		"run_id":	"m7kq540z",
+		"verified_epoch":	1796253250,
+		"verified_iso":	"2026-12-02T23:14:10Z",
+		"game":	"Metal Gear Solid 4: Guns of the Patriots",
+		"game_cover":	"https://www.speedrun.com/static/game/pd07yv6e/cover.png?v=06b8fda",
+		"category":	"Multi Segment",
+		"level":	"",
+		"subcats":	"Difficulty: The Boss Extreme, Run Type: New Game+, Rank: Big Boss",
+		"primary_t":	5388,
+		"players":	"seele1111",
+		"players_data":	[{
+				"name":	"seele1111",
+				"weblink":	"https://www.speedrun.com/users/seele1111",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/mgs4/runs/m7kq540z"
+	}, {
+		"run_id":	"z1ej87ry",
+		"verified_epoch":	1796253202,
+		"verified_iso":	"2026-12-02T23:13:22Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"59",
+		"subcats":	"",
+		"primary_t":	1.182,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/z1ej87ry"
+	}, {
+		"run_id":	"yjv8nggy",
+		"verified_epoch":	1796253173,
+		"verified_iso":	"2026-12-02T23:12:53Z",
+		"game":	"Cover Orange: Journey: Space",
+		"game_cover":	"https://www.speedrun.com/static/game/pd0n2901/cover.png?v=157039a",
+		"category":	"Any% Glitchless",
+		"level":	"1",
+		"subcats":	"",
+		"primary_t":	21.667,
+		"players":	"4shl3y",
+		"players_data":	[{
+				"name":	"4shl3y",
+				"weblink":	"https://www.speedrun.com/users/4shl3y",
+				"image":	"https://www.speedrun.com/static/user/8grk0zyx/image.png?v=4b3933b"
+			}],
+		"weblink":	"https://www.speedrun.com/cojs/runs/yjv8nggy"
+	}, {
+		"run_id":	"yowj95jz",
+		"verified_epoch":	1796253150,
+		"verified_iso":	"2026-12-02T23:12:30Z",
+		"game":	"Spider Guy",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zq586/cover.png?v=0dd98b9",
+		"category":	"Any%",
+		"level":	"58",
+		"subcats":	"",
+		"primary_t":	8.545,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/Spider_Guy/runs/yowj95jz"
+	}, {
 		"run_id":	"yl80o53z",
 		"verified_epoch":	1796253105,
 		"verified_iso":	"2026-12-02T23:11:45Z",
@@ -15075,528 +15542,4 @@
 				"image":	""
 			}],
 		"weblink":	"https://www.speedrun.com/line_driver/runs/yvdgxk8y"
-	}, {
-		"run_id":	"y617e40m",
-		"verified_epoch":	1796168256,
-		"verified_iso":	"2026-12-01T23:37:36Z",
-		"game":	"Line Driver",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gno251/cover.png?v=e818000",
-		"category":	"All Stars",
-		"level":	"Levels 61-80",
-		"subcats":	"vehicle ILS: Ski",
-		"primary_t":	61.733,
-		"players":	"Svayom",
-		"players_data":	[{
-				"name":	"Svayom",
-				"weblink":	"https://www.speedrun.com/users/Svayom",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/line_driver/runs/y617e40m"
-	}, {
-		"run_id":	"z1e1099y",
-		"verified_epoch":	1796168195,
-		"verified_iso":	"2026-12-01T23:36:35Z",
-		"game":	"Granny: Legacy – Co-op Mod",
-		"game_cover":	"https://www.speedrun.com/static/game/m1m7owj1/cover.png?v=a0c6a66",
-		"category":	"ve1.8",
-		"level":	"",
-		"subcats":	"Players: 2P, Difficulty : No Granny, Seed System: Preset, Grandpa: No Grandpa, Sub-category: Glitched%, Ending: Door Ending",
-		"primary_t":	44.683,
-		"players":	"Giovapro7YT, Falzenrg",
-		"players_data":	[{
-				"name":	"Giovapro7YT",
-				"weblink":	"https://www.speedrun.com/users/Giovapro7YT",
-				"image":	"https://www.speedrun.com/static/user/jpywvz2j/image.png?v=582d6db"
-			}, {
-				"name":	"Falzenrg",
-				"weblink":	"https://www.speedrun.com/users/Falzenrg",
-				"image":	"https://www.speedrun.com/static/user/x7y1or0x/image.png?v=5d5112e"
-			}],
-		"weblink":	"https://www.speedrun.com/_Granny_Legacy__Coop_Mod/runs/z1e1099y"
-	}, {
-		"run_id":	"z0g3j18y",
-		"verified_epoch":	1796168189,
-		"verified_iso":	"2026-12-01T23:36:29Z",
-		"game":	"Overwatch (2026)",
-		"game_cover":	"https://www.speedrun.com/static/game/9do8nnk1/cover.png?v=766c86f",
-		"category":	"Competitive Play",
-		"level":	"Samoa",
-		"subcats":	"Platform: PC, Mode: Open Queue",
-		"primary_t":	390.3,
-		"players":	"liming_ng",
-		"players_data":	[{
-				"name":	"liming_ng",
-				"weblink":	"https://www.speedrun.com/users/liming_ng",
-				"image":	"https://www.speedrun.com/static/user/8qzrn6q8/image.png?v=1d778a9"
-			}],
-		"weblink":	"https://www.speedrun.com/overwatch2026/runs/z0g3j18y"
-	}, {
-		"run_id":	"zx1kkq8y",
-		"verified_epoch":	1796168027,
-		"verified_iso":	"2026-12-01T23:33:47Z",
-		"game":	"Crimsonland",
-		"game_cover":	"https://www.speedrun.com/static/game/v1po3446/cover.png?v=91c3289",
-		"category":	"Any% No Hit",
-		"level":	"6.3: The Fortress",
-		"subcats":	"Version: Re-release (2014), Difficulty: Normal",
-		"primary_t":	33,
-		"players":	"Laggusmaximus",
-		"players_data":	[{
-				"name":	"Laggusmaximus",
-				"weblink":	"https://www.speedrun.com/users/Laggusmaximus",
-				"image":	"https://www.speedrun.com/static/user/jmzm2kyx/image.png?v=757136d"
-			}],
-		"weblink":	"https://www.speedrun.com/crimsonland/runs/zx1kkq8y"
-	}, {
-		"run_id":	"mrgeev7z",
-		"verified_epoch":	1796168017,
-		"verified_iso":	"2026-12-01T23:33:37Z",
-		"game":	"Crimsonland",
-		"game_cover":	"https://www.speedrun.com/static/game/v1po3446/cover.png?v=91c3289",
-		"category":	"Any%",
-		"level":	"6.3: The Fortress",
-		"subcats":	"Version: Re-release (2014), Difficulty: Normal",
-		"primary_t":	33,
-		"players":	"Laggusmaximus",
-		"players_data":	[{
-				"name":	"Laggusmaximus",
-				"weblink":	"https://www.speedrun.com/users/Laggusmaximus",
-				"image":	"https://www.speedrun.com/static/user/jmzm2kyx/image.png?v=757136d"
-			}],
-		"weblink":	"https://www.speedrun.com/crimsonland/runs/mrgeev7z"
-	}, {
-		"run_id":	"m7kpew0z",
-		"verified_epoch":	1796167935,
-		"verified_iso":	"2026-12-01T23:32:15Z",
-		"game":	"Granny: Legacy – Co-op Mod",
-		"game_cover":	"https://www.speedrun.com/static/game/m1m7owj1/cover.png?v=a0c6a66",
-		"category":	"ve1.7",
-		"level":	"",
-		"subcats":	"Players: 2P, Difficulty: Extreme, Seed System: Preset, Grandpa: No Grandpa, Sub-category: Glitchless%, Ending: Car Ending",
-		"primary_t":	163.333,
-		"players":	"wkkk, doduwdsj",
-		"players_data":	[{
-				"name":	"wkkk",
-				"weblink":	"https://www.speedrun.com/users/wkkk",
-				"image":	"https://www.speedrun.com/static/user/jolzr23j/image.png?v=e091d1a"
-			}, {
-				"name":	"doduwdsj",
-				"weblink":	"https://www.speedrun.com/users/doduwdsj",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/_Granny_Legacy__Coop_Mod/runs/m7kpew0z"
-	}, {
-		"run_id":	"z5q17j5z",
-		"verified_epoch":	1796167453,
-		"verified_iso":	"2026-12-01T23:24:13Z",
-		"game":	"Doom (Kex Port)",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0ny8w1/cover.png?v=0905f49",
-		"category":	"NoMonsters",
-		"level":	"Plutonia Map 2: Well of Souls",
-		"subcats":	"Input / Player Count: Solo, Controller",
-		"primary_t":	54.34,
-		"players":	"OMTonyG",
-		"players_data":	[{
-				"name":	"OMTonyG",
-				"weblink":	"https://www.speedrun.com/users/OMTonyG",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Doom_Kex_Port/runs/z5q17j5z"
-	}, {
-		"run_id":	"y9r25nry",
-		"verified_epoch":	1796167415,
-		"verified_iso":	"2026-12-01T23:23:35Z",
-		"game":	"Doom (Kex Port)",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0ny8w1/cover.png?v=0905f49",
-		"category":	"NoMonsters",
-		"level":	"Plutonia Map 3: Aztec",
-		"subcats":	"Input / Player Count: Solo, Controller",
-		"primary_t":	68.42,
-		"players":	"OMTonyG",
-		"players_data":	[{
-				"name":	"OMTonyG",
-				"weblink":	"https://www.speedrun.com/users/OMTonyG",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Doom_Kex_Port/runs/y9r25nry"
-	}, {
-		"run_id":	"yvdj3o8y",
-		"verified_epoch":	1796167357,
-		"verified_iso":	"2026-12-01T23:22:37Z",
-		"game":	"Doom (Kex Port)",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0ny8w1/cover.png?v=0905f49",
-		"category":	"NoMonsters",
-		"level":	"Plutonia Map 10: Onslaught",
-		"subcats":	"Input / Player Count: Solo, Controller",
-		"primary_t":	23.82,
-		"players":	"OMTonyG",
-		"players_data":	[{
-				"name":	"OMTonyG",
-				"weblink":	"https://www.speedrun.com/users/OMTonyG",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Doom_Kex_Port/runs/yvdj3o8y"
-	}, {
-		"run_id":	"y61pl3pm",
-		"verified_epoch":	1796167321,
-		"verified_iso":	"2026-12-01T23:22:01Z",
-		"game":	"Doom (Kex Port)",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0ny8w1/cover.png?v=0905f49",
-		"category":	"NoMonsters",
-		"level":	"Plutonia Map 1: Congo",
-		"subcats":	"Input / Player Count: Solo, Controller",
-		"primary_t":	12.28,
-		"players":	"OMTonyG",
-		"players_data":	[{
-				"name":	"OMTonyG",
-				"weblink":	"https://www.speedrun.com/users/OMTonyG",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Doom_Kex_Port/runs/y61pl3pm"
-	}, {
-		"run_id":	"y4d33oqy",
-		"verified_epoch":	1796167290,
-		"verified_iso":	"2026-12-01T23:21:30Z",
-		"game":	"Doom (Kex Port)",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0ny8w1/cover.png?v=0905f49",
-		"category":	"UV-Speed",
-		"level":	"Plutonia Map 18: Neurosphere",
-		"subcats":	"Input / Player Count: Solo, Controller",
-		"primary_t":	7.17,
-		"players":	"OMTonyG",
-		"players_data":	[{
-				"name":	"OMTonyG",
-				"weblink":	"https://www.speedrun.com/users/OMTonyG",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Doom_Kex_Port/runs/y4d33oqy"
-	}, {
-		"run_id":	"zg57nney",
-		"verified_epoch":	1796167271,
-		"verified_iso":	"2026-12-01T23:21:11Z",
-		"game":	"Doom (Kex Port)",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0ny8w1/cover.png?v=0905f49",
-		"category":	"UV-Speed",
-		"level":	"Sigil II E6M3: Twilight Desolation (Secret Exit)",
-		"subcats":	"Input / Player Count: Solo, Controller",
-		"primary_t":	4.28,
-		"players":	"Puke",
-		"players_data":	[{
-				"name":	"Puke",
-				"weblink":	"https://www.speedrun.com/users/Puke",
-				"image":	"https://www.speedrun.com/static/user/18qzgdw8/image.png?v=7e38369"
-			}],
-		"weblink":	"https://www.speedrun.com/Doom_Kex_Port/runs/zg57nney"
-	}, {
-		"run_id":	"yd736wxy",
-		"verified_epoch":	1796167241,
-		"verified_iso":	"2026-12-01T23:20:41Z",
-		"game":	"Doom (Kex Port)",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0ny8w1/cover.png?v=0905f49",
-		"category":	"NoMonsters",
-		"level":	"Plutonia Map 21: Slayer",
-		"subcats":	"Input / Player Count: Solo, Controller",
-		"primary_t":	8.2,
-		"players":	"OMTonyG",
-		"players_data":	[{
-				"name":	"OMTonyG",
-				"weblink":	"https://www.speedrun.com/users/OMTonyG",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Doom_Kex_Port/runs/yd736wxy"
-	}, {
-		"run_id":	"mk692xvz",
-		"verified_epoch":	1796167219,
-		"verified_iso":	"2026-12-01T23:20:19Z",
-		"game":	"Doom (Kex Port)",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0ny8w1/cover.png?v=0905f49",
-		"category":	"NoMonsters",
-		"level":	"TNT Map 4: Wormhole",
-		"subcats":	"Input / Player Count: Solo, Controller",
-		"primary_t":	6.28,
-		"players":	"OMTonyG",
-		"players_data":	[{
-				"name":	"OMTonyG",
-				"weblink":	"https://www.speedrun.com/users/OMTonyG",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Doom_Kex_Port/runs/mk692xvz"
-	}, {
-		"run_id":	"z1e1jw9y",
-		"verified_epoch":	1796167200,
-		"verified_iso":	"2026-12-01T23:20:00Z",
-		"game":	"Doom (Kex Port)",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0ny8w1/cover.png?v=0905f49",
-		"category":	"NoMonsters",
-		"level":	"Master Levels Map 2: Canyon",
-		"subcats":	"Input / Player Count: Solo, Controller",
-		"primary_t":	10.2,
-		"players":	"OMTonyG",
-		"players_data":	[{
-				"name":	"OMTonyG",
-				"weblink":	"https://www.speedrun.com/users/OMTonyG",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Doom_Kex_Port/runs/z1e1jw9y"
-	}, {
-		"run_id":	"meqxk3qm",
-		"verified_epoch":	1796167071,
-		"verified_iso":	"2026-12-01T23:17:51Z",
-		"game":	"Crash Bash",
-		"game_cover":	"https://www.speedrun.com/static/game/yo1yq2dq/cover.png?v=11d42f0",
-		"category":	"2 Player 201%",
-		"level":	"",
-		"subcats":	"Player 1: Coco, Player 2: Kong, Memory Manipulation: No MM, Controllers: 2C",
-		"primary_t":	25039,
-		"players":	"McCrodi, buggle",
-		"players_data":	[{
-				"name":	"McCrodi",
-				"weblink":	"https://www.speedrun.com/users/McCrodi",
-				"image":	"https://www.speedrun.com/static/user/0jmo76y8/image.png?v=fe797e0"
-			}, {
-				"name":	"buggle",
-				"weblink":	"https://www.speedrun.com/users/buggle",
-				"image":	"https://www.speedrun.com/static/user/y8dzl3mj/image.png?v=7c9f740"
-			}],
-		"weblink":	"https://www.speedrun.com/crashbash/runs/meqxk3qm"
-	}, {
-		"run_id":	"y61llqjm",
-		"verified_epoch":	1796167070,
-		"verified_iso":	"2026-12-01T23:17:50Z",
-		"game":	"Dwelling of Locks",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gn52o1/cover.png?v=159a1a1",
-		"category":	"Endless",
-		"level":	"75 Doors",
-		"subcats":	"Player Number: 9+ Players, Items: Items, Version: 1.20.0",
-		"primary_t":	5247.75,
-		"players":	"Elims, ApricotRaven777, 6vx8, Nype, kayli, Khaosin, @AmyLou610, @animeandosu, @CartofPrajitMcdonald",
-		"players_data":	[{
-				"name":	"Elims",
-				"weblink":	"https://www.speedrun.com/users/Elims",
-				"image":	"https://www.speedrun.com/static/user/qjoqz4e8/image.png?v=21b5f22"
-			}, {
-				"name":	"ApricotRaven777",
-				"weblink":	"https://www.speedrun.com/users/ApricotRaven777",
-				"image":	"https://www.speedrun.com/static/user/xz5n414x/image.png?v=d972aa1"
-			}, {
-				"name":	"6vx8",
-				"weblink":	"https://www.speedrun.com/users/6vx8",
-				"image":	"https://www.speedrun.com/static/user/jm3y6en8/image.png?v=cc72314"
-			}, {
-				"name":	"Nype",
-				"weblink":	"https://www.speedrun.com/users/Nype",
-				"image":	"https://www.speedrun.com/static/user/x3wyvw2j/image.png?v=6c09e62"
-			}, {
-				"name":	"kayli",
-				"weblink":	"https://www.speedrun.com/users/kayli",
-				"image":	"https://www.speedrun.com/static/user/xy57n7v8/image.png?v=77831c2"
-			}, {
-				"name":	"Khaosin",
-				"weblink":	"https://www.speedrun.com/users/Khaosin",
-				"image":	"https://www.speedrun.com/static/user/xzy16w4j/image.png?v=a1a0584"
-			}, {
-				"name":	"@AmyLou610",
-				"weblink":	"",
-				"image":	""
-			}, {
-				"name":	"@animeandosu",
-				"weblink":	"",
-				"image":	""
-			}, {
-				"name":	"@CartofPrajitMcdonald",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/dol/runs/y61llqjm"
-	}, {
-		"run_id":	"yvd3grxy",
-		"verified_epoch":	1796167018,
-		"verified_iso":	"2026-12-01T23:16:58Z",
-		"game":	"Crash Bash",
-		"game_cover":	"https://www.speedrun.com/static/game/yo1yq2dq/cover.png?v=11d42f0",
-		"category":	"2 Player All Trophies",
-		"level":	"",
-		"subcats":	"Player 1: Coco, Player 2: Kong, Memory Manipulation: No MM, Controllers: 2C",
-		"primary_t":	13645,
-		"players":	"McCrodi, buggle",
-		"players_data":	[{
-				"name":	"McCrodi",
-				"weblink":	"https://www.speedrun.com/users/McCrodi",
-				"image":	"https://www.speedrun.com/static/user/0jmo76y8/image.png?v=fe797e0"
-			}, {
-				"name":	"buggle",
-				"weblink":	"https://www.speedrun.com/users/buggle",
-				"image":	"https://www.speedrun.com/static/user/y8dzl3mj/image.png?v=7c9f740"
-			}],
-		"weblink":	"https://www.speedrun.com/crashbash/runs/yvd3grxy"
-	}, {
-		"run_id":	"y4d11kky",
-		"verified_epoch":	1796166985,
-		"verified_iso":	"2026-12-01T23:16:25Z",
-		"game":	"Dwelling of Locks",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gn52o1/cover.png?v=159a1a1",
-		"category":	"Endless",
-		"level":	"50 Doors",
-		"subcats":	"Player Number: 9+ Players, Items: Items, Version: 1.20.0",
-		"primary_t":	3270.783,
-		"players":	"Elims, ApricotRaven777, 6vx8, Nype, kayli, Khaosin, @AmyLou610, @animeandosu, @CartofPrajitMcdonald",
-		"players_data":	[{
-				"name":	"Elims",
-				"weblink":	"https://www.speedrun.com/users/Elims",
-				"image":	"https://www.speedrun.com/static/user/qjoqz4e8/image.png?v=21b5f22"
-			}, {
-				"name":	"ApricotRaven777",
-				"weblink":	"https://www.speedrun.com/users/ApricotRaven777",
-				"image":	"https://www.speedrun.com/static/user/xz5n414x/image.png?v=d972aa1"
-			}, {
-				"name":	"6vx8",
-				"weblink":	"https://www.speedrun.com/users/6vx8",
-				"image":	"https://www.speedrun.com/static/user/jm3y6en8/image.png?v=cc72314"
-			}, {
-				"name":	"Nype",
-				"weblink":	"https://www.speedrun.com/users/Nype",
-				"image":	"https://www.speedrun.com/static/user/x3wyvw2j/image.png?v=6c09e62"
-			}, {
-				"name":	"kayli",
-				"weblink":	"https://www.speedrun.com/users/kayli",
-				"image":	"https://www.speedrun.com/static/user/xy57n7v8/image.png?v=77831c2"
-			}, {
-				"name":	"Khaosin",
-				"weblink":	"https://www.speedrun.com/users/Khaosin",
-				"image":	"https://www.speedrun.com/static/user/xzy16w4j/image.png?v=a1a0584"
-			}, {
-				"name":	"@AmyLou610",
-				"weblink":	"",
-				"image":	""
-			}, {
-				"name":	"@animeandosu",
-				"weblink":	"",
-				"image":	""
-			}, {
-				"name":	"@CartofPrajitMcdonald",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/dol/runs/y4d11kky"
-	}, {
-		"run_id":	"z5q1p7ez",
-		"verified_epoch":	1796166972,
-		"verified_iso":	"2026-12-01T23:16:12Z",
-		"game":	"Overwatch (2026)",
-		"game_cover":	"https://www.speedrun.com/static/game/9do8nnk1/cover.png?v=766c86f",
-		"category":	"Competitive Play",
-		"level":	"Shambali Monastery",
-		"subcats":	"Platform: PC, Mode: Open Queue",
-		"primary_t":	395.867,
-		"players":	"liming_ng",
-		"players_data":	[{
-				"name":	"liming_ng",
-				"weblink":	"https://www.speedrun.com/users/liming_ng",
-				"image":	"https://www.speedrun.com/static/user/8qzrn6q8/image.png?v=1d778a9"
-			}],
-		"weblink":	"https://www.speedrun.com/overwatch2026/runs/z5q1p7ez"
-	}, {
-		"run_id":	"z5q1e6jz",
-		"verified_epoch":	1796166969,
-		"verified_iso":	"2026-12-01T23:16:09Z",
-		"game":	"Brush Burial: Gutter World",
-		"game_cover":	"https://www.speedrun.com/static/game/nd27qlv1/cover.png?v=517937e",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"OOB?: Inbounds",
-		"primary_t":	177.533,
-		"players":	"AnnieMaeHonkers",
-		"players_data":	[{
-				"name":	"AnnieMaeHonkers",
-				"weblink":	"https://www.speedrun.com/users/AnnieMaeHonkers",
-				"image":	"https://www.speedrun.com/static/user/8679d7qj/image.png?v=f23c160"
-			}],
-		"weblink":	"https://www.speedrun.com/Brush_Burial_2/runs/z5q1e6jz"
-	}, {
-		"run_id":	"zqlr679y",
-		"verified_epoch":	1796166888,
-		"verified_iso":	"2026-12-01T23:14:48Z",
-		"game":	"Crash Bash",
-		"game_cover":	"https://www.speedrun.com/static/game/yo1yq2dq/cover.png?v=11d42f0",
-		"category":	"2 Player Any%",
-		"level":	"",
-		"subcats":	"Player 1: Coco, Player 2: Kong, Memory Manipulation: No MM, Controllers: 2C",
-		"primary_t":	6595,
-		"players":	"McCrodi, buggle",
-		"players_data":	[{
-				"name":	"McCrodi",
-				"weblink":	"https://www.speedrun.com/users/McCrodi",
-				"image":	"https://www.speedrun.com/static/user/0jmo76y8/image.png?v=fe797e0"
-			}, {
-				"name":	"buggle",
-				"weblink":	"https://www.speedrun.com/users/buggle",
-				"image":	"https://www.speedrun.com/static/user/y8dzl3mj/image.png?v=7c9f740"
-			}],
-		"weblink":	"https://www.speedrun.com/crashbash/runs/zqlr679y"
-	}, {
-		"run_id":	"mk622q5z",
-		"verified_epoch":	1796166820,
-		"verified_iso":	"2026-12-01T23:13:40Z",
-		"game":	"Dwelling of Locks",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gn52o1/cover.png?v=159a1a1",
-		"category":	"Endless",
-		"level":	"25 Doors",
-		"subcats":	"Player Number: 9+ Players, Items: Items, Version: 1.20.0",
-		"primary_t":	1784.017,
-		"players":	"Elims, ApricotRaven777, 6vx8, Nype, kayli, Khaosin, @AmyLou610, @animeandosu, @CartofPrajitMcdonald",
-		"players_data":	[{
-				"name":	"Elims",
-				"weblink":	"https://www.speedrun.com/users/Elims",
-				"image":	"https://www.speedrun.com/static/user/qjoqz4e8/image.png?v=21b5f22"
-			}, {
-				"name":	"ApricotRaven777",
-				"weblink":	"https://www.speedrun.com/users/ApricotRaven777",
-				"image":	"https://www.speedrun.com/static/user/xz5n414x/image.png?v=d972aa1"
-			}, {
-				"name":	"6vx8",
-				"weblink":	"https://www.speedrun.com/users/6vx8",
-				"image":	"https://www.speedrun.com/static/user/jm3y6en8/image.png?v=cc72314"
-			}, {
-				"name":	"Nype",
-				"weblink":	"https://www.speedrun.com/users/Nype",
-				"image":	"https://www.speedrun.com/static/user/x3wyvw2j/image.png?v=6c09e62"
-			}, {
-				"name":	"kayli",
-				"weblink":	"https://www.speedrun.com/users/kayli",
-				"image":	"https://www.speedrun.com/static/user/xy57n7v8/image.png?v=77831c2"
-			}, {
-				"name":	"Khaosin",
-				"weblink":	"https://www.speedrun.com/users/Khaosin",
-				"image":	"https://www.speedrun.com/static/user/xzy16w4j/image.png?v=a1a0584"
-			}, {
-				"name":	"@AmyLou610",
-				"weblink":	"",
-				"image":	""
-			}, {
-				"name":	"@animeandosu",
-				"weblink":	"",
-				"image":	""
-			}, {
-				"name":	"@CartofPrajitMcdonald",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/dol/runs/mk622q5z"
-	}, {
-		"run_id":	"y9r55kny",
-		"verified_epoch":	1796166741,
-		"verified_iso":	"2026-12-01T23:12:21Z",
-		"game":	"Derealization",
-		"game_cover":	"https://www.speedrun.com/static/game/268pwz5d/cover.png?v=fd3d1f5",
-		"category":	"Solo",
-		"level":	"Metro Station",
-		"subcats":	"",
-		"primary_t":	16.521,
-		"players":	"wyqq",
-		"players_data":	[{
-				"name":	"wyqq",
-				"weblink":	"https://www.speedrun.com/users/wyqq",
-				"image":	"https://www.speedrun.com/static/user/8r6qw4g8/image.png?v=63814f8"
-			}],
-		"weblink":	"https://www.speedrun.com/Derealization/runs/y9r55kny"
 	}]
