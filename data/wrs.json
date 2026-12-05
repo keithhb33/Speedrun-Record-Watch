@@ -1,4 +1,556 @@
 [{
+		"run_id":	"zqlr2v5y",
+		"verified_epoch":	1796501191,
+		"verified_iso":	"2026-12-05T20:06:31Z",
+		"game":	"Marathon Recompiled",
+		"game_cover":	"https://www.speedrun.com/static/game/w6j9n54d/cover.png?v=377359c",
+		"category":	"Shadow",
+		"level":	"Tropical Jungle",
+		"subcats":	"Category: Normal, Control Method: Controller",
+		"primary_t":	23.583,
+		"players":	"Nick867",
+		"players_data":	[{
+				"name":	"Nick867",
+				"weblink":	"https://www.speedrun.com/users/Nick867",
+				"image":	"https://www.speedrun.com/static/user/pj0rp59j/image.png?v=52825ba"
+			}],
+		"weblink":	"https://www.speedrun.com/sonic06recompiled/runs/zqlr2v5y"
+	}, {
+		"run_id":	"zg5kogvy",
+		"verified_epoch":	1796501094,
+		"verified_iso":	"2026-12-05T20:04:54Z",
+		"game":	"DIY Dadish",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zl246/cover.png?v=46f0d24",
+		"category":	"Any%",
+		"level":	"Desert Bus",
+		"subcats":	"",
+		"primary_t":	5975,
+		"players":	"Electroproton",
+		"players_data":	[{
+				"name":	"Electroproton",
+				"weblink":	"https://www.speedrun.com/users/Electroproton",
+				"image":	"https://www.speedrun.com/static/user/8r6r6zq8/image.png?v=bfab6a0"
+			}],
+		"weblink":	"https://www.speedrun.com/DIY_Dadish/runs/zg5kogvy"
+	}, {
+		"run_id":	"y61le5jm",
+		"verified_epoch":	1796501081,
+		"verified_iso":	"2026-12-05T20:04:41Z",
+		"game":	"DIY Dadish",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zl246/cover.png?v=46f0d24",
+		"category":	"Any%",
+		"level":	"Tech Gym",
+		"subcats":	"",
+		"primary_t":	28.15,
+		"players":	"Electroproton",
+		"players_data":	[{
+				"name":	"Electroproton",
+				"weblink":	"https://www.speedrun.com/users/Electroproton",
+				"image":	"https://www.speedrun.com/static/user/8r6r6zq8/image.png?v=bfab6a0"
+			}],
+		"weblink":	"https://www.speedrun.com/DIY_Dadish/runs/y61le5jm"
+	}, {
+		"run_id":	"y871ovnz",
+		"verified_epoch":	1796500994,
+		"verified_iso":	"2026-12-05T20:03:14Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"Wild West Quadrant 2",
+		"subcats":	"",
+		"primary_t":	18.55,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/y871ovnz"
+	}, {
+		"run_id":	"y61lg6jm",
+		"verified_epoch":	1796500992,
+		"verified_iso":	"2026-12-05T20:03:12Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"Wild West Quadrant 1",
+		"subcats":	"",
+		"primary_t":	17.68,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/y61lg6jm"
+	}, {
+		"run_id":	"zqlr2g8y",
+		"verified_epoch":	1796500991,
+		"verified_iso":	"2026-12-05T20:03:11Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"The Pyramids of Mars 2",
+		"subcats":	"",
+		"primary_t":	21.95,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/zqlr2g8y"
+	}, {
+		"run_id":	"z5q7l0ez",
+		"verified_epoch":	1796500989,
+		"verified_iso":	"2026-12-05T20:03:09Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"The Pyramids of Mars 1",
+		"subcats":	"",
+		"primary_t":	43.8,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/z5q7l0ez"
+	}, {
+		"run_id":	"zx1kj68y",
+		"verified_epoch":	1796500987,
+		"verified_iso":	"2026-12-05T20:03:07Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"Off-World City Limits 2",
+		"subcats":	"",
+		"primary_t":	17.65,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/zx1kj68y"
+	}, {
+		"run_id":	"mk62o75z",
+		"verified_epoch":	1796500985,
+		"verified_iso":	"2026-12-05T20:03:05Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"Off-World City Limits 1",
+		"subcats":	"",
+		"primary_t":	22.08,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/mk62o75z"
+	}, {
+		"run_id":	"y9r5pnny",
+		"verified_epoch":	1796500983,
+		"verified_iso":	"2026-12-05T20:03:03Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"The North Pole Star 2",
+		"subcats":	"",
+		"primary_t":	38.4,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/y9r5pnny"
+	}, {
+		"run_id":	"yd76v90y",
+		"verified_epoch":	1796500981,
+		"verified_iso":	"2026-12-05T20:03:01Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"The North Pole Star 1",
+		"subcats":	"",
+		"primary_t":	24.69,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/yd76v90y"
+	}, {
+		"run_id":	"yowjq9jz",
+		"verified_epoch":	1796500979,
+		"verified_iso":	"2026-12-05T20:02:59Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"The Nebula",
+		"subcats":	"",
+		"primary_t":	13.48,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/yowjq9jz"
+	}, {
+		"run_id":	"zg5kjxny",
+		"verified_epoch":	1796500977,
+		"verified_iso":	"2026-12-05T20:02:57Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"Galactorama Park 2",
+		"subcats":	"",
+		"primary_t":	43.77,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/zg5kjxny"
+	}, {
+		"run_id":	"yj03e6nz",
+		"verified_epoch":	1796500974,
+		"verified_iso":	"2026-12-05T20:02:54Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"Galactorama Park 1",
+		"subcats":	"",
+		"primary_t":	20.68,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/yj03e6nz"
+	}, {
+		"run_id":	"yw94wd9m",
+		"verified_epoch":	1796500972,
+		"verified_iso":	"2026-12-05T20:02:52Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"The Asteroid Belt",
+		"subcats":	"",
+		"primary_t":	15.11,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/yw94wd9m"
+	}, {
+		"run_id":	"m3p1wgqz",
+		"verified_epoch":	1796500970,
+		"verified_iso":	"2026-12-05T20:02:50Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"Planet Acme 2",
+		"subcats":	"",
+		"primary_t":	20.95,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/m3p1wgqz"
+	}, {
+		"run_id":	"mk62o85z",
+		"verified_epoch":	1796500967,
+		"verified_iso":	"2026-12-05T20:02:47Z",
+		"game":	"Space Race",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx2mj41/cover.png?v=0921624",
+		"category":	"Time-Attack",
+		"level":	"Planet Acme 1",
+		"subcats":	"",
+		"primary_t":	11.97,
+		"players":	"aestheticvoid",
+		"players_data":	[{
+				"name":	"aestheticvoid",
+				"weblink":	"https://www.speedrun.com/users/aestheticvoid",
+				"image":	"https://www.speedrun.com/static/user/8ge5n61j/image.png?v=6d68aae"
+			}],
+		"weblink":	"https://www.speedrun.com/spacerace/runs/mk62o85z"
+	}, {
+		"run_id":	"zpj4k88z",
+		"verified_epoch":	1796500549,
+		"verified_iso":	"2026-12-05T19:55:49Z",
+		"game":	"Touhou Hisouten ~ Scarlet Weather Rhapsody",
+		"game_cover":	"https://www.speedrun.com/static/game/y650me1e/cover.png?v=5637157",
+		"category":	"Story Mode (Normal)",
+		"level":	"Yuyuko Saigyouji",
+		"subcats":	"",
+		"primary_t":	393,
+		"players":	"deva_x",
+		"players_data":	[{
+				"name":	"deva_x",
+				"weblink":	"https://www.speedrun.com/users/deva_x",
+				"image":	"https://www.speedrun.com/static/user/j0n20q38/image.png?v=647c65c"
+			}],
+		"weblink":	"https://www.speedrun.com/swr/runs/zpj4k88z"
+	}, {
+		"run_id":	"zx1kqrky",
+		"verified_epoch":	1796500502,
+		"verified_iso":	"2026-12-05T19:55:02Z",
+		"game":	"Tomb Raider III: Adventures of Lara Croft",
+		"game_cover":	"https://www.speedrun.com/static/game/nj1n2y1p/cover.png?v=7d26cce",
+		"category":	"Secrets",
+		"level":	"Crash Site",
+		"subcats":	"Platform: PC, Glitches: Glitches, NG+: No, Timer: IGT, Executable: Tomb Runner",
+		"primary_t":	130,
+		"players":	"Trxye",
+		"players_data":	[{
+				"name":	"Trxye",
+				"weblink":	"https://www.speedrun.com/users/Trxye",
+				"image":	"https://www.speedrun.com/static/user/xk42qg6j/image.png?v=2e84052"
+			}],
+		"weblink":	"https://www.speedrun.com/tr3/runs/zx1kqrky"
+	}, {
+		"run_id":	"zpj4rorz",
+		"verified_epoch":	1796500390,
+		"verified_iso":	"2026-12-05T19:53:10Z",
+		"game":	"Earth Defense Force 6",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gk0251/cover.png?v=5e707dd",
+		"category":	"Any%",
+		"level":	"04. Top Priority Extermination Order",
+		"subcats":	"Difficulty: Normal, Classes: Ranger, Item/HP Restrictions: Limited, Team Size: 2 Player, Platform: PC, AutoLoot: No",
+		"primary_t":	592,
+		"players":	"Corkyishard",
+		"players_data":	[{
+				"name":	"Corkyishard",
+				"weblink":	"https://www.speedrun.com/users/Corkyishard",
+				"image":	"https://www.speedrun.com/static/user/jopvzvnx/image.png?v=46fcf0f"
+			}],
+		"weblink":	"https://www.speedrun.com/EDF6/runs/zpj4rorz"
+	}, {
+		"run_id":	"y61lgd1m",
+		"verified_epoch":	1796500257,
+		"verified_iso":	"2026-12-05T19:50:57Z",
+		"game":	"Maid Cafe Coop",
+		"game_cover":	"https://www.speedrun.com/static/game/j1npg0l6/cover.png?v=4e5ae55",
+		"category":	"1 Expansion",
+		"level":	"",
+		"subcats":	"Runners: 3 runners",
+		"primary_t":	122.167,
+		"players":	"Wytew, Hakon_, Shnigoff",
+		"players_data":	[{
+				"name":	"Wytew",
+				"weblink":	"https://www.speedrun.com/users/Wytew",
+				"image":	"https://www.speedrun.com/static/user/8r67q0w8/image.png?v=e60cb09"
+			}, {
+				"name":	"Hakon_",
+				"weblink":	"https://www.speedrun.com/users/Hakon_",
+				"image":	"https://www.speedrun.com/static/user/x3wlk6ej/image.png?v=046c539"
+			}, {
+				"name":	"Shnigoff",
+				"weblink":	"https://www.speedrun.com/users/Shnigoff",
+				"image":	"https://www.speedrun.com/static/user/98rzpmgx/image.png?v=155f1f7"
+			}],
+		"weblink":	"https://www.speedrun.com/Maid_Cafe_Coop/runs/y61lgd1m"
+	}, {
+		"run_id":	"meqxnx8m",
+		"verified_epoch":	1796500248,
+		"verified_iso":	"2026-12-05T19:50:48Z",
+		"game":	"ULTRAKILL",
+		"game_cover":	"https://www.speedrun.com/static/game/369p3p81/cover.png?v=20432d0",
+		"category":	"P Rank",
+		"level":	"4-2: God Damn The Sun",
+		"subcats":	"Patch: -- EA 17d4 (4/25/26) --, Revamp Split: Post-Revamp, Extra Subcategory: Inbounds",
+		"primary_t":	33.787,
+		"players":	"geshem8",
+		"players_data":	[{
+				"name":	"geshem8",
+				"weblink":	"https://www.speedrun.com/users/geshem8",
+				"image":	"https://www.speedrun.com/static/user/j46oz7w8/image.png?v=25526eb"
+			}],
+		"weblink":	"https://www.speedrun.com/ultrakill/runs/meqxnx8m"
+	}, {
+		"run_id":	"m3p1je6z",
+		"verified_epoch":	1796500076,
+		"verified_iso":	"2026-12-05T19:47:56Z",
+		"game":	"GoldenEye 007 PC Port",
+		"game_cover":	"https://www.speedrun.com/static/game/268p559d/cover.png?v=2449bbe",
+		"category":	"Levels",
+		"level":	"Surface 2 LTK",
+		"subcats":	"",
+		"primary_t":	102,
+		"players":	"OneBushBoi",
+		"players_data":	[{
+				"name":	"OneBushBoi",
+				"weblink":	"https://www.speedrun.com/users/OneBushBoi",
+				"image":	"https://www.speedrun.com/static/user/jmyn5noj/image.png?v=12066b0"
+			}],
+		"weblink":	"https://www.speedrun.com/GoldenEye_007_PC_Port/runs/m3p1je6z"
+	}, {
+		"run_id":	"yw7wn39z",
+		"verified_epoch":	1796500056,
+		"verified_iso":	"2026-12-05T19:47:36Z",
+		"game":	"Earth Defense Force 6",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gk0251/cover.png?v=5e707dd",
+		"category":	"Any%",
+		"level":	"19. Operation K6",
+		"subcats":	"Difficulty: Normal, Classes: Ranger, Item/HP Restrictions: Limited, Team Size: Solo, Platform: PC, AutoLoot: Yes",
+		"primary_t":	397,
+		"players":	"Susan_Moonshadow",
+		"players_data":	[{
+				"name":	"Susan_Moonshadow",
+				"weblink":	"https://www.speedrun.com/users/Susan_Moonshadow",
+				"image":	"https://www.speedrun.com/static/user/v81zeqjp/image.png?v=0f56f8d"
+			}],
+		"weblink":	"https://www.speedrun.com/EDF6/runs/yw7wn39z"
+	}, {
+		"run_id":	"y4d1lpqy",
+		"verified_epoch":	1796499933,
+		"verified_iso":	"2026-12-05T19:45:33Z",
+		"game":	"GoldenEye 007 PC Port",
+		"game_cover":	"https://www.speedrun.com/static/game/268p559d/cover.png?v=2449bbe",
+		"category":	"Levels",
+		"level":	"Surface 2 DLTK",
+		"subcats":	"",
+		"primary_t":	110,
+		"players":	"OneBushBoi",
+		"players_data":	[{
+				"name":	"OneBushBoi",
+				"weblink":	"https://www.speedrun.com/users/OneBushBoi",
+				"image":	"https://www.speedrun.com/static/user/jmyn5noj/image.png?v=12066b0"
+			}],
+		"weblink":	"https://www.speedrun.com/GoldenEye_007_PC_Port/runs/y4d1lpqy"
+	}, {
+		"run_id":	"znl9eply",
+		"verified_epoch":	1796499872,
+		"verified_iso":	"2026-12-05T19:44:32Z",
+		"game":	"Earth Defense Force 6",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gk0251/cover.png?v=5e707dd",
+		"category":	"Any%",
+		"level":	"18. Crash the Ship",
+		"subcats":	"Difficulty: Normal, Classes: Ranger, Item/HP Restrictions: Limited, Team Size: Solo, Platform: PC, AutoLoot: Yes",
+		"primary_t":	362,
+		"players":	"Susan_Moonshadow",
+		"players_data":	[{
+				"name":	"Susan_Moonshadow",
+				"weblink":	"https://www.speedrun.com/users/Susan_Moonshadow",
+				"image":	"https://www.speedrun.com/static/user/v81zeqjp/image.png?v=0f56f8d"
+			}],
+		"weblink":	"https://www.speedrun.com/EDF6/runs/znl9eply"
+	}, {
+		"run_id":	"m3p1wo6z",
+		"verified_epoch":	1796499820,
+		"verified_iso":	"2026-12-05T19:43:40Z",
+		"game":	"GoldenEye: 007 (Wii) Recomp",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4789xd/cover.png?v=3da6d76",
+		"category":	"Operative",
+		"level":	"Dam",
+		"subcats":	"Playstyle: Half-Life Movement",
+		"primary_t":	198,
+		"players":	"cha0z",
+		"players_data":	[{
+				"name":	"cha0z",
+				"weblink":	"https://www.speedrun.com/users/cha0z",
+				"image":	"https://www.speedrun.com/static/user/7j404gw8/image.png?v=a9d7a86"
+			}],
+		"weblink":	"https://www.speedrun.com/GEWiiRecomp/runs/m3p1wo6z"
+	}, {
+		"run_id":	"znnr94lz",
+		"verified_epoch":	1796499781,
+		"verified_iso":	"2026-12-05T19:43:01Z",
+		"game":	"Sonic Riders Tournament Edition",
+		"game_cover":	"https://www.speedrun.com/static/game/v1pokp86/cover.png?v=c9cc0af",
+		"category":	"Tourney Legal",
+		"level":	"Sand Ruins",
+		"subcats":	"Version: 3.0, Character: Espio, Gear: G.U.N Gear",
+		"primary_t":	119.4,
+		"players":	"3MDK_Trouble",
+		"players_data":	[{
+				"name":	"3MDK_Trouble",
+				"weblink":	"https://www.speedrun.com/users/3MDK_Trouble",
+				"image":	"https://www.speedrun.com/static/user/xk4y4d2j/image.png?v=aa2de05"
+			}],
+		"weblink":	"https://www.speedrun.com/sonic_riders_tournament_edition/runs/znnr94lz"
+	}, {
+		"run_id":	"zpj4k18z",
+		"verified_epoch":	1796499730,
+		"verified_iso":	"2026-12-05T19:42:10Z",
+		"game":	"Granny XUI Breborn",
+		"game_cover":	"https://www.speedrun.com/static/game/j1np8896/cover.png?v=4abfd4e",
+		"category":	"ve1.8",
+		"level":	"",
+		"subcats":	"Plateform: PC, Difficulty: No Granny, Sub-category: Any% Glitchless, Ending: Car Ending, Games : New Version (Granny XUI Breborn), Preset: Preset 4, Grandpa: No Grandpa, Mirror Mode: Mirror Off, Dark: Dark Mode Off",
+		"primary_t":	268.833,
+		"players":	"hurtzzkkkj",
+		"players_data":	[{
+				"name":	"hurtzzkkkj",
+				"weblink":	"https://www.speedrun.com/users/hurtzzkkkj",
+				"image":	"https://www.speedrun.com/static/user/xz5ey6ex/image.png?v=cadd1a6"
+			}],
+		"weblink":	"https://www.speedrun.com/GrannyXB/runs/zpj4k18z"
+	}, {
+		"run_id":	"meqxepqm",
+		"verified_epoch":	1796499470,
+		"verified_iso":	"2026-12-05T19:37:50Z",
+		"game":	"Sonic & All-Stars Racing Transformed",
+		"game_cover":	"https://www.speedrun.com/static/game/xv1pz8d8/cover.png?v=9470654",
+		"category":	"Time Attack - Glitchless No Skips",
+		"level":	"Galactic Parade",
+		"subcats":	"PC or Console: Console",
+		"primary_t":	60.518,
+		"players":	"GurpleDeath",
+		"players_data":	[{
+				"name":	"GurpleDeath",
+				"weblink":	"https://www.speedrun.com/users/GurpleDeath",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/asrt/runs/meqxepqm"
+	}, {
+		"run_id":	"y4d1kdqy",
+		"verified_epoch":	1796499455,
+		"verified_iso":	"2026-12-05T19:37:35Z",
+		"game":	"ULTRAKILL",
+		"game_cover":	"https://www.speedrun.com/static/game/369p3p81/cover.png?v=20432d0",
+		"category":	"P Rank",
+		"level":	"P-2: Wait Of The World",
+		"subcats":	"Patch: -- EA 17d4 (4/25/26) --, Revamp Split: Post-Revamp, Extra Subcategory: None",
+		"primary_t":	126.094,
+		"players":	"ultrakillarpking",
+		"players_data":	[{
+				"name":	"ultrakillarpking",
+				"weblink":	"https://www.speedrun.com/users/ultrakillarpking",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/ultrakill/runs/y4d1kdqy"
+	}, {
+		"run_id":	"z048xp8y",
+		"verified_epoch":	1796499439,
+		"verified_iso":	"2026-12-05T19:37:19Z",
+		"game":	"Earth Defense Force 6",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gk0251/cover.png?v=5e707dd",
+		"category":	"Any%",
+		"level":	"16. Beta Spread",
+		"subcats":	"Difficulty: Normal, Classes: Ranger, Item/HP Restrictions: Limited, Team Size: Solo, Platform: PC, AutoLoot: Yes",
+		"primary_t":	347,
+		"players":	"Susan_Moonshadow",
+		"players_data":	[{
+				"name":	"Susan_Moonshadow",
+				"weblink":	"https://www.speedrun.com/users/Susan_Moonshadow",
+				"image":	"https://www.speedrun.com/static/user/v81zeqjp/image.png?v=0f56f8d"
+			}],
+		"weblink":	"https://www.speedrun.com/EDF6/runs/z048xp8y"
+	}, {
 		"run_id":	"zqo2d78y",
 		"verified_epoch":	1796499296,
 		"verified_iso":	"2026-12-05T19:34:56Z",
@@ -21223,585 +21775,4 @@
 				"image":	"https://www.speedrun.com/static/user/jp91y358/image.png?v=ceec913"
 			}],
 		"weblink":	"https://www.speedrun.com/valentino_rossi_the_game/runs/yowjl81z"
-	}, {
-		"run_id":	"y61lo7jm",
-		"verified_epoch":	1796414836,
-		"verified_iso":	"2026-12-04T20:07:16Z",
-		"game":	"Call of Duty: Black Ops III Zombies",
-		"game_cover":	"https://www.speedrun.com/static/game/m1m2oxd2/cover.png?v=856dfef",
-		"category":	"Revelations",
-		"level":	"",
-		"subcats":	"Gobblegum Loadout: Classics, Number of Players: 1 Player, Category: Easter Egg",
-		"primary_t":	3910.517,
-		"players":	"CrazyEight",
-		"players_data":	[{
-				"name":	"CrazyEight",
-				"weblink":	"https://www.speedrun.com/users/CrazyEight",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/bo3zombies/runs/y61lo7jm"
-	}, {
-		"run_id":	"y2o1vwjm",
-		"verified_epoch":	1796414794,
-		"verified_iso":	"2026-12-04T20:06:34Z",
-		"game":	"Big Scary",
-		"game_cover":	"https://www.speedrun.com/static/game/y65rm8e1/cover.png?v=a40a080",
-		"category":	"100% Complete",
-		"level":	"",
-		"subcats":	"Difficulty: Gamer Mode Off, Version: Up To Lvl. 10",
-		"primary_t":	640.467,
-		"players":	"cabradesu, S_way",
-		"players_data":	[{
-				"name":	"cabradesu",
-				"weblink":	"https://www.speedrun.com/users/cabradesu",
-				"image":	""
-			}, {
-				"name":	"S_way",
-				"weblink":	"https://www.speedrun.com/users/S_way",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Big_Scary/runs/y2o1vwjm"
-	}, {
-		"run_id":	"zx1knrgy",
-		"verified_epoch":	1796414662,
-		"verified_iso":	"2026-12-04T20:04:22Z",
-		"game":	"Hive Minigames",
-		"game_cover":	"https://www.speedrun.com/static/game/yd4o90p1/cover.png?v=b025b26",
-		"category":	"PC/Console",
-		"level":	"Tokai",
-		"subcats":	"Leap Cooldown: Default",
-		"primary_t":	46.797,
-		"players":	"SirUntouchable",
-		"players_data":	[{
-				"name":	"SirUntouchable",
-				"weblink":	"https://www.speedrun.com/users/SirUntouchable",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/hive/runs/zx1knrgy"
-	}, {
-		"run_id":	"yj038r7z",
-		"verified_epoch":	1796414399,
-		"verified_iso":	"2026-12-04T19:59:59Z",
-		"game":	"Puzslot",
-		"game_cover":	"https://www.speedrun.com/static/game/pdvz7396/cover.png?v=29d1218",
-		"category":	"Any% (Level 10)",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	368,
-		"players":	"lordoflinal",
-		"players_data":	[{
-				"name":	"lordoflinal",
-				"weblink":	"https://www.speedrun.com/users/lordoflinal",
-				"image":	"https://www.speedrun.com/static/user/qjnqnqqj/image.png?v=f375313"
-			}],
-		"weblink":	"https://www.speedrun.com/puzslot/runs/yj038r7z"
-	}, {
-		"run_id":	"yw94vo2m",
-		"verified_epoch":	1796414344,
-		"verified_iso":	"2026-12-04T19:59:04Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Sokogen-990602 Levels",
-		"subcats":	"Levels: 10",
-		"primary_t":	2.433,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/yw94vo2m"
-	}, {
-		"run_id":	"znnrj69z",
-		"verified_epoch":	1796414311,
-		"verified_iso":	"2026-12-04T19:58:31Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Sokogen-990602 Levels",
-		"subcats":	"Levels: 3",
-		"primary_t":	1.2,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/znnrj69z"
-	}, {
-		"run_id":	"yvd38exy",
-		"verified_epoch":	1796414277,
-		"verified_iso":	"2026-12-04T19:57:57Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Dimitri & Yorick",
-		"subcats":	"Levels: 25",
-		"primary_t":	18.9,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/yvd38exy"
-	}, {
-		"run_id":	"y61lowqm",
-		"verified_epoch":	1796414252,
-		"verified_iso":	"2026-12-04T19:57:32Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Dimitri & Yorick",
-		"subcats":	"Levels: 8",
-		"primary_t":	0.933,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/y61lowqm"
-	}, {
-		"run_id":	"z0g1n2jy",
-		"verified_epoch":	1796414225,
-		"verified_iso":	"2026-12-04T19:57:05Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Dimitri & Yorick",
-		"subcats":	"Levels: 7",
-		"primary_t":	0.567,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/z0g1n2jy"
-	}, {
-		"run_id":	"y4d1gvqy",
-		"verified_epoch":	1796414161,
-		"verified_iso":	"2026-12-04T19:56:01Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"JCD Levels",
-		"subcats":	"Levels: 11",
-		"primary_t":	3.433,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/y4d1gvqy"
-	}, {
-		"run_id":	"zx1knpgy",
-		"verified_epoch":	1796414121,
-		"verified_iso":	"2026-12-04T19:55:21Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"JCD Levels",
-		"subcats":	"Levels: 10",
-		"primary_t":	4.833,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/zx1knpgy"
-	}, {
-		"run_id":	"m7kq2j5z",
-		"verified_epoch":	1796414093,
-		"verified_iso":	"2026-12-04T19:54:53Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"JCD Levels",
-		"subcats":	"Levels: 9",
-		"primary_t":	16.433,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/m7kq2j5z"
-	}, {
-		"run_id":	"yd76gpqy",
-		"verified_epoch":	1796413982,
-		"verified_iso":	"2026-12-04T19:53:02Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Spiros 01",
-		"subcats":	"Levels: 11",
-		"primary_t":	1.767,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/yd76gpqy"
-	}, {
-		"run_id":	"yowjl51z",
-		"verified_epoch":	1796413956,
-		"verified_iso":	"2026-12-04T19:52:36Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Spiros 01",
-		"subcats":	"Levels: 10",
-		"primary_t":	0.3,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/yowjl51z"
-	}, {
-		"run_id":	"zg5k290y",
-		"verified_epoch":	1796413918,
-		"verified_iso":	"2026-12-04T19:51:58Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Spiros 01",
-		"subcats":	"Levels: 9",
-		"primary_t":	0.267,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/zg5k290y"
-	}, {
-		"run_id":	"yl80n52z",
-		"verified_epoch":	1796413883,
-		"verified_iso":	"2026-12-04T19:51:23Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Spiros 01",
-		"subcats":	"Levels: 8",
-		"primary_t":	0.133,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/yl80n52z"
-	}, {
-		"run_id":	"znnrj59z",
-		"verified_epoch":	1796413878,
-		"verified_iso":	"2026-12-04T19:51:18Z",
-		"game":	"Granny Origins",
-		"game_cover":	"https://www.speedrun.com/static/game/268pz0od/cover.png?v=86ab4ea",
-		"category":	"Death%",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC",
-		"primary_t":	8.717,
-		"players":	"CRGAN",
-		"players_data":	[{
-				"name":	"CRGAN",
-				"weblink":	"https://www.speedrun.com/users/CRGAN",
-				"image":	"https://www.speedrun.com/static/user/8dyokkg8/image.png?v=d26607b"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Origins/runs/znnrj59z"
-	}, {
-		"run_id":	"y4d1r23y",
-		"verified_epoch":	1796413837,
-		"verified_iso":	"2026-12-04T19:50:37Z",
-		"game":	"Elden Ring",
-		"game_cover":	"https://www.speedrun.com/static/game/nd28z0ed/cover.png?v=8dd4a30",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Version: 1.17, Any% - Subcategories: Glitchless, Route: Serpent-Hunter, FPS Patch: No",
-		"primary_t":	6549,
-		"players":	"SimonArellano",
-		"players_data":	[{
-				"name":	"SimonArellano",
-				"weblink":	"https://www.speedrun.com/users/SimonArellano",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/eldenring/runs/y4d1r23y"
-	}, {
-		"run_id":	"y8710nwz",
-		"verified_epoch":	1796413786,
-		"verified_iso":	"2026-12-04T19:49:46Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Spiros 01",
-		"subcats":	"Levels: 6",
-		"primary_t":	0.133,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/y8710nwz"
-	}, {
-		"run_id":	"y61lo8qm",
-		"verified_epoch":	1796413768,
-		"verified_iso":	"2026-12-04T19:49:28Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Spiros 01",
-		"subcats":	"Levels: 5",
-		"primary_t":	0.167,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/y61lo8qm"
-	}, {
-		"run_id":	"z0g1nkjy",
-		"verified_epoch":	1796413741,
-		"verified_iso":	"2026-12-04T19:49:01Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Strategy",
-		"subcats":	"Levels: 99",
-		"primary_t":	2.033,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/z0g1nkjy"
-	}, {
-		"run_id":	"y2o1jrjm",
-		"verified_epoch":	1796413721,
-		"verified_iso":	"2026-12-04T19:48:41Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Strategy",
-		"subcats":	"Levels: 98",
-		"primary_t":	1.933,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/y2o1jrjm"
-	}, {
-		"run_id":	"zqlre59y",
-		"verified_epoch":	1796413699,
-		"verified_iso":	"2026-12-04T19:48:19Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Strategy",
-		"subcats":	"Levels: 97",
-		"primary_t":	0.667,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/zqlre59y"
-	}, {
-		"run_id":	"zx1kn5gy",
-		"verified_epoch":	1796413632,
-		"verified_iso":	"2026-12-04T19:47:12Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Strategy",
-		"subcats":	"Levels: 78",
-		"primary_t":	15.833,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/zx1kn5gy"
-	}, {
-		"run_id":	"mrgeo54z",
-		"verified_epoch":	1796413588,
-		"verified_iso":	"2026-12-04T19:46:28Z",
-		"game":	"Sokoban Online Puzzle Browser Game",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j7xq76/cover.png?v=f424ee5",
-		"category":	"Any%",
-		"level":	"Strategy",
-		"subcats":	"Levels: 72",
-		"primary_t":	5.867,
-		"players":	"RockieSpeedruns",
-		"players_data":	[{
-				"name":	"RockieSpeedruns",
-				"weblink":	"https://www.speedrun.com/users/RockieSpeedruns",
-				"image":	"https://www.speedrun.com/static/user/xk6v1v78/image.png?v=63f759c"
-			}],
-		"weblink":	"https://www.speedrun.com/sokoban_online_puzzle_browser_game/runs/mrgeo54z"
-	}, {
-		"run_id":	"mk62v1lz",
-		"verified_epoch":	1796413501,
-		"verified_iso":	"2026-12-04T19:45:01Z",
-		"game":	"Fortnite: Battle Royale",
-		"game_cover":	"https://www.speedrun.com/static/game/pdvgrlrd/cover.png?v=cea7c0d",
-		"category":	"Any%",
-		"level":	"Celebrated Crawler",
-		"subcats":	"Season: C7 MS - Treasure Hunters, Version: 43.10.0, Mode: Zero Build, Ranked: Off, Team Size: Squad, Drop: Unamed Location",
-		"primary_t":	61.083,
-		"players":	"ItsDarkito, Haaram, Tui_232, guilherme___GG12",
-		"players_data":	[{
-				"name":	"ItsDarkito",
-				"weblink":	"https://www.speedrun.com/users/ItsDarkito",
-				"image":	"https://www.speedrun.com/static/user/jn25w54j/image.png?v=cd54f4c"
-			}, {
-				"name":	"Haaram",
-				"weblink":	"",
-				"image":	""
-			}, {
-				"name":	"Tui_232",
-				"weblink":	"",
-				"image":	""
-			}, {
-				"name":	"guilherme___GG12",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Fortnite_Battle_Royale/runs/mk62v1lz"
-	}, {
-		"run_id":	"yw7l5gpz",
-		"verified_epoch":	1796413168,
-		"verified_iso":	"2026-12-04T19:39:28Z",
-		"game":	"Granny Remake",
-		"game_cover":	"https://www.speedrun.com/static/game/o1yjxjr1/cover.png?v=a0fb37a",
-		"category":	"v3.5.3+",
-		"level":	"",
-		"subcats":	"Seed: 378134, Difficulty: Hard, Ending: Police Ending",
-		"primary_t":	461.1,
-		"players":	"failfoxik",
-		"players_data":	[{
-				"name":	"failfoxik",
-				"weblink":	"https://www.speedrun.com/users/failfoxik",
-				"image":	"https://www.speedrun.com/static/user/8e5q6qp8/image.png?v=f5b45d5"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Remake/runs/yw7l5gpz"
-	}, {
-		"run_id":	"zql3611y",
-		"verified_epoch":	1796413153,
-		"verified_iso":	"2026-12-04T19:39:13Z",
-		"game":	"Granny Origins",
-		"game_cover":	"https://www.speedrun.com/static/game/268pz0od/cover.png?v=86ab4ea",
-		"category":	"Easy",
-		"level":	"",
-		"subcats":	"Platform Sub-category: Mobile, Sub-category: Any% Glitchless",
-		"primary_t":	322.967,
-		"players":	"Bai_Sang",
-		"players_data":	[{
-				"name":	"Bai_Sang",
-				"weblink":	"https://www.speedrun.com/users/Bai_Sang",
-				"image":	"https://www.speedrun.com/static/user/j0l52mmj/image.png?v=280b277"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Origins/runs/zql3611y"
-	}, {
-		"run_id":	"y9r56pry",
-		"verified_epoch":	1796413116,
-		"verified_iso":	"2026-12-04T19:38:36Z",
-		"game":	"Granny: Mod Pack By Lub",
-		"game_cover":	"https://www.speedrun.com/static/game/v1ppxmz1/cover.png?v=fa3ddcb",
-		"category":	"Madness05%",
-		"level":	"",
-		"subcats":	"Platform Sub-category: Mobile, Sub-category: Glitchless, Ending: Door, Extra Locks: Extra Locks, Nightmare Walls: Nightmare Walls, Anomalies: Anomalies",
-		"primary_t":	601.7,
-		"players":	"Ilyazaeh43Pavlihenko",
-		"players_data":	[{
-				"name":	"Ilyazaeh43Pavlihenko",
-				"weblink":	"https://www.speedrun.com/users/Ilyazaeh43Pavlihenko",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Mod_Pack_By_Lub/runs/y9r56pry"
-	}, {
-		"run_id":	"y61loj0m",
-		"verified_epoch":	1796413071,
-		"verified_iso":	"2026-12-04T19:37:51Z",
-		"game":	"Forza Horizon 6",
-		"game_cover":	"https://www.speedrun.com/static/game/yd47rg5d/cover.png?v=9914b40",
-		"category":	"Rivals",
-		"level":	"Road - Yukimi Circuit",
-		"subcats":	"Car Class (Rivals): C",
-		"primary_t":	59.404,
-		"players":	"Rubenvde",
-		"players_data":	[{
-				"name":	"Rubenvde",
-				"weblink":	"https://www.speedrun.com/users/Rubenvde",
-				"image":	"https://www.speedrun.com/static/user/8wg4wzlx/image.png?v=e3bd296"
-			}],
-		"weblink":	"https://www.speedrun.com/fh6/runs/y61loj0m"
-	}, {
-		"run_id":	"yw94v22m",
-		"verified_epoch":	1796413051,
-		"verified_iso":	"2026-12-04T19:37:31Z",
-		"game":	"Police Stories",
-		"game_cover":	"https://www.speedrun.com/static/game/9d3rq29d/cover.png?v=25163c0",
-		"category":	"Co-op",
-		"level":	"Blood Money",
-		"subcats":	"",
-		"primary_t":	24.008,
-		"players":	"slugman1233, kazakhou",
-		"players_data":	[{
-				"name":	"slugman1233",
-				"weblink":	"https://www.speedrun.com/users/slugman1233",
-				"image":	""
-			}, {
-				"name":	"kazakhou",
-				"weblink":	"https://www.speedrun.com/users/kazakhou",
-				"image":	"https://www.speedrun.com/static/user/j96v97vj/image.png?v=56404fa"
-			}],
-		"weblink":	"https://www.speedrun.com/police_stories/runs/yw94v22m"
-	}, {
-		"run_id":	"ylnpej2z",
-		"verified_epoch":	1796413029,
-		"verified_iso":	"2026-12-04T19:37:09Z",
-		"game":	"Bean Dreams",
-		"game_cover":	"https://www.speedrun.com/static/game/369pxr01/cover.png?v=62e2e37",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Any%: Premium, Platform Category: iOS",
-		"primary_t":	616,
-		"players":	"Schazz",
-		"players_data":	[{
-				"name":	"Schazz",
-				"weblink":	"https://www.speedrun.com/users/Schazz",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/beandreams/runs/ylnpej2z"
-	}, {
-		"run_id":	"yl80nnnz",
-		"verified_epoch":	1796412946,
-		"verified_iso":	"2026-12-04T19:35:46Z",
-		"game":	"Resident Evil Village",
-		"game_cover":	"https://www.speedrun.com/static/game/ldej39j1/cover.png?v=0a88605",
-		"category":	"Glitchless",
-		"level":	"",
-		"subcats":	"Platform: PC, Difficulty: VoS, FPS: 120",
-		"primary_t":	6115,
-		"players":	"clicked_",
-		"players_data":	[{
-				"name":	"clicked_",
-				"weblink":	"https://www.speedrun.com/users/clicked_",
-				"image":	"https://www.speedrun.com/static/user/j9kpmro8/image.png?v=91dda58"
-			}],
-		"weblink":	"https://www.speedrun.com/re8/runs/yl80nnnz"
 	}]
