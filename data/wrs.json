@@ -1,4 +1,756 @@
 [{
+		"run_id":	"yl80l5xz",
+		"verified_epoch":	1796479725,
+		"verified_iso":	"2026-12-05T14:08:45Z",
+		"game":	"Budget Cuts Ultimate",
+		"game_cover":	"https://www.speedrun.com/static/game/pdv24596/cover.png?v=3dee10e",
+		"category":	"Any%",
+		"level":	"Shutdown",
+		"subcats":	"Mutators: Cheat Mutators",
+		"primary_t":	25.891,
+		"players":	"ImLaggyAf",
+		"players_data":	[{
+				"name":	"ImLaggyAf",
+				"weblink":	"https://www.speedrun.com/users/ImLaggyAf",
+				"image":	"https://www.speedrun.com/static/user/x3py2d78/image.png?v=e47bed3"
+			}],
+		"weblink":	"https://www.speedrun.com/budget_cuts_ultimate/runs/yl80l5xz"
+	}, {
+		"run_id":	"m7kq3j9z",
+		"verified_epoch":	1796479655,
+		"verified_iso":	"2026-12-05T14:07:35Z",
+		"game":	"Budget Cuts Ultimate",
+		"game_cover":	"https://www.speedrun.com/static/game/pdv24596/cover.png?v=3dee10e",
+		"category":	"Any%",
+		"level":	"Main Shaft",
+		"subcats":	"Mutators: Cheat Mutators",
+		"primary_t":	12.082,
+		"players":	"ImLaggyAf",
+		"players_data":	[{
+				"name":	"ImLaggyAf",
+				"weblink":	"https://www.speedrun.com/users/ImLaggyAf",
+				"image":	"https://www.speedrun.com/static/user/x3py2d78/image.png?v=e47bed3"
+			}],
+		"weblink":	"https://www.speedrun.com/budget_cuts_ultimate/runs/m7kq3j9z"
+	}, {
+		"run_id":	"mrgjr2gz",
+		"verified_epoch":	1796479615,
+		"verified_iso":	"2026-12-05T14:06:55Z",
+		"game":	"Midtown Madness",
+		"game_cover":	"https://www.speedrun.com/static/game/9d33e0dl/cover.png?v=48ca9af",
+		"category":	"Professional",
+		"level":	"Riverside Run",
+		"subcats":	"",
+		"primary_t":	73.26,
+		"players":	"fatiyesman",
+		"players_data":	[{
+				"name":	"fatiyesman",
+				"weblink":	"https://www.speedrun.com/users/fatiyesman",
+				"image":	"https://www.speedrun.com/static/user/j2qez1lj/image.png?v=4772eb8"
+			}],
+		"weblink":	"https://www.speedrun.com/midtown1/runs/mrgjr2gz"
+	}, {
+		"run_id":	"yd76n4xy",
+		"verified_epoch":	1796479611,
+		"verified_iso":	"2026-12-05T14:06:51Z",
+		"game":	"Midtown Madness",
+		"game_cover":	"https://www.speedrun.com/static/game/9d33e0dl/cover.png?v=48ca9af",
+		"category":	"Professional",
+		"level":	"Grant Park Parade",
+		"subcats":	"",
+		"primary_t":	33.67,
+		"players":	"fatiyesman",
+		"players_data":	[{
+				"name":	"fatiyesman",
+				"weblink":	"https://www.speedrun.com/users/fatiyesman",
+				"image":	"https://www.speedrun.com/static/user/j2qez1lj/image.png?v=4772eb8"
+			}],
+		"weblink":	"https://www.speedrun.com/midtown1/runs/yd76n4xy"
+	}, {
+		"run_id":	"y617og0m",
+		"verified_epoch":	1796479508,
+		"verified_iso":	"2026-12-05T14:05:08Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"7-2",
+		"subcats":	"",
+		"primary_t":	102.331,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/y617og0m"
+	}, {
+		"run_id":	"z0g1l7ey",
+		"verified_epoch":	1796479411,
+		"verified_iso":	"2026-12-05T14:03:31Z",
+		"game":	"Of the World",
+		"game_cover":	"https://www.speedrun.com/static/game/9d37e4y6/cover.png?v=0f8c1a9",
+		"category":	"Tem Battle",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	2452,
+		"players":	"medli",
+		"players_data":	[{
+				"name":	"medli",
+				"weblink":	"https://www.speedrun.com/users/medli",
+				"image":	"https://www.speedrun.com/static/user/8v0g305x/image.png?v=1b05da5"
+			}],
+		"weblink":	"https://www.speedrun.com/otw/runs/z0g1l7ey"
+	}, {
+		"run_id":	"y2o3jn7m",
+		"verified_epoch":	1796479388,
+		"verified_iso":	"2026-12-05T14:03:08Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"7-1",
+		"subcats":	"",
+		"primary_t":	57.813,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/y2o3jn7m"
+	}, {
+		"run_id":	"zql6e21y",
+		"verified_epoch":	1796479316,
+		"verified_iso":	"2026-12-05T14:01:56Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"6-3",
+		"subcats":	"",
+		"primary_t":	63.739,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/zql6e21y"
+	}, {
+		"run_id":	"yjv7qq3y",
+		"verified_epoch":	1796479301,
+		"verified_iso":	"2026-12-05T14:01:41Z",
+		"game":	"Elden Ring Nightreign",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0q76/cover.png?v=d7571ee",
+		"category":	"Defeat Nightlord",
+		"level":	"",
+		"subcats":	"Subcategories: Glitchless, Nightlords: Heolstor, the Nightlord, Solo/Duo/Trio: Duo, Character #1: Duchess, PC/Console: Console, Character #2: Ironeye",
+		"primary_t":	1881,
+		"players":	"Artimo_01x, DirePhantom",
+		"players_data":	[{
+				"name":	"Artimo_01x",
+				"weblink":	"https://www.speedrun.com/users/Artimo_01x",
+				"image":	"https://www.speedrun.com/static/user/jo1we17x/image.png?v=e4a8b01"
+			}, {
+				"name":	"DirePhantom",
+				"weblink":	"https://www.speedrun.com/users/DirePhantom",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Elden_Ring_Nightreign/runs/yjv7qq3y"
+	}, {
+		"run_id":	"y4d5gj2y",
+		"verified_epoch":	1796479231,
+		"verified_iso":	"2026-12-05T14:00:31Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"6-2",
+		"subcats":	"",
+		"primary_t":	43.565,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/y4d5gj2y"
+	}, {
+		"run_id":	"zx1vnjky",
+		"verified_epoch":	1796479170,
+		"verified_iso":	"2026-12-05T13:59:30Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"6-1",
+		"subcats":	"",
+		"primary_t":	60.575,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/zx1vnjky"
+	}, {
+		"run_id":	"y871x7nz",
+		"verified_epoch":	1796479163,
+		"verified_iso":	"2026-12-05T13:59:23Z",
+		"game":	"Origami",
+		"game_cover":	"https://www.speedrun.com/static/game/9d37emy6/cover.png?v=f3b54c4",
+		"category":	"Airplane",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	4.999,
+		"players":	"Phantom_Smiler",
+		"players_data":	[{
+				"name":	"Phantom_Smiler",
+				"weblink":	"https://www.speedrun.com/users/Phantom_Smiler",
+				"image":	"https://www.speedrun.com/static/user/8eedn3p8/image.png?v=db4e4f0"
+			}],
+		"weblink":	"https://www.speedrun.com/Origami/runs/y871x7nz"
+	}, {
+		"run_id":	"mk64volz",
+		"verified_epoch":	1796479025,
+		"verified_iso":	"2026-12-05T13:57:05Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Any%",
+		"level":	"5-3",
+		"subcats":	"",
+		"primary_t":	13.578,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/mk64volz"
+	}, {
+		"run_id":	"z1e3qnwy",
+		"verified_epoch":	1796478992,
+		"verified_iso":	"2026-12-05T13:56:32Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"5-3",
+		"subcats":	"",
+		"primary_t":	123.494,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/z1e3qnwy"
+	}, {
+		"run_id":	"y2oqrxwm",
+		"verified_epoch":	1796478860,
+		"verified_iso":	"2026-12-05T13:54:20Z",
+		"game":	"ESCAPE FROM CHIKATILO",
+		"game_cover":	"https://www.speedrun.com/static/game/j1ln84z6/cover.png?v=376f2e5",
+		"category":	"Death%",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	30.133,
+		"players":	"Akuretaki",
+		"players_data":	[{
+				"name":	"Akuretaki",
+				"weblink":	"https://www.speedrun.com/users/Akuretaki",
+				"image":	"https://www.speedrun.com/static/user/xko2g798/image.png?v=4a311fd"
+			}],
+		"weblink":	"https://www.speedrun.com/CHIKATILO/runs/y2oqrxwm"
+	}, {
+		"run_id":	"yd7qglxy",
+		"verified_epoch":	1796478847,
+		"verified_iso":	"2026-12-05T13:54:07Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"5-2",
+		"subcats":	"",
+		"primary_t":	80.599,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/yd7qglxy"
+	}, {
+		"run_id":	"mk620qxz",
+		"verified_epoch":	1796478843,
+		"verified_iso":	"2026-12-05T13:54:03Z",
+		"game":	"MONOMOON",
+		"game_cover":	"https://www.speedrun.com/static/game/268p57od/cover.png?v=7d99ca5",
+		"category":	"Crown%",
+		"level":	"",
+		"subcats":	"Crown% categories: Unrestricted, Version: 1.0.12",
+		"primary_t":	1401,
+		"players":	"GrosHiken",
+		"players_data":	[{
+				"name":	"GrosHiken",
+				"weblink":	"https://www.speedrun.com/users/GrosHiken",
+				"image":	"https://www.speedrun.com/static/user/98r15v6j/image.png?v=6777d7c"
+			}],
+		"weblink":	"https://www.speedrun.com/MONOMOON/runs/mk620qxz"
+	}, {
+		"run_id":	"zpjqgxvz",
+		"verified_epoch":	1796478741,
+		"verified_iso":	"2026-12-05T13:52:21Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"5-1",
+		"subcats":	"",
+		"primary_t":	43.866,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/zpjqgxvz"
+	}, {
+		"run_id":	"zg5793jy",
+		"verified_epoch":	1796478729,
+		"verified_iso":	"2026-12-05T13:52:09Z",
+		"game":	"Mazelov Curse of Kalaska",
+		"game_cover":	"https://www.speedrun.com/static/game/v1plmj86/cover.png?v=bf12f97",
+		"category":	"Death%",
+		"level":	"",
+		"subcats":	"Death: Mazelov%",
+		"primary_t":	14,
+		"players":	"Akuretaki",
+		"players_data":	[{
+				"name":	"Akuretaki",
+				"weblink":	"https://www.speedrun.com/users/Akuretaki",
+				"image":	"https://www.speedrun.com/static/user/xko2g798/image.png?v=4a311fd"
+			}],
+		"weblink":	"https://www.speedrun.com/mazelov_curse_of_kalaska/runs/zg5793jy"
+	}, {
+		"run_id":	"zpj054nz",
+		"verified_epoch":	1796478709,
+		"verified_iso":	"2026-12-05T13:51:49Z",
+		"game":	"ESCAPE FROM LIZOGUB 2",
+		"game_cover":	"https://www.speedrun.com/static/game/kdkqqrqd/cover.png?v=48fdb14",
+		"category":	"Death%",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	6.05,
+		"players":	"Akuretaki",
+		"players_data":	[{
+				"name":	"Akuretaki",
+				"weblink":	"https://www.speedrun.com/users/Akuretaki",
+				"image":	"https://www.speedrun.com/static/user/xko2g798/image.png?v=4a311fd"
+			}],
+		"weblink":	"https://www.speedrun.com/escapefromlizogub2/runs/zpj054nz"
+	}, {
+		"run_id":	"meqkeg2m",
+		"verified_epoch":	1796478681,
+		"verified_iso":	"2026-12-05T13:51:21Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"4-3",
+		"subcats":	"",
+		"primary_t":	61.697,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/meqkeg2m"
+	}, {
+		"run_id":	"y8718lnz",
+		"verified_epoch":	1796478647,
+		"verified_iso":	"2026-12-05T13:50:47Z",
+		"game":	"Bills Must Be Paid",
+		"game_cover":	"https://www.speedrun.com/static/game/pd052901/cover.png?v=b171787",
+		"category":	"NG+",
+		"level":	"",
+		"subcats":	"Version: v1.0",
+		"primary_t":	743.167,
+		"players":	"KalVT",
+		"players_data":	[{
+				"name":	"KalVT",
+				"weblink":	"https://www.speedrun.com/users/KalVT",
+				"image":	"https://www.speedrun.com/static/user/jnpy5zq8/image.png?v=2685d9f"
+			}],
+		"weblink":	"https://www.speedrun.com/Bills_Must_Be_Paid/runs/y8718lnz"
+	}, {
+		"run_id":	"yl80ldnz",
+		"verified_epoch":	1796478636,
+		"verified_iso":	"2026-12-05T13:50:36Z",
+		"game":	"Mega Man Legends",
+		"game_cover":	"https://www.speedrun.com/static/game/m1m2k4d2/cover.png?v=a57ed02",
+		"category":	"100% Easy",
+		"level":	"",
+		"subcats":	"Version: Playstation",
+		"primary_t":	3717,
+		"players":	"BeastlyWhale",
+		"players_data":	[{
+				"name":	"BeastlyWhale",
+				"weblink":	"https://www.speedrun.com/users/BeastlyWhale",
+				"image":	"https://www.speedrun.com/static/user/pj09l9jw/image.png?v=0c7d50a"
+			}],
+		"weblink":	"https://www.speedrun.com/mml1/runs/yl80ldnz"
+	}, {
+		"run_id":	"yj0k89oz",
+		"verified_epoch":	1796478601,
+		"verified_iso":	"2026-12-05T13:50:01Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Any%",
+		"level":	"4-2",
+		"subcats":	"",
+		"primary_t":	41.656,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/yj0k89oz"
+	}, {
+		"run_id":	"znn8jxvz",
+		"verified_epoch":	1796478543,
+		"verified_iso":	"2026-12-05T13:49:03Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"4-2",
+		"subcats":	"",
+		"primary_t":	65.698,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/znn8jxvz"
+	}, {
+		"run_id":	"yd76wjxy",
+		"verified_epoch":	1796478541,
+		"verified_iso":	"2026-12-05T13:49:01Z",
+		"game":	"Tekken Tag Tournament",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx87v1y/cover.png?v=5ddeabd",
+		"category":	"1v1 Mode Individual",
+		"level":	"",
+		"subcats":	"Difficulty: Easy, Round Number: 1, Character: King",
+		"primary_t":	75,
+		"players":	"Sh5doW",
+		"players_data":	[{
+				"name":	"Sh5doW",
+				"weblink":	"https://www.speedrun.com/users/Sh5doW",
+				"image":	"https://www.speedrun.com/static/user/8r6zz1w8/image.png?v=30e2c1e"
+			}],
+		"weblink":	"https://www.speedrun.com/ttt/runs/yd76wjxy"
+	}, {
+		"run_id":	"y617oe0m",
+		"verified_epoch":	1796478448,
+		"verified_iso":	"2026-12-05T13:47:28Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"4-1",
+		"subcats":	"",
+		"primary_t":	46.896,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/y617oe0m"
+	}, {
+		"run_id":	"yj039knz",
+		"verified_epoch":	1796478424,
+		"verified_iso":	"2026-12-05T13:47:04Z",
+		"game":	"Unreal Tournament",
+		"game_cover":	"https://www.speedrun.com/static/game/kdkvkq1m/cover.png?v=0fee783",
+		"category":	"Individual Level",
+		"level":	"CTF - Niven",
+		"subcats":	"Platform: PC/Mac/Linux, Difficulty: Novice, Weapon Restriction: None",
+		"primary_t":	54.4,
+		"players":	"zazuza",
+		"players_data":	[{
+				"name":	"zazuza",
+				"weblink":	"https://www.speedrun.com/users/zazuza",
+				"image":	"https://www.speedrun.com/static/user/8g5e0krj/image.png?v=63dbc2e"
+			}],
+		"weblink":	"https://www.speedrun.com/ut99/runs/yj039knz"
+	}, {
+		"run_id":	"m3p1j96z",
+		"verified_epoch":	1796478405,
+		"verified_iso":	"2026-12-05T13:46:45Z",
+		"game":	"Hill Climb Racing 2",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2erm5d/cover.png?v=807bb89",
+		"category":	"Time Trial",
+		"level":	"You Shall Not Jump",
+		"subcats":	"Vehicle: Havoc",
+		"primary_t":	10.245,
+		"players":	"UD_Ben",
+		"players_data":	[{
+				"name":	"UD_Ben",
+				"weblink":	"https://www.speedrun.com/users/UD_Ben",
+				"image":	"https://www.speedrun.com/static/user/j2ewmy7j/image.png?v=078b4da"
+			}],
+		"weblink":	"https://www.speedrun.com/hcr2/runs/m3p1j96z"
+	}, {
+		"run_id":	"y87q0pdz",
+		"verified_epoch":	1796478385,
+		"verified_iso":	"2026-12-05T13:46:25Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"3-3",
+		"subcats":	"",
+		"primary_t":	146.214,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/y87q0pdz"
+	}, {
+		"run_id":	"zpj4qjgz",
+		"verified_epoch":	1796478377,
+		"verified_iso":	"2026-12-05T13:46:17Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=e60b5bf",
+		"category":	"ve1.5",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: v1.8, Seed System: Set Seed, Sub-category: Any% Glitched, Difficulty: Impossible, Grandpa: No Grandpa, Ending: Car Ending",
+		"primary_t":	86.458,
+		"players":	"Naaag_420",
+		"players_data":	[{
+				"name":	"Naaag_420",
+				"weblink":	"https://www.speedrun.com/users/Naaag_420",
+				"image":	"https://www.speedrun.com/static/user/jnglqrd8/image.png?v=14b7b9e"
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/zpj4qjgz"
+	}, {
+		"run_id":	"y2o3jw5m",
+		"verified_epoch":	1796478213,
+		"verified_iso":	"2026-12-05T13:43:33Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"3-2",
+		"subcats":	"",
+		"primary_t":	48.169,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/y2o3jw5m"
+	}, {
+		"run_id":	"z0g1qejy",
+		"verified_epoch":	1796478189,
+		"verified_iso":	"2026-12-05T13:43:09Z",
+		"game":	"Unreal Tournament",
+		"game_cover":	"https://www.speedrun.com/static/game/kdkvkq1m/cover.png?v=0fee783",
+		"category":	"Individual Level",
+		"level":	"CTF - Facing Worlds",
+		"subcats":	"Platform: PC/Mac/Linux, Difficulty: Novice, Weapon Restriction: None",
+		"primary_t":	52.42,
+		"players":	"zazuza",
+		"players_data":	[{
+				"name":	"zazuza",
+				"weblink":	"https://www.speedrun.com/users/zazuza",
+				"image":	"https://www.speedrun.com/static/user/8g5e0krj/image.png?v=63dbc2e"
+			}],
+		"weblink":	"https://www.speedrun.com/ut99/runs/z0g1qejy"
+	}, {
+		"run_id":	"y4d5gl3y",
+		"verified_epoch":	1796478132,
+		"verified_iso":	"2026-12-05T13:42:12Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Any%",
+		"level":	"3-1",
+		"subcats":	"",
+		"primary_t":	25.867,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/y4d5gl3y"
+	}, {
+		"run_id":	"z5qoeg5z",
+		"verified_epoch":	1796478072,
+		"verified_iso":	"2026-12-05T13:41:12Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"3-1",
+		"subcats":	"",
+		"primary_t":	58.298,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/z5qoeg5z"
+	}, {
+		"run_id":	"mrgqovgz",
+		"verified_epoch":	1796477983,
+		"verified_iso":	"2026-12-05T13:39:43Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"2-3",
+		"subcats":	"",
+		"primary_t":	116.312,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/mrgqovgz"
+	}, {
+		"run_id":	"m7kq884z",
+		"verified_epoch":	1796477971,
+		"verified_iso":	"2026-12-05T13:39:31Z",
+		"game":	"Animal Crossing: New Horizons",
+		"game_cover":	"https://www.speedrun.com/static/game/76rxe746/cover.png?v=384882d",
+		"category":	"Golden Net & Rod",
+		"level":	"",
+		"subcats":	"NH JoyCons: No, Version (Golden Net & Rod): 1.2.1+, Switch 2 Edition: Original, Version: 3.0.3, Console: Switch 2",
+		"primary_t":	25209,
+		"players":	"CrazyCalv",
+		"players_data":	[{
+				"name":	"CrazyCalv",
+				"weblink":	"https://www.speedrun.com/users/CrazyCalv",
+				"image":	"https://www.speedrun.com/static/user/zx77w50x/image.png?v=4ce9d7e"
+			}],
+		"weblink":	"https://www.speedrun.com/acnh/runs/m7kq884z"
+	}, {
+		"run_id":	"y61lp9qm",
+		"verified_epoch":	1796477864,
+		"verified_iso":	"2026-12-05T13:37:44Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=e60b5bf",
+		"category":	"ve1.4",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: v1.8, Seed System: Preset, Sub-category: Any% Glitchless, Difficulty: Hard, Grandpa: No Grandpa",
+		"primary_t":	134.583,
+		"players":	"Naaag_420",
+		"players_data":	[{
+				"name":	"Naaag_420",
+				"weblink":	"https://www.speedrun.com/users/Naaag_420",
+				"image":	"https://www.speedrun.com/static/user/jnglqrd8/image.png?v=14b7b9e"
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/y61lp9qm"
+	}, {
+		"run_id":	"z1e3q97y",
+		"verified_epoch":	1796477842,
+		"verified_iso":	"2026-12-05T13:37:22Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"2-2",
+		"subcats":	"",
+		"primary_t":	76.648,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/z1e3q97y"
+	}, {
+		"run_id":	"yw94vl9m",
+		"verified_epoch":	1796477812,
+		"verified_iso":	"2026-12-05T13:36:52Z",
+		"game":	"MotorStorm: Apocalypse",
+		"game_cover":	"https://www.speedrun.com/static/game/m1zjxgz6/cover.png?v=b238cd0",
+		"category":	"Superbike",
+		"level":	"Rising Damp",
+		"subcats":	"",
+		"primary_t":	55.64,
+		"players":	"Adedger74",
+		"players_data":	[{
+				"name":	"Adedger74",
+				"weblink":	"https://www.speedrun.com/users/Adedger74",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/motorstorm_apocalypse/runs/yw94vl9m"
+	}, {
+		"run_id":	"z1ejn3jy",
+		"verified_epoch":	1796477754,
+		"verified_iso":	"2026-12-05T13:35:54Z",
+		"game":	"Granny XUI Breborn",
+		"game_cover":	"https://www.speedrun.com/static/game/j1np8896/cover.png?v=4abfd4e",
+		"category":	"ve1.7",
+		"level":	"",
+		"subcats":	"Plateform: PC, Difficulty: No Granny, Sub-category: Any% Glitchless, Ending: Door Ending, Games : New Version (Granny XUI Breborn), Preset: Preset 5, Grandpa: No Grandpa, Mirror Mode: Mirror Off, Dark: Dark Mode Off",
+		"primary_t":	119.767,
+		"players":	"hurtzzkkkj",
+		"players_data":	[{
+				"name":	"hurtzzkkkj",
+				"weblink":	"https://www.speedrun.com/users/hurtzzkkkj",
+				"image":	"https://www.speedrun.com/static/user/xz5ey6ex/image.png?v=abfe316"
+			}],
+		"weblink":	"https://www.speedrun.com/GrannyXB/runs/z1ejn3jy"
+	}, {
+		"run_id":	"y87105nz",
+		"verified_epoch":	1796477738,
+		"verified_iso":	"2026-12-05T13:35:38Z",
+		"game":	"MotorStorm: Apocalypse",
+		"game_cover":	"https://www.speedrun.com/static/game/m1zjxgz6/cover.png?v=b238cd0",
+		"category":	"Superbike",
+		"level":	"Aces High",
+		"subcats":	"",
+		"primary_t":	60.13,
+		"players":	"Adedger74",
+		"players_data":	[{
+				"name":	"Adedger74",
+				"weblink":	"https://www.speedrun.com/users/Adedger74",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/motorstorm_apocalypse/runs/y87105nz"
+	}, {
+		"run_id":	"zpjqg6xz",
+		"verified_epoch":	1796477736,
+		"verified_iso":	"2026-12-05T13:35:36Z",
+		"game":	"Super Mario Advance: Super Mario Bros. 2",
+		"game_cover":	"https://www.speedrun.com/static/game/y65rxe1e/cover.png?v=b092325",
+		"category":	"Full level",
+		"level":	"2-1",
+		"subcats":	"",
+		"primary_t":	61.195,
+		"players":	"chris_speedruns",
+		"players_data":	[{
+				"name":	"chris_speedruns",
+				"weblink":	"https://www.speedrun.com/users/chris_speedruns",
+				"image":	"https://www.speedrun.com/static/user/98rm716j/image.png?v=6fe4e52"
+			}],
+		"weblink":	"https://www.speedrun.com/sma/runs/zpjqg6xz"
+	}, {
+		"run_id":	"y4d1642y",
+		"verified_epoch":	1796477725,
+		"verified_iso":	"2026-12-05T13:35:25Z",
+		"game":	"Maid Cafe Coop",
+		"game_cover":	"https://www.speedrun.com/static/game/j1npg0l6/cover.png?v=4e5ae55",
+		"category":	"1 Expansion",
+		"level":	"",
+		"subcats":	"Runners: 1 runner",
+		"primary_t":	217.767,
+		"players":	"Hakon_",
+		"players_data":	[{
+				"name":	"Hakon_",
+				"weblink":	"https://www.speedrun.com/users/Hakon_",
+				"image":	"https://www.speedrun.com/static/user/x3wlk6ej/image.png?v=046c539"
+			}],
+		"weblink":	"https://www.speedrun.com/Maid_Cafe_Coop/runs/y4d1642y"
+	}, {
 		"run_id":	"zqlrex8y",
 		"verified_epoch":	1796477663,
 		"verified_iso":	"2026-12-05T13:34:23Z",
@@ -23578,411 +24330,4 @@
 				"image":	"https://www.speedrun.com/static/user/8ezpkg28/image.png?v=d40a11c"
 			}],
 		"weblink":	"https://www.speedrun.com/flying_hero/runs/mk625vlz"
-	}, {
-		"run_id":	"zpj49rgz",
-		"verified_epoch":	1796393314,
-		"verified_iso":	"2026-12-04T14:08:34Z",
-		"game":	"Myths are 100% True",
-		"game_cover":	"https://www.speedrun.com/static/game/4d7x5k31/cover.png?v=030a0fc",
-		"category":	"Any%",
-		"level":	"Case 26 - Parody my Emotions",
-		"subcats":	"Shop: Shopless",
-		"primary_t":	79.32,
-		"players":	"Snekatie",
-		"players_data":	[{
-				"name":	"Snekatie",
-				"weblink":	"https://www.speedrun.com/users/Snekatie",
-				"image":	"https://www.speedrun.com/static/user/8rrnev38/image.png?v=0b6494e"
-			}],
-		"weblink":	"https://www.speedrun.com/Myths_are_100_True/runs/zpj49rgz"
-	}, {
-		"run_id":	"y4d1xj2y",
-		"verified_epoch":	1796393227,
-		"verified_iso":	"2026-12-04T14:07:07Z",
-		"game":	"Well Dweller",
-		"game_cover":	"https://www.speedrun.com/static/game/j1l7n8ed/cover.png?v=fc22878",
-		"category":	"Demo",
-		"level":	"",
-		"subcats":	"Category: Any%, Difficulty: Easy",
-		"primary_t":	337,
-		"players":	"Meqz",
-		"players_data":	[{
-				"name":	"Meqz",
-				"weblink":	"https://www.speedrun.com/users/Meqz",
-				"image":	"https://www.speedrun.com/static/user/xy5231m8/image.png?v=36ee409"
-			}],
-		"weblink":	"https://www.speedrun.com/Well_Dweller/runs/y4d1xj2y"
-	}, {
-		"run_id":	"yl89j6kz",
-		"verified_epoch":	1796393151,
-		"verified_iso":	"2026-12-04T14:05:51Z",
-		"game":	"Super Bear Adventure Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jl2ned/cover.png?v=91b0b69",
-		"category":	"Single Challenge",
-		"level":	"Missions",
-		"subcats":	"Version: 13.0.9, Single Challenge: Parkour in Beemothep Desert",
-		"primary_t":	34.72,
-		"players":	"Bearvi",
-		"players_data":	[{
-				"name":	"Bearvi",
-				"weblink":	"https://www.speedrun.com/users/Bearvi",
-				"image":	"https://www.speedrun.com/static/user/x7e7lyy8/image.png?v=ab81850"
-			}],
-		"weblink":	"https://www.speedrun.com/sbace/runs/yl89j6kz"
-	}, {
-		"run_id":	"y4d5x3ky",
-		"verified_epoch":	1796393031,
-		"verified_iso":	"2026-12-04T14:03:51Z",
-		"game":	"Super Bear Adventure Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jl2ned/cover.png?v=91b0b69",
-		"category":	"Tutorial%",
-		"level":	"",
-		"subcats":	"Tutorial%: 10.3.1+, Version: 13.0.9",
-		"primary_t":	5.63,
-		"players":	"MJMaa",
-		"players_data":	[{
-				"name":	"MJMaa",
-				"weblink":	"https://www.speedrun.com/users/MJMaa",
-				"image":	"https://www.speedrun.com/static/user/8gy54l18/image.png?v=6e68b9a"
-			}],
-		"weblink":	"https://www.speedrun.com/sbace/runs/y4d5x3ky"
-	}, {
-		"run_id":	"y87q87nz",
-		"verified_epoch":	1796392989,
-		"verified_iso":	"2026-12-04T14:03:09Z",
-		"game":	"Super Bear Adventure Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jl2ned/cover.png?v=91b0b69",
-		"category":	"Single Challenge",
-		"level":	"Missions",
-		"subcats":	"Version: 13.0.9, Single Challenge: Paper plane flight in Beemothep Desert",
-		"primary_t":	43.42,
-		"players":	"HenriqueGabrieldejesus",
-		"players_data":	[{
-				"name":	"HenriqueGabrieldejesus",
-				"weblink":	"https://www.speedrun.com/users/HenriqueGabrieldejesus",
-				"image":	"https://www.speedrun.com/static/user/j0mnlzwx/image.png?v=eccc621"
-			}],
-		"weblink":	"https://www.speedrun.com/sbace/runs/y87q87nz"
-	}, {
-		"run_id":	"znn80k3z",
-		"verified_epoch":	1796392867,
-		"verified_iso":	"2026-12-04T14:01:07Z",
-		"game":	"Super Bear Adventure Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jl2ned/cover.png?v=91b0b69",
-		"category":	"Single Challenge",
-		"level":	"The Hive",
-		"subcats":	"Version: 13.0.9, Single Challenge: Baaren's Brother (10.3.0+)",
-		"primary_t":	229.45,
-		"players":	"HenriqueGabrieldejesus",
-		"players_data":	[{
-				"name":	"HenriqueGabrieldejesus",
-				"weblink":	"https://www.speedrun.com/users/HenriqueGabrieldejesus",
-				"image":	"https://www.speedrun.com/static/user/j0mnlzwx/image.png?v=eccc621"
-			}],
-		"weblink":	"https://www.speedrun.com/sbace/runs/znn80k3z"
-	}, {
-		"run_id":	"m7k9g35z",
-		"verified_epoch":	1796392618,
-		"verified_iso":	"2026-12-04T13:56:58Z",
-		"game":	"Super Bear Adventure Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jl2ned/cover.png?v=91b0b69",
-		"category":	"Single Challenge",
-		"level":	"Missions",
-		"subcats":	"Version: 13.0.9, Single Challenge: Floor is lava in Turtletown",
-		"primary_t":	15.27,
-		"players":	"HenriqueGabrieldejesus",
-		"players_data":	[{
-				"name":	"HenriqueGabrieldejesus",
-				"weblink":	"https://www.speedrun.com/users/HenriqueGabrieldejesus",
-				"image":	"https://www.speedrun.com/static/user/j0mnlzwx/image.png?v=eccc621"
-			}],
-		"weblink":	"https://www.speedrun.com/sbace/runs/m7k9g35z"
-	}, {
-		"run_id":	"y4d1rr3y",
-		"verified_epoch":	1796392586,
-		"verified_iso":	"2026-12-04T13:56:26Z",
-		"game":	"Final Dribble",
-		"game_cover":	"https://www.speedrun.com/static/game/369y53l1/cover.png?v=2d9a7f8",
-		"category":	"All Previous Levels",
-		"level":	"Level 93",
-		"subcats":	"Boost: Limited",
-		"primary_t":	32016.289,
-		"players":	"adixox12",
-		"players_data":	[{
-				"name":	"adixox12",
-				"weblink":	"https://www.speedrun.com/users/adixox12",
-				"image":	"https://www.speedrun.com/static/user/8rm745qj/image.png?v=5d3997b"
-			}],
-		"weblink":	"https://www.speedrun.com/FinalDribble/runs/y4d1rr3y"
-	}, {
-		"run_id":	"m3p1x3dz",
-		"verified_epoch":	1796392411,
-		"verified_iso":	"2026-12-04T13:53:31Z",
-		"game":	"Age of History 2",
-		"game_cover":	"https://www.speedrun.com/static/game/3dx2lw41/cover.png?v=32fa8dd",
-		"category":	"Formable Civilizations%",
-		"level":	"",
-		"subcats":	"Techniques: Basic, Scenario: 1440, Civilization: Ming, Formable Civilizations: Yuan, Difficulty: Beginner, Ruleset - Formable Civilizations: No Major Exploits",
-		"primary_t":	1183.846,
-		"players":	"NuggeTetOguriVN777",
-		"players_data":	[{
-				"name":	"NuggeTetOguriVN777",
-				"weblink":	"https://www.speedrun.com/users/NuggeTetOguriVN777",
-				"image":	"https://www.speedrun.com/static/user/xk6k5728/image.png?v=8c5cd7b"
-			}],
-		"weblink":	"https://www.speedrun.com/aoh2/runs/m3p1x3dz"
-	}, {
-		"run_id":	"meqx110m",
-		"verified_epoch":	1796392250,
-		"verified_iso":	"2026-12-04T13:50:50Z",
-		"game":	"ANTONBLAST",
-		"game_cover":	"https://www.speedrun.com/static/game/yd4k3zk6/cover.png?v=75b4ce4",
-		"category":	"Any%",
-		"level":	"BOSS - The Demon Corp",
-		"subcats":	"Game Version: v1.2.4e3, Playable Character: Anton/Annie, Difficulty: Super Hard",
-		"primary_t":	44,
-		"players":	"Mompi",
-		"players_data":	[{
-				"name":	"Mompi",
-				"weblink":	"https://www.speedrun.com/users/Mompi",
-				"image":	"https://www.speedrun.com/static/user/810z1qqx/image.png?v=768c805"
-			}],
-		"weblink":	"https://www.speedrun.com/antonblast/runs/meqx110m"
-	}, {
-		"run_id":	"m3pdox6z",
-		"verified_epoch":	1796392217,
-		"verified_iso":	"2026-12-04T13:50:17Z",
-		"game":	"Super Bear Adventure Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jl2ned/cover.png?v=91b0b69",
-		"category":	"Single Challenge",
-		"level":	"The Hive",
-		"subcats":	"Version: 13.0.9, Single Challenge: Baaren's Brother (10.3.0+)",
-		"primary_t":	477.25,
-		"players":	"mamipro88",
-		"players_data":	[{
-				"name":	"mamipro88",
-				"weblink":	"https://www.speedrun.com/users/mamipro88",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/sbace/runs/m3pdox6z"
-	}, {
-		"run_id":	"yj03dddz",
-		"verified_epoch":	1796392151,
-		"verified_iso":	"2026-12-04T13:49:11Z",
-		"game":	"ANTONBLAST",
-		"game_cover":	"https://www.speedrun.com/static/game/yd4k3zk6/cover.png?v=75b4ce4",
-		"category":	"Any%",
-		"level":	"BOSS - Bonny",
-		"subcats":	"Game Version: v1.2.4e3, Playable Character: Anton/Annie, Difficulty: Normal",
-		"primary_t":	20.48,
-		"players":	"Mompi",
-		"players_data":	[{
-				"name":	"Mompi",
-				"weblink":	"https://www.speedrun.com/users/Mompi",
-				"image":	"https://www.speedrun.com/static/user/810z1qqx/image.png?v=768c805"
-			}],
-		"weblink":	"https://www.speedrun.com/antonblast/runs/yj03dddz"
-	}, {
-		"run_id":	"yvkknx4m",
-		"verified_epoch":	1796392050,
-		"verified_iso":	"2026-12-04T13:47:30Z",
-		"game":	"Tomb Raider I-III Remastered Starring Lara Croft",
-		"game_cover":	"https://www.speedrun.com/static/game/9d3wkvw1/cover.png?v=0e172cd",
-		"category":	"Tomb Raider II",
-		"level":	"",
-		"subcats":	"Control Scheme: Tank, Version: Patch 6 (2025-08-15), Tomb Raider II: Glitches: No glitches, Platform: PC, Control Scheme: All, Category (TR2): Secrets",
-		"primary_t":	11413,
-		"players":	"Broccli",
-		"players_data":	[{
-				"name":	"Broccli",
-				"weblink":	"https://www.speedrun.com/users/Broccli",
-				"image":	"https://www.speedrun.com/static/user/8gyrlm28/image.png?v=ba16897"
-			}],
-		"weblink":	"https://www.speedrun.com/tr123_remastered/runs/yvkknx4m"
-	}, {
-		"run_id":	"m7kqxe9z",
-		"verified_epoch":	1796391767,
-		"verified_iso":	"2026-12-04T13:42:47Z",
-		"game":	"Final Dribble",
-		"game_cover":	"https://www.speedrun.com/static/game/369y53l1/cover.png?v=2d9a7f8",
-		"category":	"Individual Level",
-		"level":	"Level 49",
-		"subcats":	"Boost: Limited",
-		"primary_t":	17.38,
-		"players":	"Expp",
-		"players_data":	[{
-				"name":	"Expp",
-				"weblink":	"https://www.speedrun.com/users/Expp",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/FinalDribble/runs/m7kqxe9z"
-	}, {
-		"run_id":	"z1ejgnwy",
-		"verified_epoch":	1796391702,
-		"verified_iso":	"2026-12-04T13:41:42Z",
-		"game":	"Final Dribble",
-		"game_cover":	"https://www.speedrun.com/static/game/369y53l1/cover.png?v=2d9a7f8",
-		"category":	"Individual Level",
-		"level":	"Level 15",
-		"subcats":	"Boost: Limited",
-		"primary_t":	8.183,
-		"players":	"Expp",
-		"players_data":	[{
-				"name":	"Expp",
-				"weblink":	"https://www.speedrun.com/users/Expp",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/FinalDribble/runs/z1ejgnwy"
-	}, {
-		"run_id":	"znnrp59z",
-		"verified_epoch":	1796391700,
-		"verified_iso":	"2026-12-04T13:41:40Z",
-		"game":	"Age of History 2",
-		"game_cover":	"https://www.speedrun.com/static/game/3dx2lw41/cover.png?v=32fa8dd",
-		"category":	"Formable Civilizations%",
-		"level":	"",
-		"subcats":	"Techniques: Basic, Scenario: Modern World, Civilization: Eygpt, Formable Civilizations: Egypt, Difficulty: Beginner, Ruleset - Formable Civilizations: No Major Exploits",
-		"primary_t":	145.923,
-		"players":	"NuggeTetOguriVN777",
-		"players_data":	[{
-				"name":	"NuggeTetOguriVN777",
-				"weblink":	"https://www.speedrun.com/users/NuggeTetOguriVN777",
-				"image":	"https://www.speedrun.com/static/user/xk6k5728/image.png?v=8c5cd7b"
-			}],
-		"weblink":	"https://www.speedrun.com/aoh2/runs/znnrp59z"
-	}, {
-		"run_id":	"yowjdx5z",
-		"verified_epoch":	1796391649,
-		"verified_iso":	"2026-12-04T13:40:49Z",
-		"game":	"Final Dribble",
-		"game_cover":	"https://www.speedrun.com/static/game/369y53l1/cover.png?v=2d9a7f8",
-		"category":	"Individual Level",
-		"level":	"Level 10",
-		"subcats":	"Boost: Limited",
-		"primary_t":	7.269,
-		"players":	"Expp",
-		"players_data":	[{
-				"name":	"Expp",
-				"weblink":	"https://www.speedrun.com/users/Expp",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/FinalDribble/runs/yowjdx5z"
-	}, {
-		"run_id":	"yl801xxz",
-		"verified_epoch":	1796391593,
-		"verified_iso":	"2026-12-04T13:39:53Z",
-		"game":	"Final Dribble",
-		"game_cover":	"https://www.speedrun.com/static/game/369y53l1/cover.png?v=2d9a7f8",
-		"category":	"Individual Level",
-		"level":	"Level 7",
-		"subcats":	"Boost: Limited",
-		"primary_t":	5.26,
-		"players":	"Expp",
-		"players_data":	[{
-				"name":	"Expp",
-				"weblink":	"https://www.speedrun.com/users/Expp",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/FinalDribble/runs/yl801xxz"
-	}, {
-		"run_id":	"yw946xnm",
-		"verified_epoch":	1796391528,
-		"verified_iso":	"2026-12-04T13:38:48Z",
-		"game":	"Final Dribble",
-		"game_cover":	"https://www.speedrun.com/static/game/369y53l1/cover.png?v=2d9a7f8",
-		"category":	"Individual Level",
-		"level":	"Level 6",
-		"subcats":	"Boost: Limited",
-		"primary_t":	6.526,
-		"players":	"Expp",
-		"players_data":	[{
-				"name":	"Expp",
-				"weblink":	"https://www.speedrun.com/users/Expp",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/FinalDribble/runs/yw946xnm"
-	}, {
-		"run_id":	"m7kq59ez",
-		"verified_epoch":	1796391511,
-		"verified_iso":	"2026-12-04T13:38:31Z",
-		"game":	"Final Fantasy VIII",
-		"game_cover":	"https://www.speedrun.com/static/game/76r98468/cover.png?v=4e32514",
-		"category":	"PC Cutscene Remover",
-		"level":	"",
-		"subcats":	"Route: ECM, Language: French, Sub-category (PC CSR): Any%, CSR Version: 1.4x",
-		"primary_t":	13951,
-		"players":	"mikedoesaudio",
-		"players_data":	[{
-				"name":	"mikedoesaudio",
-				"weblink":	"https://www.speedrun.com/users/mikedoesaudio",
-				"image":	"https://www.speedrun.com/static/user/8qpe3qdx/image.png?v=e2d4044"
-			}],
-		"weblink":	"https://www.speedrun.com/ff8/runs/m7kq59ez"
-	}, {
-		"run_id":	"yw593r3y",
-		"verified_epoch":	1796391493,
-		"verified_iso":	"2026-12-04T13:38:13Z",
-		"game":	"ROBLOX: The Mimic",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gnzz81/cover.png?v=2c9a9b1",
-		"category":	"Legacy Christmas Trials",
-		"level":	"",
-		"subcats":	"Players: 5 Players+, Difficulty: Nightmare",
-		"primary_t":	74.125,
-		"players":	"wyqq, vludik, E_w3r, Kannicinha, clabik",
-		"players_data":	[{
-				"name":	"wyqq",
-				"weblink":	"https://www.speedrun.com/users/wyqq",
-				"image":	"https://www.speedrun.com/static/user/8r6qw4g8/image.png?v=63814f8"
-			}, {
-				"name":	"vludik",
-				"weblink":	"https://www.speedrun.com/users/vludik",
-				"image":	"https://www.speedrun.com/static/user/8l6dk948/image.png?v=4ecad43"
-			}, {
-				"name":	"E_w3r",
-				"weblink":	"https://www.speedrun.com/users/E_w3r",
-				"image":	"https://www.speedrun.com/static/user/8d9kndgx/image.png?v=0ca0550"
-			}, {
-				"name":	"Kannicinha",
-				"weblink":	"https://www.speedrun.com/users/Kannicinha",
-				"image":	"https://www.speedrun.com/static/user/8q0nnmwj/image.png?v=d1db1a5"
-			}, {
-				"name":	"clabik",
-				"weblink":	"https://www.speedrun.com/users/clabik",
-				"image":	"https://www.speedrun.com/static/user/8gz429yj/image.png?v=5c7fb06"
-			}],
-		"weblink":	"https://www.speedrun.com/roblox_the_mimic/runs/yw593r3y"
-	}, {
-		"run_id":	"z5q7xgjz",
-		"verified_epoch":	1796391484,
-		"verified_iso":	"2026-12-04T13:38:04Z",
-		"game":	"Stick War: Legacy Category Extension",
-		"game_cover":	"https://www.speedrun.com/static/game/9d375w96/cover.png?v=c6d5250",
-		"category":	"Any% Miner Only",
-		"level":	"",
-		"subcats":	"Skins/Spells: Skins",
-		"primary_t":	2670,
-		"players":	"LittleGuy46",
-		"players_data":	[{
-				"name":	"LittleGuy46",
-				"weblink":	"https://www.speedrun.com/users/LittleGuy46",
-				"image":	"https://www.speedrun.com/static/user/j22v5g7j/image.png?v=e9e71b0"
-			}],
-		"weblink":	"https://www.speedrun.com/swlce/runs/z5q7xgjz"
-	}, {
-		"run_id":	"meqx1w2m",
-		"verified_epoch":	1796391346,
-		"verified_iso":	"2026-12-04T13:35:46Z",
-		"game":	"Age of History 2",
-		"game_cover":	"https://www.speedrun.com/static/game/3dx2lw41/cover.png?v=32fa8dd",
-		"category":	"Ancient Greece",
-		"level":	"",
-		"subcats":	"Civilization: Lycia, Difficulty: Beginner, Ancient Greece: Victory%, Ancient Greece Maps: Earth, Ruleset - Greece: No Diplomacy",
-		"primary_t":	450.731,
-		"players":	"NuggeTetOguriVN777",
-		"players_data":	[{
-				"name":	"NuggeTetOguriVN777",
-				"weblink":	"https://www.speedrun.com/users/NuggeTetOguriVN777",
-				"image":	"https://www.speedrun.com/static/user/xk6k5728/image.png?v=8c5cd7b"
-			}],
-		"weblink":	"https://www.speedrun.com/aoh2/runs/meqx1w2m"
 	}]
