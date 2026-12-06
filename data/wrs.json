@@ -1,4 +1,106 @@
 [{
+		"run_id":	"y2o3lw6m",
+		"verified_epoch":	1796551241,
+		"verified_iso":	"2026-12-06T10:00:41Z",
+		"game":	"Deltarune Yellow",
+		"game_cover":	"https://www.speedrun.com/static/game/m1z3y20d/cover.png?v=3803de2",
+		"category":	"Day 1",
+		"level":	"",
+		"subcats":	"Run Type: Alt Route, Glitches: Glitched, Version: 0.1.50+",
+		"primary_t":	2088,
+		"players":	"Ly226",
+		"players_data":	[{
+				"name":	"Ly226",
+				"weblink":	"https://www.speedrun.com/users/Ly226",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/dry/runs/y2o3lw6m"
+	}, {
+		"run_id":	"meqxn20m",
+		"verified_epoch":	1796550624,
+		"verified_iso":	"2026-12-06T09:50:24Z",
+		"game":	"Well Dweller",
+		"game_cover":	"https://www.speedrun.com/static/game/j1l7n8ed/cover.png?v=fc22878",
+		"category":	"Demo",
+		"level":	"",
+		"subcats":	"Category: Any%, Difficulty: Easy",
+		"primary_t":	332,
+		"players":	"foxkley",
+		"players_data":	[{
+				"name":	"foxkley",
+				"weblink":	"https://www.speedrun.com/users/foxkley",
+				"image":	"https://www.speedrun.com/static/user/8r6w0nq8/image.png?v=b260974"
+			}],
+		"weblink":	"https://www.speedrun.com/Well_Dweller/runs/meqxn20m"
+	}, {
+		"run_id":	"y2o1rj6m",
+		"verified_epoch":	1796550367,
+		"verified_iso":	"2026-12-06T09:46:07Z",
+		"game":	"Minecraft: Bedrock Edition",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4ovvg1/cover.png?v=5891d21",
+		"category":	"Any% Glitchless",
+		"level":	"",
+		"subcats":	"Seed Type: Random Seed, Version (Any% Glitchless): 1.18-26.45, Platform (Any% Glitchless): PC, Version: 26.66, World Difficulty: Easy, Highest Input (WIP): Keyboard",
+		"primary_t":	2608,
+		"players":	"murabito2025",
+		"players_data":	[{
+				"name":	"murabito2025",
+				"weblink":	"https://www.speedrun.com/users/murabito2025",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/mcbe/runs/y2o1rj6m"
+	}, {
+		"run_id":	"y9r55v2y",
+		"verified_epoch":	1796550154,
+		"verified_iso":	"2026-12-06T09:42:34Z",
+		"game":	"Croc: Legend of the Gobbos (2025)",
+		"game_cover":	"https://www.speedrun.com/static/game/ldew5xed/cover.png?v=cc18ef6",
+		"category":	"PC",
+		"level":	"",
+		"subcats":	"Category: 100% Hoverless",
+		"primary_t":	5457,
+		"players":	"deckcheck1",
+		"players_data":	[{
+				"name":	"deckcheck1",
+				"weblink":	"https://www.speedrun.com/users/deckcheck1",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/croc_remaster/runs/y9r55v2y"
+	}, {
+		"run_id":	"zpjqgjnz",
+		"verified_epoch":	1796549887,
+		"verified_iso":	"2026-12-06T09:38:07Z",
+		"game":	"Xenoblade Chronicles 2",
+		"game_cover":	"https://www.speedrun.com/static/game/pd08pw1e/cover.png?v=f8a3583",
+		"category":	"New Game+ Any%",
+		"level":	"",
+		"subcats":	"Difficulty Mode: Easy, Version: 3.0.0",
+		"primary_t":	8422,
+		"players":	"Evan_XC",
+		"players_data":	[{
+				"name":	"Evan_XC",
+				"weblink":	"https://www.speedrun.com/users/Evan_XC",
+				"image":	"https://www.speedrun.com/static/user/814mp4p8/image.png?v=2bf4abe"
+			}],
+		"weblink":	"https://www.speedrun.com/xc2/runs/zpjqgjnz"
+	}, {
+		"run_id":	"zqlrq9xy",
+		"verified_epoch":	1796549785,
+		"verified_iso":	"2026-12-06T09:36:25Z",
+		"game":	"The Boiled One: Horror Game",
+		"game_cover":	"https://www.speedrun.com/static/game/pd0nyz31/cover.png?v=12aaded",
+		"category":	"1 Night",
+		"level":	"",
+		"subcats":	"Version: New Version, Difficulty: Easy",
+		"primary_t":	78.083,
+		"players":	"Lfzzxz",
+		"players_data":	[{
+				"name":	"Lfzzxz",
+				"weblink":	"https://www.speedrun.com/users/Lfzzxz",
+				"image":	"https://www.speedrun.com/static/user/8gmwovr8/image.png?v=dba67b6"
+			}],
+		"weblink":	"https://www.speedrun.com/TBOHG/runs/zqlrq9xy"
+	}, {
 		"run_id":	"z1ejnjry",
 		"verified_epoch":	1796549654,
 		"verified_iso":	"2026-12-06T09:34:14Z",
@@ -15419,174 +15521,4 @@
 				"image":	""
 			}],
 		"weblink":	"https://www.speedrun.com/etb/runs/yj03x8oz"
-	}, {
-		"run_id":	"y871w61z",
-		"verified_epoch":	1796465313,
-		"verified_iso":	"2026-12-05T10:08:33Z",
-		"game":	"Granny XUI Breborn",
-		"game_cover":	"https://www.speedrun.com/static/game/j1np8896/cover.png?v=4abfd4e",
-		"category":	"ve1.1",
-		"level":	"",
-		"subcats":	"Plateform: PC, Difficulty: No Granny, Sub-category: Any% Glitchless, Games : New Version (Granny XUI Breborn), Grandpa: No Grandpa, Mirror Mode: Mirror Off, Dark: Dark Mode Off, Preset: Preset 5",
-		"primary_t":	55.233,
-		"players":	"p8qz",
-		"players_data":	[{
-				"name":	"p8qz",
-				"weblink":	"https://www.speedrun.com/users/p8qz",
-				"image":	"https://www.speedrun.com/static/user/j9zl24o8/image.png?v=5512f7c"
-			}],
-		"weblink":	"https://www.speedrun.com/GrannyXB/runs/y871w61z"
-	}, {
-		"run_id":	"z0g1og8y",
-		"verified_epoch":	1796465230,
-		"verified_iso":	"2026-12-05T10:07:10Z",
-		"game":	"SCP Containment Breach Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jlm0xd/cover.png?v=f115f78",
-		"category":	"Random Seed 1.3.12",
-		"level":	"",
-		"subcats":	"Difficulty: Safe, Ending: Gate A Ending 1",
-		"primary_t":	526.804,
-		"players":	"Sooslick",
-		"players_data":	[{
-				"name":	"Sooslick",
-				"weblink":	"https://www.speedrun.com/users/Sooslick",
-				"image":	"https://www.speedrun.com/static/user/j40g90d8/image.png?v=6cb3fa4"
-			}],
-		"weblink":	"https://www.speedrun.com/scpcbce/runs/z0g1og8y"
-	}, {
-		"run_id":	"znnr2j3z",
-		"verified_epoch":	1796464557,
-		"verified_iso":	"2026-12-05T09:55:57Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=e60b5bf",
-		"category":	"Escape with Teddy%",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: v1.2/v1.3, Seed System: Set Seed, Difficulty: Impossible, Grandpa: Grandpa, Ending: Sewer Ending",
-		"primary_t":	90.567,
-		"players":	"snow_mabe",
-		"players_data":	[{
-				"name":	"snow_mabe",
-				"weblink":	"https://www.speedrun.com/users/snow_mabe",
-				"image":	"https://www.speedrun.com/static/user/xkgde2mj/image.png?v=98d4f80"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/znnr2j3z"
-	}, {
-		"run_id":	"me521w3m",
-		"verified_epoch":	1796464288,
-		"verified_iso":	"2026-12-05T09:51:28Z",
-		"game":	"Eyes - The Horror Game",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnjx6/cover.png?v=99fcee0",
-		"category":	"[Archived] All Difficulties",
-		"level":	"",
-		"subcats":	"Map: Mansion, Monster: Krasue, Run: 5 sec (new), Version: 5.2.36+",
-		"primary_t":	490,
-		"players":	"ZALUXY",
-		"players_data":	[{
-				"name":	"ZALUXY",
-				"weblink":	"https://www.speedrun.com/users/ZALUXY",
-				"image":	"https://www.speedrun.com/static/user/jm75royj/image.png?v=7735224"
-			}],
-		"weblink":	"https://www.speedrun.com/eyes_the_horror_game/runs/me521w3m"
-	}, {
-		"run_id":	"yw943nnm",
-		"verified_epoch":	1796464247,
-		"verified_iso":	"2026-12-05T09:50:47Z",
-		"game":	"Eyes - The Horror Game",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnjx6/cover.png?v=99fcee0",
-		"category":	"v.7.0.180 – 8.0.71+ (New)",
-		"level":	"",
-		"subcats":	"Map: Mansion, Monster: Geese, Mode: Standard, Difficulty: Hard, Method Escape: Not School Map",
-		"primary_t":	157,
-		"players":	"ZALUXY",
-		"players_data":	[{
-				"name":	"ZALUXY",
-				"weblink":	"https://www.speedrun.com/users/ZALUXY",
-				"image":	"https://www.speedrun.com/static/user/jm75royj/image.png?v=7735224"
-			}],
-		"weblink":	"https://www.speedrun.com/eyes_the_horror_game/runs/yw943nnm"
-	}, {
-		"run_id":	"y61l0q0m",
-		"verified_epoch":	1796464241,
-		"verified_iso":	"2026-12-05T09:50:41Z",
-		"game":	"Eyes - The Horror Game",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnjx6/cover.png?v=99fcee0",
-		"category":	"v.7.0.180 – 8.0.71+ (New)",
-		"level":	"",
-		"subcats":	"Map: Mansion, Monster: Geese, Mode: Standard, Difficulty: Easy, Method Escape: Not School Map",
-		"primary_t":	48,
-		"players":	"ZALUXY",
-		"players_data":	[{
-				"name":	"ZALUXY",
-				"weblink":	"https://www.speedrun.com/users/ZALUXY",
-				"image":	"https://www.speedrun.com/static/user/jm75royj/image.png?v=7735224"
-			}],
-		"weblink":	"https://www.speedrun.com/eyes_the_horror_game/runs/y61l0q0m"
-	}, {
-		"run_id":	"y4vplp2y",
-		"verified_epoch":	1796464033,
-		"verified_iso":	"2026-12-05T09:47:13Z",
-		"game":	"Path of Achra",
-		"game_cover":	"https://www.speedrun.com/images/blankcover.png",
-		"category":	"Any% Fps+",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	454,
-		"players":	"sedif",
-		"players_data":	[{
-				"name":	"sedif",
-				"weblink":	"https://www.speedrun.com/users/sedif",
-				"image":	"https://www.speedrun.com/static/user/x76qe5qj/image.png?v=2b41253"
-			}],
-		"weblink":	"https://www.speedrun.com/Path_of_Achra/runs/y4vplp2y"
-	}, {
-		"run_id":	"y8nww1xy",
-		"verified_epoch":	1796463846,
-		"verified_iso":	"2026-12-05T09:44:06Z",
-		"game":	"Path of Achra",
-		"game_cover":	"https://www.speedrun.com/images/blankcover.png",
-		"category":	"Any% Fps+",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	556,
-		"players":	"TR1KAS",
-		"players_data":	[{
-				"name":	"TR1KAS",
-				"weblink":	"https://www.speedrun.com/users/TR1KAS",
-				"image":	"https://www.speedrun.com/static/user/8gmelq28/image.png?v=735287f"
-			}],
-		"weblink":	"https://www.speedrun.com/Path_of_Achra/runs/y8nww1xy"
-	}, {
-		"run_id":	"zg037djm",
-		"verified_epoch":	1796463674,
-		"verified_iso":	"2026-12-05T09:41:14Z",
-		"game":	"Path of Achra",
-		"game_cover":	"https://www.speedrun.com/images/blankcover.png",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	369,
-		"players":	"sedif",
-		"players_data":	[{
-				"name":	"sedif",
-				"weblink":	"https://www.speedrun.com/users/sedif",
-				"image":	"https://www.speedrun.com/static/user/x76qe5qj/image.png?v=2b41253"
-			}],
-		"weblink":	"https://www.speedrun.com/Path_of_Achra/runs/zg037djm"
-	}, {
-		"run_id":	"meqx1nqm",
-		"verified_epoch":	1796463361,
-		"verified_iso":	"2026-12-05T09:36:01Z",
-		"game":	"ROBLOX: Escape The Castle Fortress Obby",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j792x6/cover.png?v=8a80233",
-		"category":	"Meme Categories",
-		"level":	"",
-		"subcats":	"Meme Categories: Answer All NPC's",
-		"primary_t":	441.233,
-		"players":	"iHASYOUVN",
-		"players_data":	[{
-				"name":	"iHASYOUVN",
-				"weblink":	"https://www.speedrun.com/users/iHASYOUVN",
-				"image":	"https://www.speedrun.com/static/user/8ez1y1p8/image.png?v=e7bf0c4"
-			}],
-		"weblink":	"https://www.speedrun.com/etcfo/runs/meqx1nqm"
 	}]
