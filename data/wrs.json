@@ -1,4 +1,55 @@
 [{
+		"run_id":	"zg5k44ey",
+		"verified_epoch":	1796647130,
+		"verified_iso":	"2026-12-07T12:38:50Z",
+		"game":	"Trailmakers",
+		"game_cover":	"https://www.speedrun.com/static/game/v1po2rm6/cover.png?v=d8bbcc9",
+		"category":	"races",
+		"level":	"time trials - crawl the wall",
+		"subcats":	"league: n/a, propulsion: ornithopter, vehicle type: car, slingshot: no, Version: 2.5",
+		"primary_t":	19.1,
+		"players":	"ALVAROPING1",
+		"players_data":	[{
+				"name":	"ALVAROPING1",
+				"weblink":	"https://www.speedrun.com/users/ALVAROPING1",
+				"image":	"https://www.speedrun.com/static/user/8lopq248/image.png?v=5796248"
+			}],
+		"weblink":	"https://www.speedrun.com/trailmakers/runs/zg5k44ey"
+	}, {
+		"run_id":	"mr25o7dy",
+		"verified_epoch":	1796646313,
+		"verified_iso":	"2026-12-07T12:25:13Z",
+		"game":	"Creepy Granny Scream: Scary Freddy",
+		"game_cover":	"https://www.speedrun.com/static/game/nd287p3d/cover.png?v=aaa1e8e",
+		"category":	"No Crouch%",
+		"level":	"",
+		"subcats":	"Mode: Normal Mode",
+		"primary_t":	132.633,
+		"players":	"slyvx",
+		"players_data":	[{
+				"name":	"slyvx",
+				"weblink":	"https://www.speedrun.com/users/slyvx",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/creepy_granny_scream/runs/mr25o7dy"
+	}, {
+		"run_id":	"zpj4x88z",
+		"verified_epoch":	1796645706,
+		"verified_iso":	"2026-12-07T12:15:06Z",
+		"game":	"GyroSphere Trials",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx7y46y/cover.png?v=38794d2",
+		"category":	"Backwards",
+		"level":	"Level 30",
+		"subcats":	"",
+		"primary_t":	25.02,
+		"players":	"Piootrn1",
+		"players_data":	[{
+				"name":	"Piootrn1",
+				"weblink":	"https://www.speedrun.com/users/Piootrn1",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/gyrosphere/runs/zpj4x88z"
+	}, {
 		"run_id":	"yw9e4lpm",
 		"verified_epoch":	1796645542,
 		"verified_iso":	"2026-12-07T12:12:22Z",
@@ -15453,310 +15504,4 @@
 				"image":	"https://www.speedrun.com/static/user/8q517qq8/image.png?v=d89f807"
 			}],
 		"weblink":	"https://www.speedrun.com/tr123456_remastered_ce/runs/z5q7k4dz"
-	}, {
-		"run_id":	"z0g11k4y",
-		"verified_epoch":	1796560642,
-		"verified_iso":	"2026-12-06T12:37:22Z",
-		"game":	"Tomb Raider III: Adventures of Lara Croft",
-		"game_cover":	"https://www.speedrun.com/static/game/nj1n2y1p/cover.png?v=7d26cce",
-		"category":	"Any%",
-		"level":	"Temple of Puna",
-		"subcats":	"Platform: PC, Glitches: Glitches, NG+: No, Timer: IGT, Executable: OG",
-		"primary_t":	93,
-		"players":	"Eycore",
-		"players_data":	[{
-				"name":	"Eycore",
-				"weblink":	"https://www.speedrun.com/users/Eycore",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/tr3/runs/z0g11k4y"
-	}, {
-		"run_id":	"mrgee52z",
-		"verified_epoch":	1796560452,
-		"verified_iso":	"2026-12-06T12:34:12Z",
-		"game":	"Tomb Raider III: Adventures of Lara Croft",
-		"game_cover":	"https://www.speedrun.com/static/game/nj1n2y1p/cover.png?v=7d26cce",
-		"category":	"Any%",
-		"level":	"Temple of Puna",
-		"subcats":	"Platform: PC, Glitches: No glitches, NG+: No, Timer: IGT, Executable: OG",
-		"primary_t":	100,
-		"players":	"Eycore",
-		"players_data":	[{
-				"name":	"Eycore",
-				"weblink":	"https://www.speedrun.com/users/Eycore",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/tr3/runs/mrgee52z"
-	}, {
-		"run_id":	"zpj488xz",
-		"verified_epoch":	1796560349,
-		"verified_iso":	"2026-12-06T12:32:29Z",
-		"game":	"Need for Speed: Undercover",
-		"game_cover":	"https://www.speedrun.com/static/game/lde0px63/cover.png?v=b72d71c",
-		"category":	"NOS",
-		"level":	"Sprint: West Mountain Hwy",
-		"subcats":	"Timebug: Yes, Collector's Edition: CE",
-		"primary_t":	60.18,
-		"players":	"Lerep",
-		"players_data":	[{
-				"name":	"Lerep",
-				"weblink":	"https://www.speedrun.com/users/Lerep",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/nfsuc/runs/zpj488xz"
-	}, {
-		"run_id":	"zpj4458z",
-		"verified_epoch":	1796560303,
-		"verified_iso":	"2026-12-06T12:31:43Z",
-		"game":	"Tomb Raider III: Adventures of Lara Croft",
-		"game_cover":	"https://www.speedrun.com/static/game/nj1n2y1p/cover.png?v=7d26cce",
-		"category":	"Any%",
-		"level":	"Caves of Kaliya",
-		"subcats":	"Platform: PC, Glitches: No glitches, NG+: No, Timer: IGT, Executable: OG",
-		"primary_t":	73,
-		"players":	"Eycore",
-		"players_data":	[{
-				"name":	"Eycore",
-				"weblink":	"https://www.speedrun.com/users/Eycore",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/tr3/runs/zpj4458z"
-	}, {
-		"run_id":	"yw94kk3m",
-		"verified_epoch":	1796560211,
-		"verified_iso":	"2026-12-06T12:30:11Z",
-		"game":	"Need for Speed: Undercover",
-		"game_cover":	"https://www.speedrun.com/static/game/lde0px63/cover.png?v=b72d71c",
-		"category":	"NOS",
-		"level":	"Sprint: I-5 Loop",
-		"subcats":	"Timebug: Yes, Collector's Edition: CE",
-		"primary_t":	115.12,
-		"players":	"Lerep",
-		"players_data":	[{
-				"name":	"Lerep",
-				"weblink":	"https://www.speedrun.com/users/Lerep",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/nfsuc/runs/yw94kk3m"
-	}, {
-		"run_id":	"yl84eqrz",
-		"verified_epoch":	1796560091,
-		"verified_iso":	"2026-12-06T12:28:11Z",
-		"game":	"Need for Speed: Undercover",
-		"game_cover":	"https://www.speedrun.com/static/game/lde0px63/cover.png?v=b72d71c",
-		"category":	"NOS",
-		"level":	"Checkpoint: Tri-City Run",
-		"subcats":	"Timebug: Yes, Collector's Edition: CE",
-		"primary_t":	255,
-		"players":	"Lerep",
-		"players_data":	[{
-				"name":	"Lerep",
-				"weblink":	"https://www.speedrun.com/users/Lerep",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/nfsuc/runs/yl84eqrz"
-	}, {
-		"run_id":	"yvd3ejxy",
-		"verified_epoch":	1796560076,
-		"verified_iso":	"2026-12-06T12:27:56Z",
-		"game":	"Time Flies",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxz8z51/cover.png?v=41adc33",
-		"category":	"100％",
-		"level":	"",
-		"subcats":	"Platform: PC",
-		"primary_t":	1036.135,
-		"players":	"kanitama",
-		"players_data":	[{
-				"name":	"kanitama",
-				"weblink":	"https://www.speedrun.com/users/kanitama",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Time_Flies/runs/yvd3ejxy"
-	}, {
-		"run_id":	"zql6er8y",
-		"verified_epoch":	1796559975,
-		"verified_iso":	"2026-12-06T12:26:15Z",
-		"game":	"Need for Speed: Undercover",
-		"game_cover":	"https://www.speedrun.com/static/game/lde0px63/cover.png?v=b72d71c",
-		"category":	"No NOS",
-		"level":	"CS: Pro Bronze Circuit",
-		"subcats":	"Timebug: Yes, Collector's Edition: Non-CE",
-		"primary_t":	61.43,
-		"players":	"ItsDarkito",
-		"players_data":	[{
-				"name":	"ItsDarkito",
-				"weblink":	"https://www.speedrun.com/users/ItsDarkito",
-				"image":	"https://www.speedrun.com/static/user/jn25w54j/image.png?v=cd54f4c"
-			}],
-		"weblink":	"https://www.speedrun.com/nfsuc/runs/zql6er8y"
-	}, {
-		"run_id":	"z0g12eoy",
-		"verified_epoch":	1796559902,
-		"verified_iso":	"2026-12-06T12:25:02Z",
-		"game":	"Granny: Remake by Candy",
-		"game_cover":	"https://www.speedrun.com/static/game/369ywvl1/cover.png?v=8de6822",
-		"category":	"Easy",
-		"level":	"",
-		"subcats":	"Plateform: Mobile, Sub-category: Any% Glitchless, Seed System: Set Seed, Player As: : Normal Player, Ending: Door Ending, Plateform: Mobile, Grandpa: No Grandpa, Visitor ON/OFF: Visitor OFF, Mirror ON/OFF: Mirror OFF, Version: Last Version (v1.6-v1.8)",
-		"primary_t":	25.433,
-		"players":	"unknwnz",
-		"players_data":	[{
-				"name":	"unknwnz",
-				"weblink":	"https://www.speedrun.com/users/unknwnz",
-				"image":	"https://www.speedrun.com/static/user/867gp00j/image.png?v=fe494b5"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_RemakeLGC/runs/z0g12eoy"
-	}, {
-		"run_id":	"zx1kp4gy",
-		"verified_epoch":	1796559888,
-		"verified_iso":	"2026-12-06T12:24:48Z",
-		"game":	"TinkerBell (V.Smile)",
-		"game_cover":	"https://www.speedrun.com/static/game/46w2zr76/cover.png?v=9b35e28",
-		"category":	"100%",
-		"level":	"Springtime Sounds (Learning Zone)",
-		"subcats":	"Level: Difficult (★★)",
-		"primary_t":	1,
-		"players":	"N/A",
-		"players_data":	[{
-				"name":	"N/A",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/TinkerBellVSmile/runs/zx1kp4gy"
-	}, {
-		"run_id":	"mrgew84z",
-		"verified_epoch":	1796559869,
-		"verified_iso":	"2026-12-06T12:24:29Z",
-		"game":	"TinkerBell (V.Smile)",
-		"game_cover":	"https://www.speedrun.com/static/game/46w2zr76/cover.png?v=9b35e28",
-		"category":	"100%",
-		"level":	"Springtime Sounds (Learning Zone)",
-		"subcats":	"Level: Easy (★)",
-		"primary_t":	1,
-		"players":	"N/A",
-		"players_data":	[{
-				"name":	"N/A",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/TinkerBellVSmile/runs/mrgew84z"
-	}, {
-		"run_id":	"z1ej01jy",
-		"verified_epoch":	1796559854,
-		"verified_iso":	"2026-12-06T12:24:14Z",
-		"game":	"TinkerBell (V.Smile)",
-		"game_cover":	"https://www.speedrun.com/static/game/46w2zr76/cover.png?v=9b35e28",
-		"category":	"Any%",
-		"level":	"Springtime Sounds (Learning Zone)",
-		"subcats":	"Level: Difficult (★★)",
-		"primary_t":	1,
-		"players":	"N/A",
-		"players_data":	[{
-				"name":	"N/A",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/TinkerBellVSmile/runs/z1ej01jy"
-	}, {
-		"run_id":	"zpj4v0nz",
-		"verified_epoch":	1796559827,
-		"verified_iso":	"2026-12-06T12:23:47Z",
-		"game":	"TinkerBell (V.Smile)",
-		"game_cover":	"https://www.speedrun.com/static/game/46w2zr76/cover.png?v=9b35e28",
-		"category":	"100%",
-		"level":	"Flower Matching (Learning Zone)",
-		"subcats":	"Level: Difficult (★★)",
-		"primary_t":	1,
-		"players":	"N/A",
-		"players_data":	[{
-				"name":	"N/A",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/TinkerBellVSmile/runs/zpj4v0nz"
-	}, {
-		"run_id":	"yowj841z",
-		"verified_epoch":	1796559806,
-		"verified_iso":	"2026-12-06T12:23:26Z",
-		"game":	"TinkerBell (V.Smile)",
-		"game_cover":	"https://www.speedrun.com/static/game/46w2zr76/cover.png?v=9b35e28",
-		"category":	"100%",
-		"level":	"Flower Matching (Learning Zone)",
-		"subcats":	"Level: Easy (★)",
-		"primary_t":	1,
-		"players":	"N/A",
-		"players_data":	[{
-				"name":	"N/A",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/TinkerBellVSmile/runs/yowj841z"
-	}, {
-		"run_id":	"meqxdkqm",
-		"verified_epoch":	1796559788,
-		"verified_iso":	"2026-12-06T12:23:08Z",
-		"game":	"TinkerBell (V.Smile)",
-		"game_cover":	"https://www.speedrun.com/static/game/46w2zr76/cover.png?v=9b35e28",
-		"category":	"Any%",
-		"level":	"Flower Matching (Learning Zone)",
-		"subcats":	"Level: Difficult (★★)",
-		"primary_t":	1,
-		"players":	"N/A",
-		"players_data":	[{
-				"name":	"N/A",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/TinkerBellVSmile/runs/meqxdkqm"
-	}, {
-		"run_id":	"yl80292z",
-		"verified_epoch":	1796559749,
-		"verified_iso":	"2026-12-06T12:22:29Z",
-		"game":	"TinkerBell (V.Smile)",
-		"game_cover":	"https://www.speedrun.com/static/game/46w2zr76/cover.png?v=9b35e28",
-		"category":	"100%",
-		"level":	"Fairy Fashion (Learning Zone)",
-		"subcats":	"Level: Difficult (★★)",
-		"primary_t":	1,
-		"players":	"N/A",
-		"players_data":	[{
-				"name":	"N/A",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/TinkerBellVSmile/runs/yl80292z"
-	}, {
-		"run_id":	"yj03rk7z",
-		"verified_epoch":	1796559731,
-		"verified_iso":	"2026-12-06T12:22:11Z",
-		"game":	"TinkerBell (V.Smile)",
-		"game_cover":	"https://www.speedrun.com/static/game/46w2zr76/cover.png?v=9b35e28",
-		"category":	"100%",
-		"level":	"Fairy Fashion (Learning Zone)",
-		"subcats":	"Level: Easy (★)",
-		"primary_t":	1,
-		"players":	"N/A",
-		"players_data":	[{
-				"name":	"N/A",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/TinkerBellVSmile/runs/yj03rk7z"
-	}, {
-		"run_id":	"znnr689z",
-		"verified_epoch":	1796559678,
-		"verified_iso":	"2026-12-06T12:21:18Z",
-		"game":	"TinkerBell (V.Smile)",
-		"game_cover":	"https://www.speedrun.com/static/game/46w2zr76/cover.png?v=9b35e28",
-		"category":	"Any%",
-		"level":	"Fairy Fashion (Learning Zone)",
-		"subcats":	"Level: Difficult (★★)",
-		"primary_t":	1,
-		"players":	"N/A",
-		"players_data":	[{
-				"name":	"N/A",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/TinkerBellVSmile/runs/znnr689z"
 	}]
