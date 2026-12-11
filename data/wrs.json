@@ -1,4 +1,55 @@
 [{
+		"run_id":	"zx1230ky",
+		"verified_epoch":	1796973751,
+		"verified_iso":	"2026-12-11T07:22:31Z",
+		"game":	"Hill Climb Racing 2",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2erm5d/cover.png?v=807bb89",
+		"category":	"Time Trial",
+		"level":	"Call of the Night",
+		"subcats":	"Vehicle: Hill Climber",
+		"primary_t":	18.533,
+		"players":	"JurikLenk",
+		"players_data":	[{
+				"name":	"JurikLenk",
+				"weblink":	"https://www.speedrun.com/users/JurikLenk",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/hcr2/runs/zx1230ky"
+	}, {
+		"run_id":	"y4dwo4qy",
+		"verified_epoch":	1796973426,
+		"verified_iso":	"2026-12-11T07:17:06Z",
+		"game":	"Corebound",
+		"game_cover":	"https://www.speedrun.com/static/game/9d37rjy6/cover.png?v=cade45a",
+		"category":	"Any% (levels)",
+		"level":	"Desolate Drains",
+		"subcats":	"Boosted: Frozen, Version: 1.2.1",
+		"primary_t":	13.41,
+		"players":	"Werby",
+		"players_data":	[{
+				"name":	"Werby",
+				"weblink":	"https://www.speedrun.com/users/Werby",
+				"image":	"https://www.speedrun.com/static/user/xy9ly4vj/image.png?v=56e6a84"
+			}],
+		"weblink":	"https://www.speedrun.com/Corebound/runs/y4dwo4qy"
+	}, {
+		"run_id":	"z048rkoy",
+		"verified_epoch":	1796973349,
+		"verified_iso":	"2026-12-11T07:15:49Z",
+		"game":	"American Truck Simulator",
+		"game_cover":	"https://www.speedrun.com/static/game/m1mgkj12/cover.png?v=9e8fb4e",
+		"category":	"Point to Point",
+		"level":	"",
+		"subcats":	"Origin-Destination: Elko-San Diego, Timing Method: RTA, Game Mode: New Profile",
+		"primary_t":	1223.36,
+		"players":	"JuanKzador",
+		"players_data":	[{
+				"name":	"JuanKzador",
+				"weblink":	"https://www.speedrun.com/users/JuanKzador",
+				"image":	"https://www.speedrun.com/static/user/8e533ld8/image.png?v=897f45a"
+			}],
+		"weblink":	"https://www.speedrun.com/ats/runs/z048rkoy"
+	}, {
 		"run_id":	"mk630n3z",
 		"verified_epoch":	1796972870,
 		"verified_iso":	"2026-12-11T07:07:50Z",
@@ -11459,55 +11510,4 @@
 				"image":	""
 			}],
 		"weblink":	"https://www.speedrun.com/stickman_hook/runs/zpjr9wvz"
-	}, {
-		"run_id":	"mk63ex5z",
-		"verified_epoch":	1796887610,
-		"verified_iso":	"2026-12-10T07:26:50Z",
-		"game":	"Crazy Taxi",
-		"game_cover":	"https://www.speedrun.com/static/game/n268jodp/cover.png?v=0f9e586",
-		"category":	"Crazy Box (Bikes)",
-		"level":	"2-2 Crazy Turn",
-		"subcats":	"Cabbie: Gus",
-		"primary_t":	10.69,
-		"players":	"CotV",
-		"players_data":	[{
-				"name":	"CotV",
-				"weblink":	"https://www.speedrun.com/users/CotV",
-				"image":	"https://www.speedrun.com/static/user/qxko15k8/image.png?v=30fd036"
-			}],
-		"weblink":	"https://www.speedrun.com/crazy_taxi_1/runs/mk63ex5z"
-	}, {
-		"run_id":	"z5qj14nz",
-		"verified_epoch":	1796887131,
-		"verified_iso":	"2026-12-10T07:18:51Z",
-		"game":	"Punch-Out!!",
-		"game_cover":	"https://www.speedrun.com/static/game/9d37o96l/cover.png?v=d19c6cb",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	1249.39,
-		"players":	"45ag",
-		"players_data":	[{
-				"name":	"45ag",
-				"weblink":	"https://www.speedrun.com/users/45ag",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/powii/runs/z5qj14nz"
-	}, {
-		"run_id":	"yw98333m",
-		"verified_epoch":	1796886859,
-		"verified_iso":	"2026-12-10T07:14:19Z",
-		"game":	"BlazBlue: Continuum Shift Extend",
-		"game_cover":	"https://www.speedrun.com/static/game/y65w506e/cover.png?v=f525b67",
-		"category":	"Story Mode 100%",
-		"level":	"",
-		"subcats":	"Port: PS3/Xbox/PSVita",
-		"primary_t":	15804,
-		"players":	"Starfy_99",
-		"players_data":	[{
-				"name":	"Starfy_99",
-				"weblink":	"https://www.speedrun.com/users/Starfy_99",
-				"image":	"https://www.speedrun.com/static/user/qjo70vex/image.png?v=fb1d321"
-			}],
-		"weblink":	"https://www.speedrun.com/blazblue_continuum_shift_extend/runs/yw98333m"
 	}]
