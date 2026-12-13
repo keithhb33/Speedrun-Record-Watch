@@ -1,4 +1,106 @@
 [{
+		"run_id":	"zqlw205y",
+		"verified_epoch":	1797154596,
+		"verified_iso":	"2026-12-13T09:36:36Z",
+		"game":	"Hello Neighbor",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4jl5de/cover.png?v=7c75a20",
+		"category":	"Mobile (Controller + EMU)",
+		"level":	"",
+		"subcats":	"Mobile (Controller + EMU): Glitchless",
+		"primary_t":	914.367,
+		"players":	"YGDZT",
+		"players_data":	[{
+				"name":	"YGDZT",
+				"weblink":	"https://www.speedrun.com/users/YGDZT",
+				"image":	"https://www.speedrun.com/static/user/8de1q5mj/image.png?v=38cec83"
+			}],
+		"weblink":	"https://www.speedrun.com/hn1/runs/zqlw205y"
+	}, {
+		"run_id":	"zx12rq5y",
+		"verified_epoch":	1797154574,
+		"verified_iso":	"2026-12-13T09:36:14Z",
+		"game":	"Seterra (Geoguessr Version)",
+		"game_cover":	"https://www.speedrun.com/static/game/nd28p43d/cover.png?v=8e79e64",
+		"category":	"The U.S.: 50 States",
+		"level":	"",
+		"subcats":	"Mode: Type, Platform: Website",
+		"primary_t":	52.917,
+		"players":	"Xeon",
+		"players_data":	[{
+				"name":	"Xeon",
+				"weblink":	"https://www.speedrun.com/users/Xeon",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/seterra/runs/zx12rq5y"
+	}, {
+		"run_id":	"y8457wnz",
+		"verified_epoch":	1797154354,
+		"verified_iso":	"2026-12-13T09:32:34Z",
+		"game":	"Resident Evil 4 (2023)",
+		"game_cover":	"https://www.speedrun.com/static/game/o1yjv5o1/cover.png?v=375c0c5",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"Platform: PS4, Difficulty: Standard, Intro: Full Game",
+		"primary_t":	6790,
+		"players":	"RAnindita",
+		"players_data":	[{
+				"name":	"RAnindita",
+				"weblink":	"https://www.speedrun.com/users/RAnindita",
+				"image":	"https://www.speedrun.com/static/user/8ego94ox/image.png?v=1b0d9a9"
+			}],
+		"weblink":	"https://www.speedrun.com/re4r/runs/y8457wnz"
+	}, {
+		"run_id":	"yowk1k1z",
+		"verified_epoch":	1797153848,
+		"verified_iso":	"2026-12-13T09:24:08Z",
+		"game":	"Tricycle Racers",
+		"game_cover":	"https://www.speedrun.com/static/game/j1npzge6/cover.png?v=62ac7ca",
+		"category":	"5 Lap",
+		"level":	"Twilight",
+		"subcats":	"",
+		"primary_t":	33.367,
+		"players":	"ChesetheStickman",
+		"players_data":	[{
+				"name":	"ChesetheStickman",
+				"weblink":	"https://www.speedrun.com/users/ChesetheStickman",
+				"image":	"https://www.speedrun.com/static/user/j40924m8/image.png?v=4eae255"
+			}],
+		"weblink":	"https://www.speedrun.com/tricycleracers/runs/yowk1k1z"
+	}, {
+		"run_id":	"zg5w4w0y",
+		"verified_epoch":	1797153710,
+		"verified_iso":	"2026-12-13T09:21:50Z",
+		"game":	"The Cozy Funemployment",
+		"game_cover":	"https://www.speedrun.com/static/game/46wjejld/cover.png?v=394f481",
+		"category":	"Maid%",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	5.02,
+		"players":	"JohnDoeRG",
+		"players_data":	[{
+				"name":	"JohnDoeRG",
+				"weblink":	"https://www.speedrun.com/users/JohnDoeRG",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/The_Cozy_Funemployment/runs/zg5w4w0y"
+	}, {
+		"run_id":	"yvd6p4ey",
+		"verified_epoch":	1797153238,
+		"verified_iso":	"2026-12-13T09:13:58Z",
+		"game":	"Santa Claus in Trouble (HD)",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gk3381/cover.png?v=9b32f3d",
+		"category":	"Campaign",
+		"level":	"",
+		"subcats":	"Completion: AnyPresent",
+		"primary_t":	2282,
+		"players":	"Shikikairi",
+		"players_data":	[{
+				"name":	"Shikikairi",
+				"weblink":	"https://www.speedrun.com/users/Shikikairi",
+				"image":	"https://www.speedrun.com/static/user/8lonq6r8/image.png?v=4cdb1ab"
+			}],
+		"weblink":	"https://www.speedrun.com/Santa_Claus_in_Trouble_HD/runs/yvd6p4ey"
+	}, {
 		"run_id":	"mk63jllz",
 		"verified_epoch":	1797153086,
 		"verified_iso":	"2026-12-13T09:11:26Z",
@@ -15,6 +117,23 @@
 				"image":	"https://www.speedrun.com/static/user/8wk129z8/image.png?v=ea286e1"
 			}],
 		"weblink":	"https://www.speedrun.com/theforestsend/runs/mk63jllz"
+	}, {
+		"run_id":	"m3p5e56z",
+		"verified_epoch":	1797153042,
+		"verified_iso":	"2026-12-13T09:10:42Z",
+		"game":	"Neon White",
+		"game_cover":	"https://www.speedrun.com/static/game/pdv27nv6/cover.png?v=fcbf150",
+		"category":	"PC (Steam)",
+		"level":	"Apocrypha",
+		"subcats":	"Apocrypha: Estate, Run Type: Normal",
+		"primary_t":	24.773,
+		"players":	"Andii286",
+		"players_data":	[{
+				"name":	"Andii286",
+				"weblink":	"https://www.speedrun.com/users/Andii286",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/neon_white/runs/m3p5e56z"
 	}, {
 		"run_id":	"yl80nj2z",
 		"verified_epoch":	1797152901,
@@ -16605,63 +16724,4 @@
 				"image":	"https://www.speedrun.com/static/user/8g904k1x/image.png?v=a5ef544"
 			}],
 		"weblink":	"https://www.speedrun.com/roblox_the_mimic/runs/zx120k8y"
-	}, {
-		"run_id":	"meqo490m",
-		"verified_epoch":	1797068067,
-		"verified_iso":	"2026-12-12T09:34:27Z",
-		"game":	"The Legend of Zelda: Tri Force Heroes",
-		"game_cover":	"https://www.speedrun.com/static/game/9d320w1l/cover.png?v=410af1c",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Multiplayer/Solo: Multiplayer",
-		"primary_t":	3150.41,
-		"players":	"Tixo, Yotenshi, Lemery",
-		"players_data":	[{
-				"name":	"Tixo",
-				"weblink":	"https://www.speedrun.com/users/Tixo",
-				"image":	"https://www.speedrun.com/static/user/8l0o2zr8/image.png?v=d8e1968"
-			}, {
-				"name":	"Yotenshi",
-				"weblink":	"https://www.speedrun.com/users/Yotenshi",
-				"image":	"https://www.speedrun.com/static/user/0jm57g4x/image.png?v=ac7f2d4"
-			}, {
-				"name":	"Lemery",
-				"weblink":	"https://www.speedrun.com/users/Lemery",
-				"image":	"https://www.speedrun.com/static/user/j9rpzlvj/image.png?v=35dfa71"
-			}],
-		"weblink":	"https://www.speedrun.com/TFH/runs/meqo490m"
-	}, {
-		"run_id":	"m7kgx74z",
-		"verified_epoch":	1797067997,
-		"verified_iso":	"2026-12-12T09:33:17Z",
-		"game":	"under the red sky",
-		"game_cover":	"https://www.speedrun.com/static/game/m1meqokd/cover.png?v=a635cd7",
-		"category":	"city%",
-		"level":	"",
-		"subcats":	"Ver: Poki New Ver, warping: warp",
-		"primary_t":	369.333,
-		"players":	"aroozora",
-		"players_data":	[{
-				"name":	"aroozora",
-				"weblink":	"https://www.speedrun.com/users/aroozora",
-				"image":	"https://www.speedrun.com/static/user/8eodwrdj/image.png?v=14fd3ca"
-			}],
-		"weblink":	"https://www.speedrun.com/under_the_red_sky/runs/m7kgx74z"
-	}, {
-		"run_id":	"m3p5vgqz",
-		"verified_epoch":	1797067187,
-		"verified_iso":	"2026-12-12T09:19:47Z",
-		"game":	"Galaxy Siege 2",
-		"game_cover":	"https://www.speedrun.com/static/game/m1me54xd/cover.png?v=5330c1c",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	6461,
-		"players":	"DieselR8",
-		"players_data":	[{
-				"name":	"DieselR8",
-				"weblink":	"https://www.speedrun.com/users/DieselR8",
-				"image":	"https://www.speedrun.com/static/user/j46mr7v8/image.png?v=9c30f93"
-			}],
-		"weblink":	"https://www.speedrun.com/Galaxy_Siege_2/runs/m3p5vgqz"
 	}]
