@@ -1,4 +1,620 @@
 [{
+		"run_id":	"yow3rr5z",
+		"verified_epoch":	1797380695,
+		"verified_iso":	"2026-12-16T00:24:55Z",
+		"game":	"Bhop GO",
+		"game_cover":	"https://www.speedrun.com/static/game/kdkzwqqd/cover.png?v=90f783d",
+		"category":	"Hard",
+		"level":	"",
+		"subcats":	"Hard map: Daydream, Platform Category: Android",
+		"primary_t":	48.7,
+		"players":	"Thenlordy",
+		"players_data":	[{
+				"name":	"Thenlordy",
+				"weblink":	"https://www.speedrun.com/users/Thenlordy",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/bhop_go/runs/yow3rr5z"
+	}, {
+		"run_id":	"y2odx07m",
+		"verified_epoch":	1797380511,
+		"verified_iso":	"2026-12-16T00:21:51Z",
+		"game":	"White Mirror (2022)",
+		"game_cover":	"https://www.speedrun.com/static/game/ldejqxe1/cover.png?v=6c7ac43",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	68.38,
+		"players":	"Anthra",
+		"players_data":	[{
+				"name":	"Anthra",
+				"weblink":	"https://www.speedrun.com/users/Anthra",
+				"image":	"https://www.speedrun.com/static/user/8w06053j/image.png?v=8c8ab13"
+			}],
+		"weblink":	"https://www.speedrun.com/whitemirror/runs/y2odx07m"
+	}, {
+		"run_id":	"zpjl878z",
+		"verified_epoch":	1797379777,
+		"verified_iso":	"2026-12-16T00:09:37Z",
+		"game":	"Super Mario 63",
+		"game_cover":	"https://www.speedrun.com/static/game/kdkvl21m/cover.png?v=33215c7",
+		"category":	"All Star Coins",
+		"level":	"Lethal Lava Land",
+		"subcats":	"FLUDD: All FLUDDs, Timing: IGT",
+		"primary_t":	95.625,
+		"players":	"nabster",
+		"players_data":	[{
+				"name":	"nabster",
+				"weblink":	"https://www.speedrun.com/users/nabster",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/sm63/runs/zpjl878z"
+	}, {
+		"run_id":	"yow3630z",
+		"verified_epoch":	1797379672,
+		"verified_iso":	"2026-12-16T00:07:52Z",
+		"game":	"The Elder Scrolls IV: Oblivion Remastered",
+		"game_cover":	"https://www.speedrun.com/static/game/ldew5pjd/cover.png?v=fc9f650",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"Platform: PC",
+		"primary_t":	201.399,
+		"players":	"EmpressValla",
+		"players_data":	[{
+				"name":	"EmpressValla",
+				"weblink":	"https://www.speedrun.com/users/EmpressValla",
+				"image":	"https://www.speedrun.com/static/user/8w7nvvqx/image.png?v=6301a1a"
+			}],
+		"weblink":	"https://www.speedrun.com/The_Elder_Scrolls_IV_Oblivion_Remastered/runs/yow3630z"
+	}, {
+		"run_id":	"yl8ve7xz",
+		"verified_epoch":	1797379353,
+		"verified_iso":	"2026-12-16T00:02:33Z",
+		"game":	"Google Santa Tracker",
+		"game_cover":	"https://www.speedrun.com/static/game/76rxpg56/cover.png?v=8fb9798",
+		"category":	"Softlock%",
+		"level":	"",
+		"subcats":	"Platform: Mobile/Touchscreen, Minigame: Present Bounce",
+		"primary_t":	1.4,
+		"players":	"pious_mc",
+		"players_data":	[{
+				"name":	"pious_mc",
+				"weblink":	"https://www.speedrun.com/users/pious_mc",
+				"image":	"https://www.speedrun.com/static/user/x3epd6qj/image.png?v=6e0a712"
+			}],
+		"weblink":	"https://www.speedrun.com/GST/runs/yl8ve7xz"
+	}, {
+		"run_id":	"mk68g41z",
+		"verified_epoch":	1797379278,
+		"verified_iso":	"2026-12-16T00:01:18Z",
+		"game":	"Mortal Kombat Shaolin Monks",
+		"game_cover":	"https://www.speedrun.com/static/game/m1znjx10/cover.png?v=d468b9c",
+		"category":	"All Medallions",
+		"level":	"",
+		"subcats":	"Character(s): Kung Lao, Platform: PS2 (Emu), Difficulty: Normal",
+		"primary_t":	2941,
+		"players":	"ipunK",
+		"players_data":	[{
+				"name":	"ipunK",
+				"weblink":	"https://www.speedrun.com/users/ipunK",
+				"image":	"https://www.speedrun.com/static/user/j46nm4l8/image.png?v=7374fed"
+			}],
+		"weblink":	"https://www.speedrun.com/mksm/runs/mk68g41z"
+	}, {
+		"run_id":	"meq6jp8m",
+		"verified_epoch":	1797379254,
+		"verified_iso":	"2026-12-16T00:00:54Z",
+		"game":	"Pool Party",
+		"game_cover":	"https://www.speedrun.com/static/game/w6j93j7d/cover.png?v=7ed24d6",
+		"category":	"Straight Pool",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	388,
+		"players":	"Speedwalkr",
+		"players_data":	[{
+				"name":	"Speedwalkr",
+				"weblink":	"https://www.speedrun.com/users/Speedwalkr",
+				"image":	"https://www.speedrun.com/static/user/jn9o6l1x/image.png?v=97b2e72"
+			}],
+		"weblink":	"https://www.speedrun.com/pool_party/runs/meq6jp8m"
+	}, {
+		"run_id":	"z5qj90dz",
+		"verified_epoch":	1797379232,
+		"verified_iso":	"2026-12-16T00:00:32Z",
+		"game":	"League Classic",
+		"game_cover":	"https://www.speedrun.com/static/game/9d373yw6/cover.png?v=a640945",
+		"category":	"100 CS",
+		"level":	"",
+		"subcats":	"Patch: 26.16",
+		"primary_t":	577.417,
+		"players":	"Snifsola",
+		"players_data":	[{
+				"name":	"Snifsola",
+				"weblink":	"https://www.speedrun.com/users/Snifsola",
+				"image":	"https://www.speedrun.com/static/user/j0v04n4x/image.png?v=6ac8190"
+			}],
+		"weblink":	"https://www.speedrun.com/League_Classic/runs/z5qj90dz"
+	}, {
+		"run_id":	"z1e5w8jy",
+		"verified_epoch":	1797379230,
+		"verified_iso":	"2026-12-16T00:00:30Z",
+		"game":	"League Classic",
+		"game_cover":	"https://www.speedrun.com/static/game/9d373yw6/cover.png?v=a640945",
+		"category":	"Stats",
+		"level":	"",
+		"subcats":	"Stats: AS, Patch: 26.16",
+		"primary_t":	720.267,
+		"players":	"Snifsola",
+		"players_data":	[{
+				"name":	"Snifsola",
+				"weblink":	"https://www.speedrun.com/users/Snifsola",
+				"image":	"https://www.speedrun.com/static/user/j0v04n4x/image.png?v=6ac8190"
+			}],
+		"weblink":	"https://www.speedrun.com/League_Classic/runs/z1e5w8jy"
+	}, {
+		"run_id":	"y9r04n2y",
+		"verified_epoch":	1797379225,
+		"verified_iso":	"2026-12-16T00:00:25Z",
+		"game":	"League Classic",
+		"game_cover":	"https://www.speedrun.com/static/game/9d373yw6/cover.png?v=a640945",
+		"category":	"Stats",
+		"level":	"",
+		"subcats":	"Stats: MS, Patch: 26.16",
+		"primary_t":	932.833,
+		"players":	"Snifsola",
+		"players_data":	[{
+				"name":	"Snifsola",
+				"weblink":	"https://www.speedrun.com/users/Snifsola",
+				"image":	"https://www.speedrun.com/static/user/j0v04n4x/image.png?v=6ac8190"
+			}],
+		"weblink":	"https://www.speedrun.com/League_Classic/runs/y9r04n2y"
+	}, {
+		"run_id":	"zql4v3xy",
+		"verified_epoch":	1797379151,
+		"verified_iso":	"2026-12-15T23:59:11Z",
+		"game":	"League of Legends",
+		"game_cover":	"https://www.speedrun.com/static/game/268xm51p/cover.png?v=76a6908",
+		"category":	"Stacks",
+		"level":	"",
+		"subcats":	"Patch: 26.24, Season: Season 16 (2026), Stacks: Hubris",
+		"primary_t":	188.717,
+		"players":	"Snifsola",
+		"players_data":	[{
+				"name":	"Snifsola",
+				"weblink":	"https://www.speedrun.com/users/Snifsola",
+				"image":	"https://www.speedrun.com/static/user/j0v04n4x/image.png?v=6ac8190"
+			}],
+		"weblink":	"https://www.speedrun.com/lol/runs/zql4v3xy"
+	}, {
+		"run_id":	"yvd9q7ey",
+		"verified_epoch":	1797379084,
+		"verified_iso":	"2026-12-15T23:58:04Z",
+		"game":	"Pool Party",
+		"game_cover":	"https://www.speedrun.com/static/game/w6j93j7d/cover.png?v=7ed24d6",
+		"category":	"Pool 15 Balls",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	428,
+		"players":	"Speedwalkr",
+		"players_data":	[{
+				"name":	"Speedwalkr",
+				"weblink":	"https://www.speedrun.com/users/Speedwalkr",
+				"image":	"https://www.speedrun.com/static/user/jn9o6l1x/image.png?v=97b2e72"
+			}],
+		"weblink":	"https://www.speedrun.com/pool_party/runs/yvd9q7ey"
+	}, {
+		"run_id":	"zx1do45y",
+		"verified_epoch":	1797379026,
+		"verified_iso":	"2026-12-15T23:57:06Z",
+		"game":	"League of Legends",
+		"game_cover":	"https://www.speedrun.com/static/game/268xm51p/cover.png?v=76a6908",
+		"category":	"Stacks",
+		"level":	"",
+		"subcats":	"Patch: 26.24, Season: Season 16 (2026), Stacks: Yun Tal Wildarrows",
+		"primary_t":	191.983,
+		"players":	"Snifsola",
+		"players_data":	[{
+				"name":	"Snifsola",
+				"weblink":	"https://www.speedrun.com/users/Snifsola",
+				"image":	"https://www.speedrun.com/static/user/j0v04n4x/image.png?v=6ac8190"
+			}],
+		"weblink":	"https://www.speedrun.com/lol/runs/zx1do45y"
+	}, {
+		"run_id":	"y87rjgnz",
+		"verified_epoch":	1797379004,
+		"verified_iso":	"2026-12-15T23:56:44Z",
+		"game":	"Pool Party",
+		"game_cover":	"https://www.speedrun.com/static/game/w6j93j7d/cover.png?v=7ed24d6",
+		"category":	"Pool 8 Balls",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	83,
+		"players":	"Speedwalkr",
+		"players_data":	[{
+				"name":	"Speedwalkr",
+				"weblink":	"https://www.speedrun.com/users/Speedwalkr",
+				"image":	"https://www.speedrun.com/static/user/jn9o6l1x/image.png?v=97b2e72"
+			}],
+		"weblink":	"https://www.speedrun.com/pool_party/runs/y87rjgnz"
+	}, {
+		"run_id":	"y61rnjjm",
+		"verified_epoch":	1797378943,
+		"verified_iso":	"2026-12-15T23:55:43Z",
+		"game":	"Pool Party",
+		"game_cover":	"https://www.speedrun.com/static/game/w6j93j7d/cover.png?v=7ed24d6",
+		"category":	"Pool 9 Balls",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	323,
+		"players":	"Speedwalkr",
+		"players_data":	[{
+				"name":	"Speedwalkr",
+				"weblink":	"https://www.speedrun.com/users/Speedwalkr",
+				"image":	"https://www.speedrun.com/static/user/jn9o6l1x/image.png?v=97b2e72"
+			}],
+		"weblink":	"https://www.speedrun.com/pool_party/runs/y61rnjjm"
+	}, {
+		"run_id":	"z0g9o08y",
+		"verified_epoch":	1797378924,
+		"verified_iso":	"2026-12-15T23:55:24Z",
+		"game":	"Happy-HG Network",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7wpn67/cover.png?v=51161ec",
+		"category":	"Parkour",
+		"level":	"Dragon Parkour",
+		"subcats":	"Minecraft Version: N/A, Type: Exploitless",
+		"primary_t":	97.782,
+		"players":	"Yellowbro",
+		"players_data":	[{
+				"name":	"Yellowbro",
+				"weblink":	"https://www.speedrun.com/users/Yellowbro",
+				"image":	"https://www.speedrun.com/static/user/e8em5k6x/image.png?v=eb7eae9"
+			}],
+		"weblink":	"https://www.speedrun.com/hhgn/runs/z0g9o08y"
+	}, {
+		"run_id":	"m3p5eqwz",
+		"verified_epoch":	1797378901,
+		"verified_iso":	"2026-12-15T23:55:01Z",
+		"game":	"League of Legends",
+		"game_cover":	"https://www.speedrun.com/static/game/268xm51p/cover.png?v=76a6908",
+		"category":	"Quinn",
+		"level":	"Jungle Clear",
+		"subcats":	"Patch: 26.24",
+		"primary_t":	152.317,
+		"players":	"ZenKih",
+		"players_data":	[{
+				"name":	"ZenKih",
+				"weblink":	"https://www.speedrun.com/users/ZenKih",
+				"image":	"https://www.speedrun.com/static/user/j26e006x/image.png?v=34ad31d"
+			}],
+		"weblink":	"https://www.speedrun.com/lol/runs/m3p5eqwz"
+	}, {
+		"run_id":	"y87rjpwz",
+		"verified_epoch":	1797378891,
+		"verified_iso":	"2026-12-15T23:54:51Z",
+		"game":	"Blooket",
+		"game_cover":	"https://www.speedrun.com/static/game/3dxy5556/cover.png?v=9dfc879",
+		"category":	"Tower Defense 2",
+		"level":	"",
+		"subcats":	"Round: 50, Maps: Sunny Meadow, Difficulty: Easy",
+		"primary_t":	575.3,
+		"players":	"SharManitan",
+		"players_data":	[{
+				"name":	"SharManitan",
+				"weblink":	"https://www.speedrun.com/users/SharManitan",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Blooket/runs/y87rjpwz"
+	}, {
+		"run_id":	"yl8ve4rz",
+		"verified_epoch":	1797378859,
+		"verified_iso":	"2026-12-15T23:54:19Z",
+		"game":	"ANTONBLAST",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4k3zk6/cover.png?v=75b4ce4",
+		"category":	"Any%",
+		"level":	"Slowroast Sewer",
+		"subcats":	"Game Version: v1.2.10, Playable Character: Anton/Annie, Difficulty: Normal",
+		"primary_t":	282,
+		"players":	"Cawis",
+		"players_data":	[{
+				"name":	"Cawis",
+				"weblink":	"https://www.speedrun.com/users/Cawis",
+				"image":	"https://www.speedrun.com/static/user/81mvrdq8/image.png?v=a471cf3"
+			}],
+		"weblink":	"https://www.speedrun.com/antonblast/runs/yl8ve4rz"
+	}, {
+		"run_id":	"zx1dl08y",
+		"verified_epoch":	1797378852,
+		"verified_iso":	"2026-12-15T23:54:12Z",
+		"game":	"Mortal Kombat: Armageddon",
+		"game_cover":	"https://www.speedrun.com/static/game/yd489p6e/cover.png?v=11ee4f0",
+		"category":	"Arcade (Max)",
+		"level":	"Taven",
+		"subcats":	"",
+		"primary_t":	873,
+		"players":	"KingSheaun",
+		"players_data":	[{
+				"name":	"KingSheaun",
+				"weblink":	"https://www.speedrun.com/users/KingSheaun",
+				"image":	"https://www.speedrun.com/static/user/j2y69vp8/image.png?v=6c3509e"
+			}],
+		"weblink":	"https://www.speedrun.com/mka/runs/zx1dl08y"
+	}, {
+		"run_id":	"mrg96d7z",
+		"verified_epoch":	1797378793,
+		"verified_iso":	"2026-12-15T23:53:13Z",
+		"game":	"Pool Party",
+		"game_cover":	"https://www.speedrun.com/static/game/w6j93j7d/cover.png?v=7ed24d6",
+		"category":	"Time Attack",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	300,
+		"players":	"Speedwalkr",
+		"players_data":	[{
+				"name":	"Speedwalkr",
+				"weblink":	"https://www.speedrun.com/users/Speedwalkr",
+				"image":	"https://www.speedrun.com/static/user/jn9o6l1x/image.png?v=97b2e72"
+			}],
+		"weblink":	"https://www.speedrun.com/pool_party/runs/mrg96d7z"
+	}, {
+		"run_id":	"z0g9939y",
+		"verified_epoch":	1797378761,
+		"verified_iso":	"2026-12-15T23:52:41Z",
+		"game":	"Slope",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r0nw1/cover.png?v=aea7a35",
+		"category":	"High Score",
+		"level":	"",
+		"subcats":	"Score: 370, Version: V1.3 (Unblocked Version), Vert Slowdowns: No",
+		"primary_t":	0.37,
+		"players":	"qag3",
+		"players_data":	[{
+				"name":	"qag3",
+				"weblink":	"https://www.speedrun.com/users/qag3",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Slope/runs/z0g9939y"
+	}, {
+		"run_id":	"y2od0wjm",
+		"verified_epoch":	1797378707,
+		"verified_iso":	"2026-12-15T23:51:47Z",
+		"game":	"Blooket",
+		"game_cover":	"https://www.speedrun.com/static/game/3dxy5556/cover.png?v=9dfc879",
+		"category":	"Tower Defense 2",
+		"level":	"",
+		"subcats":	"Round: 20, Maps: Sunny Meadow, Difficulty: Easy",
+		"primary_t":	174.433,
+		"players":	"SharManitan",
+		"players_data":	[{
+				"name":	"SharManitan",
+				"weblink":	"https://www.speedrun.com/users/SharManitan",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Blooket/runs/y2od0wjm"
+	}, {
+		"run_id":	"y9r1leny",
+		"verified_epoch":	1797378652,
+		"verified_iso":	"2026-12-15T23:50:52Z",
+		"game":	"Pool Party",
+		"game_cover":	"https://www.speedrun.com/static/game/w6j93j7d/cover.png?v=7ed24d6",
+		"category":	"Pool 10 Balls",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	283,
+		"players":	"Speedwalkr",
+		"players_data":	[{
+				"name":	"Speedwalkr",
+				"weblink":	"https://www.speedrun.com/users/Speedwalkr",
+				"image":	"https://www.speedrun.com/static/user/jn9o6l1x/image.png?v=97b2e72"
+			}],
+		"weblink":	"https://www.speedrun.com/pool_party/runs/y9r1leny"
+	}, {
+		"run_id":	"zpjl2orz",
+		"verified_epoch":	1797378627,
+		"verified_iso":	"2026-12-15T23:50:27Z",
+		"game":	"Happy-HG Network",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7wpn67/cover.png?v=51161ec",
+		"category":	"Parkour",
+		"level":	"Ascension Parkour",
+		"subcats":	"Minecraft Version: 1.8 - 1.8.9, Type: Exploitless",
+		"primary_t":	98.299,
+		"players":	"Yellowbro",
+		"players_data":	[{
+				"name":	"Yellowbro",
+				"weblink":	"https://www.speedrun.com/users/Yellowbro",
+				"image":	"https://www.speedrun.com/static/user/e8em5k6x/image.png?v=eb7eae9"
+			}],
+		"weblink":	"https://www.speedrun.com/hhgn/runs/zpjl2orz"
+	}, {
+		"run_id":	"znn3r87z",
+		"verified_epoch":	1797378601,
+		"verified_iso":	"2026-12-15T23:50:01Z",
+		"game":	"Stumble Guys",
+		"game_cover":	"https://www.speedrun.com/static/game/46wry8q1/cover.png?v=6388d52",
+		"category":	"Elimination Maps",
+		"level":	"",
+		"subcats":	"Version: 0.104.1, Level: Lava Land, Players: +2 Players",
+		"primary_t":	124.967,
+		"players":	"crowned1, fishyzz",
+		"players_data":	[{
+				"name":	"crowned1",
+				"weblink":	"https://www.speedrun.com/users/crowned1",
+				"image":	""
+			}, {
+				"name":	"fishyzz",
+				"weblink":	"https://www.speedrun.com/users/fishyzz",
+				"image":	"https://www.speedrun.com/static/user/j4ed06dx/image.png?v=c5a247f"
+			}],
+		"weblink":	"https://www.speedrun.com/stumbleguys/runs/znn3r87z"
+	}, {
+		"run_id":	"yl8vej3z",
+		"verified_epoch":	1797378491,
+		"verified_iso":	"2026-12-15T23:48:11Z",
+		"game":	"You Have One Box",
+		"game_cover":	"https://www.speedrun.com/static/game/3dxz5o41/cover.png?v=dab57fb",
+		"category":	"Any%",
+		"level":	"Level 4",
+		"subcats":	"",
+		"primary_t":	8.883,
+		"players":	"ExoticPanda",
+		"players_data":	[{
+				"name":	"ExoticPanda",
+				"weblink":	"https://www.speedrun.com/users/ExoticPanda",
+				"image":	"https://www.speedrun.com/static/user/48gngdyj/image.png?v=fca64a0"
+			}],
+		"weblink":	"https://www.speedrun.com/YHOB/runs/yl8vej3z"
+	}, {
+		"run_id":	"yvd9qney",
+		"verified_epoch":	1797378361,
+		"verified_iso":	"2026-12-15T23:46:01Z",
+		"game":	"Happy-HG Network",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7wpn67/cover.png?v=51161ec",
+		"category":	"Parkour",
+		"level":	"Dropper Parkour",
+		"subcats":	"Minecraft Version: 1.16 - 1.19.2, Type: Exploitless",
+		"primary_t":	42.497,
+		"players":	"HighOnAir",
+		"players_data":	[{
+				"name":	"HighOnAir",
+				"weblink":	"https://www.speedrun.com/users/HighOnAir",
+				"image":	"https://www.speedrun.com/static/user/x3qdq7ej/image.png?v=bdd9b9c"
+			}],
+		"weblink":	"https://www.speedrun.com/hhgn/runs/yvd9qney"
+	}, {
+		"run_id":	"zg572qey",
+		"verified_epoch":	1797378256,
+		"verified_iso":	"2026-12-15T23:44:16Z",
+		"game":	"Stumble Guys",
+		"game_cover":	"https://www.speedrun.com/static/game/46wry8q1/cover.png?v=6388d52",
+		"category":	"Any%",
+		"level":	"Super Paint Slide",
+		"subcats":	"Special Emotes: Special/Taunt Emotes, Version: 0.104.1",
+		"primary_t":	9.617,
+		"players":	"RandomLzo",
+		"players_data":	[{
+				"name":	"RandomLzo",
+				"weblink":	"https://www.speedrun.com/users/RandomLzo",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/stumbleguys/runs/zg572qey"
+	}, {
+		"run_id":	"yw9pvk0m",
+		"verified_epoch":	1797378198,
+		"verified_iso":	"2026-12-15T23:43:18Z",
+		"game":	"Stumble Guys",
+		"game_cover":	"https://www.speedrun.com/static/game/46wry8q1/cover.png?v=6388d52",
+		"category":	"Any%",
+		"level":	"Super Slide",
+		"subcats":	"Special Emotes: Special/Taunt Emotes, Version: 0.104.1",
+		"primary_t":	30.867,
+		"players":	"RandomLzo",
+		"players_data":	[{
+				"name":	"RandomLzo",
+				"weblink":	"https://www.speedrun.com/users/RandomLzo",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/stumbleguys/runs/yw9pvk0m"
+	}, {
+		"run_id":	"y4d3g9ky",
+		"verified_epoch":	1797378091,
+		"verified_iso":	"2026-12-15T23:41:31Z",
+		"game":	"Stumble Guys",
+		"game_cover":	"https://www.speedrun.com/static/game/46wry8q1/cover.png?v=6388d52",
+		"category":	"Any%",
+		"level":	"Turtle Tumble",
+		"subcats":	"Special Emotes: Special/Taunt Emotes, Version: 0.104.1",
+		"primary_t":	41.067,
+		"players":	"RandomLzo",
+		"players_data":	[{
+				"name":	"RandomLzo",
+				"weblink":	"https://www.speedrun.com/users/RandomLzo",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/stumbleguys/runs/y4d3g9ky"
+	}, {
+		"run_id":	"y4de8jqy",
+		"verified_epoch":	1797378071,
+		"verified_iso":	"2026-12-15T23:41:11Z",
+		"game":	"Mortal Kombat: Armageddon",
+		"game_cover":	"https://www.speedrun.com/static/game/yd489p6e/cover.png?v=11ee4f0",
+		"category":	"Arcade (Max)",
+		"level":	"Scorpion",
+		"subcats":	"",
+		"primary_t":	684,
+		"players":	"RGWaradam_",
+		"players_data":	[{
+				"name":	"RGWaradam_",
+				"weblink":	"https://www.speedrun.com/users/RGWaradam_",
+				"image":	"https://www.speedrun.com/static/user/x3e3dg7j/image.png?v=deebb18"
+			}],
+		"weblink":	"https://www.speedrun.com/mka/runs/y4de8jqy"
+	}, {
+		"run_id":	"m3pg6w6z",
+		"verified_epoch":	1797378019,
+		"verified_iso":	"2026-12-15T23:40:19Z",
+		"game":	"You Have One Box",
+		"game_cover":	"https://www.speedrun.com/static/game/3dxz5o41/cover.png?v=dab57fb",
+		"category":	"Any%",
+		"level":	"Level 3",
+		"subcats":	"",
+		"primary_t":	7.65,
+		"players":	"ExoticPanda",
+		"players_data":	[{
+				"name":	"ExoticPanda",
+				"weblink":	"https://www.speedrun.com/users/ExoticPanda",
+				"image":	"https://www.speedrun.com/static/user/48gngdyj/image.png?v=fca64a0"
+			}],
+		"weblink":	"https://www.speedrun.com/YHOB/runs/m3pg6w6z"
+	}, {
+		"run_id":	"zx1dljgy",
+		"verified_epoch":	1797377995,
+		"verified_iso":	"2026-12-15T23:39:55Z",
+		"game":	"Trust Your Gut",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zqy46/cover.png?v=7ad4ba2",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	368,
+		"players":	"SethKillian",
+		"players_data":	[{
+				"name":	"SethKillian",
+				"weblink":	"https://www.speedrun.com/users/SethKillian",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Trust_Your_Gut/runs/zx1dljgy"
+	}, {
+		"run_id":	"mk68eo3z",
+		"verified_epoch":	1797377873,
+		"verified_iso":	"2026-12-15T23:37:53Z",
+		"game":	"Mortal Kombat: Armageddon",
+		"game_cover":	"https://www.speedrun.com/static/game/yd489p6e/cover.png?v=11ee4f0",
+		"category":	"Arcade (Max)",
+		"level":	"Mileena",
+		"subcats":	"",
+		"primary_t":	563,
+		"players":	"Dakovan55",
+		"players_data":	[{
+				"name":	"Dakovan55",
+				"weblink":	"https://www.speedrun.com/users/Dakovan55",
+				"image":	"https://www.speedrun.com/static/user/qjnzo1wj/image.png?v=93278bb"
+			}],
+		"weblink":	"https://www.speedrun.com/mka/runs/mk68eo3z"
+	}, {
+		"run_id":	"y9r1lp2y",
+		"verified_epoch":	1797377850,
+		"verified_iso":	"2026-12-15T23:37:30Z",
+		"game":	"Happy-HG Network",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7wpn67/cover.png?v=51161ec",
+		"category":	"Parkour",
+		"level":	"Biomes Parkour",
+		"subcats":	"Minecraft Version: 1.16 - 1.19.2, Type: Exploitless",
+		"primary_t":	250.801,
+		"players":	"Yellowbro",
+		"players_data":	[{
+				"name":	"Yellowbro",
+				"weblink":	"https://www.speedrun.com/users/Yellowbro",
+				"image":	"https://www.speedrun.com/static/user/e8em5k6x/image.png?v=eb7eae9"
+			}],
+		"weblink":	"https://www.speedrun.com/hhgn/runs/y9r1lp2y"
+	}, {
 		"run_id":	"znnroqvz",
 		"verified_epoch":	1797377736,
 		"verified_iso":	"2026-12-15T23:35:36Z",
@@ -22620,730 +23236,4 @@
 				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
 			}],
 		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/m7kgv5wz"
-	}, {
-		"run_id":	"y615p2jm",
-		"verified_epoch":	1797294220,
-		"verified_iso":	"2026-12-15T00:23:40Z",
-		"game":	"Tomb Raider Level Editor",
-		"game_cover":	"https://www.speedrun.com/static/game/o6g7p962/cover.png?v=aa5855a",
-		"category":	"Any%",
-		"level":	"Himalayan Mysteries - Crashed",
-		"subcats":	"Glitches: Glitches",
-		"primary_t":	649,
-		"players":	"VinniVenttura",
-		"players_data":	[{
-				"name":	"VinniVenttura",
-				"weblink":	"https://www.speedrun.com/users/VinniVenttura",
-				"image":	"https://www.speedrun.com/static/user/xzllkln8/image.png?v=7c21c1f"
-			}],
-		"weblink":	"https://www.speedrun.com/trle/runs/y615p2jm"
-	}, {
-		"run_id":	"znn33elz",
-		"verified_epoch":	1797294019,
-		"verified_iso":	"2026-12-15T00:20:19Z",
-		"game":	"Nuclear Option",
-		"game_cover":	"https://www.speedrun.com/static/game/k6qp58od/cover.png?v=de3c5a5",
-		"category":	"Any%",
-		"level":	"Breakout",
-		"subcats":	"Version: 0.34.6, Players: Duo",
-		"primary_t":	404,
-		"players":	"SpeedJPM, quarkey",
-		"players_data":	[{
-				"name":	"SpeedJPM",
-				"weblink":	"https://www.speedrun.com/users/SpeedJPM",
-				"image":	""
-			}, {
-				"name":	"quarkey",
-				"weblink":	"https://www.speedrun.com/users/quarkey",
-				"image":	"https://www.speedrun.com/static/user/jn75npd8/image.png?v=4404f24"
-			}],
-		"weblink":	"https://www.speedrun.com/Nuclear_Option/runs/znn33elz"
-	}, {
-		"run_id":	"y9r04wky",
-		"verified_epoch":	1797293997,
-		"verified_iso":	"2026-12-15T00:19:57Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"40-Man Royal Rumble",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	1303,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/y9r04wky"
-	}, {
-		"run_id":	"zg5w49dy",
-		"verified_epoch":	1797293990,
-		"verified_iso":	"2026-12-15T00:19:50Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"30-Man Royal Rumble",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	910,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/zg5w49dy"
-	}, {
-		"run_id":	"znnkd53z",
-		"verified_epoch":	1797293983,
-		"verified_iso":	"2026-12-15T00:19:43Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"20-Man Royal Rumble",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	626,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/znnkd53z"
-	}, {
-		"run_id":	"y8725n1z",
-		"verified_epoch":	1797293963,
-		"verified_iso":	"2026-12-15T00:19:23Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"10-Man Royal Rumble",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	275,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/y8725n1z"
-	}, {
-		"run_id":	"y4dw02ky",
-		"verified_epoch":	1797293953,
-		"verified_iso":	"2026-12-15T00:19:13Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Tag Team",
-		"level":	"Normal Match",
-		"subcats":	"",
-		"primary_t":	15,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/y4dw02ky"
-	}, {
-		"run_id":	"yvd656ey",
-		"verified_epoch":	1797293935,
-		"verified_iso":	"2026-12-15T00:18:55Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Tag Team",
-		"level":	"Two on Three Handicap Match",
-		"subcats":	"",
-		"primary_t":	14,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/yvd656ey"
-	}, {
-		"run_id":	"meqop68m",
-		"verified_epoch":	1797293920,
-		"verified_iso":	"2026-12-15T00:18:40Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Tag Team",
-		"level":	"Backstage Brawl",
-		"subcats":	"",
-		"primary_t":	21,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/meqop68m"
-	}, {
-		"run_id":	"y2oddr6m",
-		"verified_epoch":	1797293919,
-		"verified_iso":	"2026-12-15T00:18:39Z",
-		"game":	"Slowly Sliding Ducks",
-		"game_cover":	"https://www.speedrun.com/static/game/m1z35rmd/cover.png?v=5737f40",
-		"category":	"Miscellaneous Runs (quick)",
-		"level":	"",
-		"subcats":	"Miscellaneous Runs (quick): Zen Pond Speed Team",
-		"primary_t":	8.467,
-		"players":	"xnanna, FuroriIV",
-		"players_data":	[{
-				"name":	"xnanna",
-				"weblink":	"https://www.speedrun.com/users/xnanna",
-				"image":	""
-			}, {
-				"name":	"FuroriIV",
-				"weblink":	"https://www.speedrun.com/users/FuroriIV",
-				"image":	"https://www.speedrun.com/static/user/86333gw8/image.png?v=a3157e8"
-			}],
-		"weblink":	"https://www.speedrun.com/Slowly_Sliding_Ducks/runs/y2oddr6m"
-	}, {
-		"run_id":	"zg5w9vny",
-		"verified_epoch":	1797293894,
-		"verified_iso":	"2026-12-15T00:18:14Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Tag Team",
-		"level":	"2 Out of 3 Falls Match",
-		"subcats":	"",
-		"primary_t":	26,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/zg5w9vny"
-	}, {
-		"run_id":	"y2o5rdwm",
-		"verified_epoch":	1797293872,
-		"verified_iso":	"2026-12-15T00:17:52Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Tag Team",
-		"level":	"Ladder Match",
-		"subcats":	"",
-		"primary_t":	52,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/y2o5rdwm"
-	}, {
-		"run_id":	"z1e57ory",
-		"verified_epoch":	1797293856,
-		"verified_iso":	"2026-12-15T00:17:36Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Tag Team",
-		"level":	"Extreme Rules Match",
-		"subcats":	"",
-		"primary_t":	16,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/z1e57ory"
-	}, {
-		"run_id":	"znnk53lz",
-		"verified_epoch":	1797293822,
-		"verified_iso":	"2026-12-15T00:17:02Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Tag Team",
-		"level":	"Tables Match",
-		"subcats":	"",
-		"primary_t":	18,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/znnk53lz"
-	}, {
-		"run_id":	"z0kpkk8m",
-		"verified_epoch":	1797293817,
-		"verified_iso":	"2026-12-15T00:16:57Z",
-		"game":	"Match 3 Platformer",
-		"game_cover":	"https://www.speedrun.com/static/game/m1memwjd/cover.png?v=8d23aaf",
-		"category":	"100%",
-		"level":	"Level 1",
-		"subcats":	"",
-		"primary_t":	2.55,
-		"players":	"Teoinator",
-		"players_data":	[{
-				"name":	"Teoinator",
-				"weblink":	"https://www.speedrun.com/users/Teoinator",
-				"image":	"https://www.speedrun.com/static/user/8r72pyqj/image.png?v=1552156"
-			}],
-		"weblink":	"https://www.speedrun.com/Match_3_Platformer/runs/z0kpkk8m"
-	}, {
-		"run_id":	"y4dw05qy",
-		"verified_epoch":	1797293778,
-		"verified_iso":	"2026-12-15T00:16:18Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Fatal 4-Way",
-		"level":	"Extreme Rules Match",
-		"subcats":	"",
-		"primary_t":	14,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/y4dw05qy"
-	}, {
-		"run_id":	"zqlw965y",
-		"verified_epoch":	1797293721,
-		"verified_iso":	"2026-12-15T00:15:21Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Singles",
-		"level":	"Inferno Match",
-		"subcats":	"",
-		"primary_t":	19,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/zqlw965y"
-	}, {
-		"run_id":	"yw986ppm",
-		"verified_epoch":	1797293705,
-		"verified_iso":	"2026-12-15T00:15:05Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Singles",
-		"level":	"Steel Cage Match",
-		"subcats":	"",
-		"primary_t":	30,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/yw986ppm"
-	}, {
-		"run_id":	"z0g5le4y",
-		"verified_epoch":	1797293672,
-		"verified_iso":	"2026-12-15T00:14:32Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Singles",
-		"level":	"Ladder Match",
-		"subcats":	"",
-		"primary_t":	25,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/z0g5le4y"
-	}, {
-		"run_id":	"yl8k14kz",
-		"verified_epoch":	1797293641,
-		"verified_iso":	"2026-12-15T00:14:01Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Singles",
-		"level":	"Tables Match",
-		"subcats":	"",
-		"primary_t":	14,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/yl8k14kz"
-	}, {
-		"run_id":	"y9r0x7vy",
-		"verified_epoch":	1797293595,
-		"verified_iso":	"2026-12-15T00:13:15Z",
-		"game":	"WWE 2K14",
-		"game_cover":	"https://www.speedrun.com/static/game/268z9y6p/cover.png?v=0bc1c7b",
-		"category":	"Singles",
-		"level":	"Backstage Brawl",
-		"subcats":	"",
-		"primary_t":	11,
-		"players":	"GibboJr",
-		"players_data":	[{
-				"name":	"GibboJr",
-				"weblink":	"https://www.speedrun.com/users/GibboJr",
-				"image":	"https://www.speedrun.com/static/user/864lk4qj/image.png?v=2f3b0e4"
-			}],
-		"weblink":	"https://www.speedrun.com/wwe_2k14/runs/y9r0x7vy"
-	}, {
-		"run_id":	"z5q3035z",
-		"verified_epoch":	1797292977,
-		"verified_iso":	"2026-12-15T00:02:57Z",
-		"game":	"CATS 1",
-		"game_cover":	"https://www.speedrun.com/images/blankcover.png",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Character: Nox, Version: Late BETA 14",
-		"primary_t":	216,
-		"players":	"Metropolazer2",
-		"players_data":	[{
-				"name":	"Metropolazer2",
-				"weblink":	"https://www.speedrun.com/users/Metropolazer2",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/CATS_1/runs/z5q3035z"
-	}, {
-		"run_id":	"yow24gdz",
-		"verified_epoch":	1797292948,
-		"verified_iso":	"2026-12-15T00:02:28Z",
-		"game":	"Sega Rally Championship 1995",
-		"game_cover":	"https://www.speedrun.com/static/game/k6q4mwmd/cover.png?v=7873098",
-		"category":	"Practice",
-		"level":	"Desert",
-		"subcats":	"Car: Celica, Transmission: AT, Practice (Desert): 3 Laps, Platform: Emulator",
-		"primary_t":	176.18,
-		"players":	"Theusxgames",
-		"players_data":	[{
-				"name":	"Theusxgames",
-				"weblink":	"https://www.speedrun.com/users/Theusxgames",
-				"image":	"https://www.speedrun.com/static/user/xz2k2wex/image.png?v=3d42b1a"
-			}],
-		"weblink":	"https://www.speedrun.com/sega_rally_championship_1995/runs/yow24gdz"
-	}, {
-		"run_id":	"zx1d62ey",
-		"verified_epoch":	1797292930,
-		"verified_iso":	"2026-12-15T00:02:10Z",
-		"game":	"CATS 1",
-		"game_cover":	"https://www.speedrun.com/images/blankcover.png",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Character: Two Player, Version: Late BETA 14",
-		"primary_t":	206,
-		"players":	"The_Gamer_Pug, Trucker0130",
-		"players_data":	[{
-				"name":	"The_Gamer_Pug",
-				"weblink":	"https://www.speedrun.com/users/The_Gamer_Pug",
-				"image":	"https://www.speedrun.com/static/user/8r1lq2qj/image.png?v=fc2afc9"
-			}, {
-				"name":	"Trucker0130",
-				"weblink":	"https://www.speedrun.com/users/Trucker0130",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/CATS_1/runs/zx1d62ey"
-	}, {
-		"run_id":	"yd7095vy",
-		"verified_epoch":	1797292696,
-		"verified_iso":	"2026-12-14T23:58:16Z",
-		"game":	"Black Balloons",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gwr8o1/cover.png?v=47f6332",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	1063.7,
-		"players":	"CubbinaTheMermaid",
-		"players_data":	[{
-				"name":	"CubbinaTheMermaid",
-				"weblink":	"https://www.speedrun.com/users/CubbinaTheMermaid",
-				"image":	"https://www.speedrun.com/static/user/jp4mywyj/image.png?v=682e5d4"
-			}],
-		"weblink":	"https://www.speedrun.com/Black_Balloons/runs/yd7095vy"
-	}, {
-		"run_id":	"yl8voknz",
-		"verified_epoch":	1797292504,
-		"verified_iso":	"2026-12-14T23:55:04Z",
-		"game":	"Link Loop",
-		"game_cover":	"https://www.speedrun.com/static/game/268p825d/cover.png?v=46f659f",
-		"category":	"Solo",
-		"level":	"Level 48",
-		"subcats":	"",
-		"primary_t":	24.01,
-		"players":	"josighah",
-		"players_data":	[{
-				"name":	"josighah",
-				"weblink":	"https://www.speedrun.com/users/josighah",
-				"image":	"https://www.speedrun.com/static/user/v81y92q8/image.png?v=b04da35"
-			}],
-		"weblink":	"https://www.speedrun.com/Link_Loop/runs/yl8voknz"
-	}, {
-		"run_id":	"m7kgj0ez",
-		"verified_epoch":	1797292493,
-		"verified_iso":	"2026-12-14T23:54:53Z",
-		"game":	"Learn to Fly 3",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0993de/cover.png?v=cfa11ed",
-		"category":	"Classic Mode",
-		"level":	"",
-		"subcats":	"Version: Current Beta Version",
-		"primary_t":	127.333,
-		"players":	"brandog",
-		"players_data":	[{
-				"name":	"brandog",
-				"weblink":	"https://www.speedrun.com/users/brandog",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/ltf3/runs/m7kgj0ez"
-	}, {
-		"run_id":	"z029q2jm",
-		"verified_epoch":	1797292302,
-		"verified_iso":	"2026-12-14T23:51:42Z",
-		"game":	"Gangsta Magic",
-		"game_cover":	"https://www.speedrun.com/static/game/4d7nlrg6/cover.png?v=5ffc442",
-		"category":	"All Levels",
-		"level":	"",
-		"subcats":	"Versions: PC",
-		"primary_t":	372.62,
-		"players":	"Goober90",
-		"players_data":	[{
-				"name":	"Goober90",
-				"weblink":	"https://www.speedrun.com/users/Goober90",
-				"image":	"https://www.speedrun.com/static/user/8g92042x/image.png?v=56f25ab"
-			}],
-		"weblink":	"https://www.speedrun.com/gangsta_magic/runs/z029q2jm"
-	}, {
-		"run_id":	"z0g9659y",
-		"verified_epoch":	1797292295,
-		"verified_iso":	"2026-12-14T23:51:35Z",
-		"game":	"Shopify BFCM Skate",
-		"game_cover":	"https://www.speedrun.com/images/blankcover.png",
-		"category":	"All Quests & Challenges",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	1106,
-		"players":	"ReynaldRyans111",
-		"players_data":	[{
-				"name":	"ReynaldRyans111",
-				"weblink":	"https://www.speedrun.com/users/ReynaldRyans111",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Shopify_BFCM_Skate/runs/z0g9659y"
-	}, {
-		"run_id":	"y4de2w3y",
-		"verified_epoch":	1797292185,
-		"verified_iso":	"2026-12-14T23:49:45Z",
-		"game":	"Link Loop",
-		"game_cover":	"https://www.speedrun.com/static/game/268p825d/cover.png?v=46f659f",
-		"category":	"Solo",
-		"level":	"Level 47",
-		"subcats":	"",
-		"primary_t":	24.9,
-		"players":	"josighah",
-		"players_data":	[{
-				"name":	"josighah",
-				"weblink":	"https://www.speedrun.com/users/josighah",
-				"image":	"https://www.speedrun.com/static/user/v81y92q8/image.png?v=b04da35"
-			}],
-		"weblink":	"https://www.speedrun.com/Link_Loop/runs/y4de2w3y"
-	}, {
-		"run_id":	"y9r10jny",
-		"verified_epoch":	1797291604,
-		"verified_iso":	"2026-12-14T23:40:04Z",
-		"game":	"I Wanna Take A Little Trip",
-		"game_cover":	"https://www.speedrun.com/static/game/76r383e6/cover.png?v=28a93e5",
-		"category":	"Dank%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	315,
-		"players":	"Marfrus",
-		"players_data":	[{
-				"name":	"Marfrus",
-				"weblink":	"https://www.speedrun.com/users/Marfrus",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/iwtaltrip/runs/y9r10jny"
-	}, {
-		"run_id":	"y61r6l6m",
-		"verified_epoch":	1797291500,
-		"verified_iso":	"2026-12-14T23:38:20Z",
-		"game":	"Link Loop",
-		"game_cover":	"https://www.speedrun.com/static/game/268p825d/cover.png?v=46f659f",
-		"category":	"Solo",
-		"level":	"Level 46",
-		"subcats":	"",
-		"primary_t":	37.11,
-		"players":	"josighah",
-		"players_data":	[{
-				"name":	"josighah",
-				"weblink":	"https://www.speedrun.com/users/josighah",
-				"image":	"https://www.speedrun.com/static/user/v81y92q8/image.png?v=b04da35"
-			}],
-		"weblink":	"https://www.speedrun.com/Link_Loop/runs/y61r6l6m"
-	}, {
-		"run_id":	"z0g9619y",
-		"verified_epoch":	1797291450,
-		"verified_iso":	"2026-12-14T23:37:30Z",
-		"game":	"Link Loop",
-		"game_cover":	"https://www.speedrun.com/static/game/268p825d/cover.png?v=46f659f",
-		"category":	"Solo",
-		"level":	"Level 45",
-		"subcats":	"",
-		"primary_t":	39.7,
-		"players":	"josighah",
-		"players_data":	[{
-				"name":	"josighah",
-				"weblink":	"https://www.speedrun.com/users/josighah",
-				"image":	"https://www.speedrun.com/static/user/v81y92q8/image.png?v=b04da35"
-			}],
-		"weblink":	"https://www.speedrun.com/Link_Loop/runs/z0g9619y"
-	}, {
-		"run_id":	"zql4grry",
-		"verified_epoch":	1797291421,
-		"verified_iso":	"2026-12-14T23:37:01Z",
-		"game":	"Link Loop",
-		"game_cover":	"https://www.speedrun.com/static/game/268p825d/cover.png?v=46f659f",
-		"category":	"Solo",
-		"level":	"Level 44",
-		"subcats":	"",
-		"primary_t":	7.28,
-		"players":	"josighah",
-		"players_data":	[{
-				"name":	"josighah",
-				"weblink":	"https://www.speedrun.com/users/josighah",
-				"image":	"https://www.speedrun.com/static/user/v81y92q8/image.png?v=b04da35"
-			}],
-		"weblink":	"https://www.speedrun.com/Link_Loop/runs/zql4grry"
-	}, {
-		"run_id":	"znn333vz",
-		"verified_epoch":	1797291419,
-		"verified_iso":	"2026-12-14T23:36:59Z",
-		"game":	"Forza Horizon 6",
-		"game_cover":	"https://www.speedrun.com/static/game/yd47rg5d/cover.png?v=9914b40",
-		"category":	"Standard Race",
-		"level":	"Dirt - Chiheisen Scramble",
-		"subcats":	"Car Class (Standard Race): X",
-		"primary_t":	145.279,
-		"players":	"joanhdpg92",
-		"players_data":	[{
-				"name":	"joanhdpg92",
-				"weblink":	"https://www.speedrun.com/users/joanhdpg92",
-				"image":	"https://www.speedrun.com/static/user/j2qqd4pj/image.png?v=96663b4"
-			}],
-		"weblink":	"https://www.speedrun.com/fh6/runs/znn333vz"
-	}, {
-		"run_id":	"y87rrrxz",
-		"verified_epoch":	1797291403,
-		"verified_iso":	"2026-12-14T23:36:43Z",
-		"game":	"Forza Horizon 6",
-		"game_cover":	"https://www.speedrun.com/static/game/yd47rg5d/cover.png?v=9914b40",
-		"category":	"Festival Event",
-		"level":	"Street - Nachi Run",
-		"subcats":	"",
-		"primary_t":	82.332,
-		"players":	"joanhdpg92",
-		"players_data":	[{
-				"name":	"joanhdpg92",
-				"weblink":	"https://www.speedrun.com/users/joanhdpg92",
-				"image":	"https://www.speedrun.com/static/user/j2qqd4pj/image.png?v=96663b4"
-			}],
-		"weblink":	"https://www.speedrun.com/fh6/runs/y87rrrxz"
-	}, {
-		"run_id":	"m3pgn1dz",
-		"verified_epoch":	1797291396,
-		"verified_iso":	"2026-12-14T23:36:36Z",
-		"game":	"Link Loop",
-		"game_cover":	"https://www.speedrun.com/static/game/268p825d/cover.png?v=46f659f",
-		"category":	"Solo",
-		"level":	"Level 43",
-		"subcats":	"",
-		"primary_t":	16.47,
-		"players":	"josighah",
-		"players_data":	[{
-				"name":	"josighah",
-				"weblink":	"https://www.speedrun.com/users/josighah",
-				"image":	"https://www.speedrun.com/static/user/v81y92q8/image.png?v=b04da35"
-			}],
-		"weblink":	"https://www.speedrun.com/Link_Loop/runs/m3pgn1dz"
-	}, {
-		"run_id":	"z0g9999y",
-		"verified_epoch":	1797291385,
-		"verified_iso":	"2026-12-14T23:36:25Z",
-		"game":	"Forza Horizon 6",
-		"game_cover":	"https://www.speedrun.com/static/game/yd47rg5d/cover.png?v=9914b40",
-		"category":	"Festival Event",
-		"level":	"Street - Norikura Descent",
-		"subcats":	"",
-		"primary_t":	91.341,
-		"players":	"joanhdpg92",
-		"players_data":	[{
-				"name":	"joanhdpg92",
-				"weblink":	"https://www.speedrun.com/users/joanhdpg92",
-				"image":	"https://www.speedrun.com/static/user/j2qqd4pj/image.png?v=96663b4"
-			}],
-		"weblink":	"https://www.speedrun.com/fh6/runs/z0g9999y"
-	}, {
-		"run_id":	"yj0662nz",
-		"verified_epoch":	1797291382,
-		"verified_iso":	"2026-12-14T23:36:22Z",
-		"game":	"Super Mario 3D Land",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r7e1e/cover.png?v=8e7ce4e",
-		"category":	"Mario",
-		"level":	"1-1",
-		"subcats":	"Star Medal Route: 1, 2, 3, IGT: 452",
-		"primary_t":	48,
-		"players":	"UwUme",
-		"players_data":	[{
-				"name":	"UwUme",
-				"weblink":	"https://www.speedrun.com/users/UwUme",
-				"image":	"https://www.speedrun.com/static/user/81q9qk5j/image.png?v=64c07ae"
-			}],
-		"weblink":	"https://www.speedrun.com/sm3dl/runs/yj0662nz"
-	}, {
-		"run_id":	"z5q3075z",
-		"verified_epoch":	1797291375,
-		"verified_iso":	"2026-12-14T23:36:15Z",
-		"game":	"Link Loop",
-		"game_cover":	"https://www.speedrun.com/static/game/268p825d/cover.png?v=46f659f",
-		"category":	"Solo",
-		"level":	"Level 42",
-		"subcats":	"",
-		"primary_t":	48.52,
-		"players":	"josighah",
-		"players_data":	[{
-				"name":	"josighah",
-				"weblink":	"https://www.speedrun.com/users/josighah",
-				"image":	"https://www.speedrun.com/static/user/v81y92q8/image.png?v=b04da35"
-			}],
-		"weblink":	"https://www.speedrun.com/Link_Loop/runs/z5q3075z"
-	}, {
-		"run_id":	"zg5vv8ny",
-		"verified_epoch":	1797291369,
-		"verified_iso":	"2026-12-14T23:36:09Z",
-		"game":	"Super Mario 3D Land",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r7e1e/cover.png?v=8e7ce4e",
-		"category":	"Mario",
-		"level":	"1-1",
-		"subcats":	"Star Medal Route: 1, 2, 3, IGT: 453",
-		"primary_t":	47,
-		"players":	"UwUme",
-		"players_data":	[{
-				"name":	"UwUme",
-				"weblink":	"https://www.speedrun.com/users/UwUme",
-				"image":	"https://www.speedrun.com/static/user/81q9qk5j/image.png?v=64c07ae"
-			}],
-		"weblink":	"https://www.speedrun.com/sm3dl/runs/zg5vv8ny"
-	}, {
-		"run_id":	"mk688j1z",
-		"verified_epoch":	1797291358,
-		"verified_iso":	"2026-12-14T23:35:58Z",
-		"game":	"Forza Motorsport 3",
-		"game_cover":	"https://www.speedrun.com/static/game/nd28n9vd/cover.png?v=125c786",
-		"category":	"Quick Race",
-		"level":	"Sedona Raceway Park Drag 1/4-Mile",
-		"subcats":	"Car Class: F",
-		"primary_t":	16.166,
-		"players":	"SpeedySnail9",
-		"players_data":	[{
-				"name":	"SpeedySnail9",
-				"weblink":	"https://www.speedrun.com/users/SpeedySnail9",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/forza_motorsport_3/runs/mk688j1z"
 	}]
