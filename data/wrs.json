@@ -1,4 +1,922 @@
 [{
+		"run_id":	"meq65d0m",
+		"verified_epoch":	1797624540,
+		"verified_iso":	"2026-12-18T20:09:00Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P017",
+		"subcats":	"",
+		"primary_t":	52,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/meq65d0m"
+	}, {
+		"run_id":	"zg5v01ey",
+		"verified_epoch":	1797624517,
+		"verified_iso":	"2026-12-18T20:08:37Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P016",
+		"subcats":	"",
+		"primary_t":	64,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/zg5v01ey"
+	}, {
+		"run_id":	"yj06vrdz",
+		"verified_epoch":	1797624489,
+		"verified_iso":	"2026-12-18T20:08:09Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P015",
+		"subcats":	"",
+		"primary_t":	50,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yj06vrdz"
+	}, {
+		"run_id":	"yw9d7o3m",
+		"verified_epoch":	1797624468,
+		"verified_iso":	"2026-12-18T20:07:48Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P014",
+		"subcats":	"",
+		"primary_t":	36,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yw9d7o3m"
+	}, {
+		"run_id":	"znn3l67z",
+		"verified_epoch":	1797624447,
+		"verified_iso":	"2026-12-18T20:07:27Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P013",
+		"subcats":	"",
+		"primary_t":	48,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/znn3l67z"
+	}, {
+		"run_id":	"y87r4ldz",
+		"verified_epoch":	1797624423,
+		"verified_iso":	"2026-12-18T20:07:03Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P012",
+		"subcats":	"",
+		"primary_t":	50,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/y87r4ldz"
+	}, {
+		"run_id":	"z0g9429y",
+		"verified_epoch":	1797624381,
+		"verified_iso":	"2026-12-18T20:06:21Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P011",
+		"subcats":	"",
+		"primary_t":	55,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/z0g9429y"
+	}, {
+		"run_id":	"zql4onry",
+		"verified_epoch":	1797624362,
+		"verified_iso":	"2026-12-18T20:06:02Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P010",
+		"subcats":	"",
+		"primary_t":	14,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/zql4onry"
+	}, {
+		"run_id":	"y4de4v3y",
+		"verified_epoch":	1797624344,
+		"verified_iso":	"2026-12-18T20:05:44Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P009",
+		"subcats":	"",
+		"primary_t":	18,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/y4de4v3y"
+	}, {
+		"run_id":	"m3pg48dz",
+		"verified_epoch":	1797624322,
+		"verified_iso":	"2026-12-18T20:05:22Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P008",
+		"subcats":	"",
+		"primary_t":	13,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/m3pg48dz"
+	}, {
+		"run_id":	"mrg9p5gz",
+		"verified_epoch":	1797624302,
+		"verified_iso":	"2026-12-18T20:05:02Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P007",
+		"subcats":	"",
+		"primary_t":	12,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/mrg9p5gz"
+	}, {
+		"run_id":	"mk68nrxz",
+		"verified_epoch":	1797624280,
+		"verified_iso":	"2026-12-18T20:04:40Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P006",
+		"subcats":	"",
+		"primary_t":	14,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/mk68nrxz"
+	}, {
+		"run_id":	"zpjle5xz",
+		"verified_epoch":	1797624258,
+		"verified_iso":	"2026-12-18T20:04:18Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P005",
+		"subcats":	"",
+		"primary_t":	13,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/zpjle5xz"
+	}, {
+		"run_id":	"zg5v09ey",
+		"verified_epoch":	1797624236,
+		"verified_iso":	"2026-12-18T20:03:56Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P004",
+		"subcats":	"",
+		"primary_t":	15,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/zg5v09ey"
+	}, {
+		"run_id":	"yw9d753m",
+		"verified_epoch":	1797624214,
+		"verified_iso":	"2026-12-18T20:03:34Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P003",
+		"subcats":	"",
+		"primary_t":	13,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yw9d753m"
+	}, {
+		"run_id":	"yvd9k5oy",
+		"verified_epoch":	1797624166,
+		"verified_iso":	"2026-12-18T20:02:46Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P002",
+		"subcats":	"",
+		"primary_t":	17,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yvd9k5oy"
+	}, {
+		"run_id":	"y87r4ndz",
+		"verified_epoch":	1797624136,
+		"verified_iso":	"2026-12-18T20:02:16Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Touchscreen)",
+		"level":	"S+_P001",
+		"subcats":	"",
+		"primary_t":	13,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/y87r4ndz"
+	}, {
+		"run_id":	"zql4o5ry",
+		"verified_epoch":	1797624107,
+		"verified_iso":	"2026-12-18T20:01:47Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P030",
+		"subcats":	"",
+		"primary_t":	71,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/zql4o5ry"
+	}, {
+		"run_id":	"m3pg42dz",
+		"verified_epoch":	1797624084,
+		"verified_iso":	"2026-12-18T20:01:24Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P029",
+		"subcats":	"",
+		"primary_t":	65,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/m3pg42dz"
+	}, {
+		"run_id":	"zx1dr0ey",
+		"verified_epoch":	1797624047,
+		"verified_iso":	"2026-12-18T20:00:47Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P028",
+		"subcats":	"",
+		"primary_t":	54,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/zx1dr0ey"
+	}, {
+		"run_id":	"mrg9pdgz",
+		"verified_epoch":	1797624023,
+		"verified_iso":	"2026-12-18T20:00:23Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P027",
+		"subcats":	"",
+		"primary_t":	53,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/mrg9pdgz"
+	}, {
+		"run_id":	"m7k54l4z",
+		"verified_epoch":	1797624004,
+		"verified_iso":	"2026-12-18T20:00:04Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P026",
+		"subcats":	"",
+		"primary_t":	67,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/m7k54l4z"
+	}, {
+		"run_id":	"y9r1qeey",
+		"verified_epoch":	1797623979,
+		"verified_iso":	"2026-12-18T19:59:39Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P025",
+		"subcats":	"",
+		"primary_t":	53,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/y9r1qeey"
+	}, {
+		"run_id":	"yd70x4vy",
+		"verified_epoch":	1797623959,
+		"verified_iso":	"2026-12-18T19:59:19Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P024",
+		"subcats":	"",
+		"primary_t":	64,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yd70x4vy"
+	}, {
+		"run_id":	"yow3ge0z",
+		"verified_epoch":	1797623933,
+		"verified_iso":	"2026-12-18T19:58:53Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P023",
+		"subcats":	"",
+		"primary_t":	54,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yow3ge0z"
+	}, {
+		"run_id":	"y4dek8dy",
+		"verified_epoch":	1797623927,
+		"verified_iso":	"2026-12-18T19:58:47Z",
+		"game":	"Denshattack!",
+		"game_cover":	"https://www.speedrun.com/static/game/46wj9y7d/cover.png?v=68db218",
+		"category":	"Any%",
+		"level":	"1-5-1 Glow Up!",
+		"subcats":	"",
+		"primary_t":	163.128,
+		"players":	"15LbBaby",
+		"players_data":	[{
+				"name":	"15LbBaby",
+				"weblink":	"https://www.speedrun.com/users/15LbBaby",
+				"image":	"https://www.speedrun.com/static/user/x3rkp7qx/image.png?v=84f0624"
+			}],
+		"weblink":	"https://www.speedrun.com/Denshattack/runs/y4dek8dy"
+	}, {
+		"run_id":	"meq6520m",
+		"verified_epoch":	1797623908,
+		"verified_iso":	"2026-12-18T19:58:28Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P022",
+		"subcats":	"",
+		"primary_t":	68,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/meq6520m"
+	}, {
+		"run_id":	"yj06vqdz",
+		"verified_epoch":	1797623886,
+		"verified_iso":	"2026-12-18T19:58:06Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P021",
+		"subcats":	"",
+		"primary_t":	60,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yj06vqdz"
+	}, {
+		"run_id":	"yw9d723m",
+		"verified_epoch":	1797623857,
+		"verified_iso":	"2026-12-18T19:57:37Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P020",
+		"subcats":	"",
+		"primary_t":	55,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yw9d723m"
+	}, {
+		"run_id":	"znn3lg7z",
+		"verified_epoch":	1797623837,
+		"verified_iso":	"2026-12-18T19:57:17Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P019",
+		"subcats":	"",
+		"primary_t":	50,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/znn3lg7z"
+	}, {
+		"run_id":	"yvd9k7oy",
+		"verified_epoch":	1797623814,
+		"verified_iso":	"2026-12-18T19:56:54Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P018",
+		"subcats":	"",
+		"primary_t":	38,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yvd9k7oy"
+	}, {
+		"run_id":	"y87r4gdz",
+		"verified_epoch":	1797623793,
+		"verified_iso":	"2026-12-18T19:56:33Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P017",
+		"subcats":	"",
+		"primary_t":	56,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/y87r4gdz"
+	}, {
+		"run_id":	"y61r4j6m",
+		"verified_epoch":	1797623766,
+		"verified_iso":	"2026-12-18T19:56:06Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P016",
+		"subcats":	"",
+		"primary_t":	40,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/y61r4j6m"
+	}, {
+		"run_id":	"y2od485m",
+		"verified_epoch":	1797623742,
+		"verified_iso":	"2026-12-18T19:55:42Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P015",
+		"subcats":	"",
+		"primary_t":	41,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/y2od485m"
+	}, {
+		"run_id":	"z04vgn8y",
+		"verified_epoch":	1797623735,
+		"verified_iso":	"2026-12-18T19:55:35Z",
+		"game":	"Syd of Valis",
+		"game_cover":	"https://www.speedrun.com/static/game/v1pzppd8/cover.png?v=65b6f72",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"Details: GPGX (BizHawk)",
+		"primary_t":	969,
+		"players":	"Vriaeliss",
+		"players_data":	[{
+				"name":	"Vriaeliss",
+				"weblink":	"https://www.speedrun.com/users/Vriaeliss",
+				"image":	"https://www.speedrun.com/static/user/7j4y2wwj/image.png?v=a2975cc"
+			}],
+		"weblink":	"https://www.speedrun.com/sdvalis/runs/z04vgn8y"
+	}, {
+		"run_id":	"y4de4n3y",
+		"verified_epoch":	1797623723,
+		"verified_iso":	"2026-12-18T19:55:23Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P014",
+		"subcats":	"",
+		"primary_t":	35,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/y4de4n3y"
+	}, {
+		"run_id":	"zpjlekxz",
+		"verified_epoch":	1797623715,
+		"verified_iso":	"2026-12-18T19:55:15Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
+		"category":	"ve1.1",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Set Seed, Sub-category: Any% Glitchless, Difficulty: No Granny, Grandpa: No Grandpa",
+		"primary_t":	26.483,
+		"players":	"findersss",
+		"players_data":	[{
+				"name":	"findersss",
+				"weblink":	"https://www.speedrun.com/users/findersss",
+				"image":	"https://www.speedrun.com/static/user/j9ywv6ox/image.png?v=3838143"
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/zpjlekxz"
+	}, {
+		"run_id":	"m3pg4vdz",
+		"verified_epoch":	1797623705,
+		"verified_iso":	"2026-12-18T19:55:05Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P013",
+		"subcats":	"",
+		"primary_t":	40,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/m3pg4vdz"
+	}, {
+		"run_id":	"y9r1klky",
+		"verified_epoch":	1797623701,
+		"verified_iso":	"2026-12-18T19:55:01Z",
+		"game":	"Denshattack!",
+		"game_cover":	"https://www.speedrun.com/static/game/46wj9y7d/cover.png?v=68db218",
+		"category":	"Any%",
+		"level":	"5-6-1 Nara Is For The People!",
+		"subcats":	"",
+		"primary_t":	108.786,
+		"players":	"15LbBaby",
+		"players_data":	[{
+				"name":	"15LbBaby",
+				"weblink":	"https://www.speedrun.com/users/15LbBaby",
+				"image":	"https://www.speedrun.com/static/user/x3rkp7qx/image.png?v=84f0624"
+			}],
+		"weblink":	"https://www.speedrun.com/Denshattack/runs/y9r1klky"
+	}, {
+		"run_id":	"z5q34w5z",
+		"verified_epoch":	1797623681,
+		"verified_iso":	"2026-12-18T19:54:41Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P012",
+		"subcats":	"",
+		"primary_t":	43,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/z5q34w5z"
+	}, {
+		"run_id":	"m7k54e4z",
+		"verified_epoch":	1797623657,
+		"verified_iso":	"2026-12-18T19:54:17Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P011",
+		"subcats":	"",
+		"primary_t":	47,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/m7k54e4z"
+	}, {
+		"run_id":	"z1eo4v7y",
+		"verified_epoch":	1797623632,
+		"verified_iso":	"2026-12-18T19:53:52Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P010",
+		"subcats":	"",
+		"primary_t":	11,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/z1eo4v7y"
+	}, {
+		"run_id":	"y9r1qpey",
+		"verified_epoch":	1797623611,
+		"verified_iso":	"2026-12-18T19:53:31Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P009",
+		"subcats":	"",
+		"primary_t":	14,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/y9r1qpey"
+	}, {
+		"run_id":	"yd70xvvy",
+		"verified_epoch":	1797623589,
+		"verified_iso":	"2026-12-18T19:53:09Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P008",
+		"subcats":	"",
+		"primary_t":	13,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yd70xvvy"
+	}, {
+		"run_id":	"yow3gq0z",
+		"verified_epoch":	1797623563,
+		"verified_iso":	"2026-12-18T19:52:43Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P007",
+		"subcats":	"",
+		"primary_t":	13,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yow3gq0z"
+	}, {
+		"run_id":	"meq65n0m",
+		"verified_epoch":	1797623546,
+		"verified_iso":	"2026-12-18T19:52:26Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P006",
+		"subcats":	"",
+		"primary_t":	20,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/meq65n0m"
+	}, {
+		"run_id":	"yl8vwpnz",
+		"verified_epoch":	1797623522,
+		"verified_iso":	"2026-12-18T19:52:02Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P005",
+		"subcats":	"",
+		"primary_t":	14,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yl8vwpnz"
+	}, {
+		"run_id":	"yw9d7w3m",
+		"verified_epoch":	1797623501,
+		"verified_iso":	"2026-12-18T19:51:41Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P004",
+		"subcats":	"",
+		"primary_t":	13,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yw9d7w3m"
+	}, {
+		"run_id":	"yvd9knoy",
+		"verified_epoch":	1797623481,
+		"verified_iso":	"2026-12-18T19:51:21Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P003",
+		"subcats":	"",
+		"primary_t":	10,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/yvd9knoy"
+	}, {
+		"run_id":	"y61r4g6m",
+		"verified_epoch":	1797623460,
+		"verified_iso":	"2026-12-18T19:51:00Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P002",
+		"subcats":	"",
+		"primary_t":	17,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/y61r4g6m"
+	}, {
+		"run_id":	"y2od4n5m",
+		"verified_epoch":	1797623438,
+		"verified_iso":	"2026-12-18T19:50:38Z",
+		"game":	"Picross S+",
+		"game_cover":	"https://www.speedrun.com/static/game/yd4r87g1/cover.png?v=41c4b61",
+		"category":	"1P (Controller)",
+		"level":	"S+_P001",
+		"subcats":	"",
+		"primary_t":	15,
+		"players":	"Gaming_64",
+		"players_data":	[{
+				"name":	"Gaming_64",
+				"weblink":	"https://www.speedrun.com/users/Gaming_64",
+				"image":	"https://www.speedrun.com/static/user/jmpmp4oj/image.png?v=6d1a423"
+			}],
+		"weblink":	"https://www.speedrun.com/pcsplus/runs/y2od4n5m"
+	}, {
+		"run_id":	"zx1drx5y",
+		"verified_epoch":	1797623194,
+		"verified_iso":	"2026-12-18T19:46:34Z",
+		"game":	"Granny XUI Breborn",
+		"game_cover":	"https://www.speedrun.com/static/game/j1np8896/cover.png?v=4abfd4e",
+		"category":	"Game Over%",
+		"level":	"",
+		"subcats":	"Plateform: Mobile, Difficulty: Easy, Games : New Version (Granny XUI Breborn), Mirror Mode: Mirror Off",
+		"primary_t":	149.167,
+		"players":	"David33",
+		"players_data":	[{
+				"name":	"David33",
+				"weblink":	"https://www.speedrun.com/users/David33",
+				"image":	"https://www.speedrun.com/static/user/j2pkql78/image.png?v=bbbb1b1"
+			}],
+		"weblink":	"https://www.speedrun.com/GrannyXB/runs/zx1drx5y"
+	}, {
+		"run_id":	"zxr0pwgz",
+		"verified_epoch":	1797622832,
+		"verified_iso":	"2026-12-18T19:40:32Z",
+		"game":	"Garshasp: Temple of the Dragon",
+		"game_cover":	"https://www.speedrun.com/static/game/m1mx3m36/cover.png?v=8e9410a",
+		"category":	"No Major Glitches",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	1971,
+		"players":	"1Genius_Gamer",
+		"players_data":	[{
+				"name":	"1Genius_Gamer",
+				"weblink":	"https://www.speedrun.com/users/1Genius_Gamer",
+				"image":	"https://www.speedrun.com/static/user/joklqve8/image.png?v=ec971c4"
+			}],
+		"weblink":	"https://www.speedrun.com/garshasp_temple_of_the_dragon/runs/zxr0pwgz"
+	}, {
+		"run_id":	"meq65g3m",
+		"verified_epoch":	1797622613,
+		"verified_iso":	"2026-12-18T19:36:53Z",
+		"game":	"Every Way To Die",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qpv9zd/cover.png?v=0898cc0",
+		"category":	"Any%",
+		"level":	"Level 2",
+		"subcats":	"",
+		"primary_t":	113.79,
+		"players":	"noxonexguy",
+		"players_data":	[{
+				"name":	"noxonexguy",
+				"weblink":	"https://www.speedrun.com/users/noxonexguy",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/EWTD/runs/meq65g3m"
+	}, {
 		"run_id":	"meq658qm",
 		"verified_epoch":	1797622384,
 		"verified_iso":	"2026-12-18T19:33:04Z",
@@ -12726,310 +13644,4 @@
 				"image":	""
 			}],
 		"weblink":	"https://www.speedrun.com/hades2/runs/z1e54n9y"
-	}, {
-		"run_id":	"y2od209m",
-		"verified_epoch":	1797538096,
-		"verified_iso":	"2026-12-17T20:08:16Z",
-		"game":	"Mario vs. Donkey Kong: Mini-Land Mayhem!",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zj0336/cover.png?v=edbe5cb",
-		"category":	"Plus 100%",
-		"level":	"8-4",
-		"subcats":	"Score: 16220",
-		"primary_t":	34,
-		"players":	"AltarOfDelirium",
-		"players_data":	[{
-				"name":	"AltarOfDelirium",
-				"weblink":	"https://www.speedrun.com/users/AltarOfDelirium",
-				"image":	"https://www.speedrun.com/static/user/j22k53nj/image.png?v=80d128b"
-			}],
-		"weblink":	"https://www.speedrun.com/mvsdk4/runs/y2od209m"
-	}, {
-		"run_id":	"yvd9xn8y",
-		"verified_epoch":	1797538052,
-		"verified_iso":	"2026-12-17T20:07:32Z",
-		"game":	"Windweaver",
-		"game_cover":	"https://www.speedrun.com/static/game/o1yr0v46/cover.png?v=51e5f35",
-		"category":	"Cherry Valley",
-		"level":	"Crimson Coast",
-		"subcats":	"Run category: No out of bounds",
-		"primary_t":	85.136,
-		"players":	"reveriedx",
-		"players_data":	[{
-				"name":	"reveriedx",
-				"weblink":	"https://www.speedrun.com/users/reveriedx",
-				"image":	"https://www.speedrun.com/static/user/jokv0y08/image.png?v=e53ab80"
-			}],
-		"weblink":	"https://www.speedrun.com/Windweaver/runs/yvd9xn8y"
-	}, {
-		"run_id":	"z0g9q8oy",
-		"verified_epoch":	1797538006,
-		"verified_iso":	"2026-12-17T20:06:46Z",
-		"game":	"Windweaver",
-		"game_cover":	"https://www.speedrun.com/static/game/o1yr0v46/cover.png?v=51e5f35",
-		"category":	"Cherry Valley",
-		"level":	"Scenic Sights",
-		"subcats":	"Run category: No out of bounds",
-		"primary_t":	26.517,
-		"players":	"reveriedx",
-		"players_data":	[{
-				"name":	"reveriedx",
-				"weblink":	"https://www.speedrun.com/users/reveriedx",
-				"image":	"https://www.speedrun.com/static/user/jokv0y08/image.png?v=e53ab80"
-			}],
-		"weblink":	"https://www.speedrun.com/Windweaver/runs/z0g9q8oy"
-	}, {
-		"run_id":	"mk681olz",
-		"verified_epoch":	1797537627,
-		"verified_iso":	"2026-12-17T20:00:27Z",
-		"game":	"Escape the Backrooms (Legacy)",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zkg5m1/cover.png?v=813f01d",
-		"category":	"Solo",
-		"level":	"The Poolrooms",
-		"subcats":	"Version (The Poolrooms): Update 1, Variant [Poolrooms]: Default, Category: Any%",
-		"primary_t":	55,
-		"players":	"ThaAwesome",
-		"players_data":	[{
-				"name":	"ThaAwesome",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/etblegacy/runs/mk681olz"
-	}, {
-		"run_id":	"yow3xx5z",
-		"verified_epoch":	1797537437,
-		"verified_iso":	"2026-12-17T19:57:17Z",
-		"game":	"Lacey's Flash Games",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxyep56/cover.png?v=92d0b53",
-		"category":	"Release",
-		"level":	"Maisie's Magic Potions",
-		"subcats":	"Potion Result: Fail",
-		"primary_t":	2.667,
-		"players":	"Yura32tv",
-		"players_data":	[{
-				"name":	"Yura32tv",
-				"weblink":	"https://www.speedrun.com/users/Yura32tv",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Laceys_Flash_Games/runs/yow3xx5z"
-	}, {
-		"run_id":	"m3pg0wgz",
-		"verified_epoch":	1797537373,
-		"verified_iso":	"2026-12-17T19:56:13Z",
-		"game":	"Teardown",
-		"game_cover":	"https://www.speedrun.com/static/game/o1y9vrr6/cover.png?v=7fb0745",
-		"category":	"Setup%",
-		"level":	"Fine Arts",
-		"subcats":	"Setup% Subcategory: Toolless, Game Version: 2.0.0+",
-		"primary_t":	69.067,
-		"players":	"kylekanga",
-		"players_data":	[{
-				"name":	"kylekanga",
-				"weblink":	"https://www.speedrun.com/users/kylekanga",
-				"image":	"https://www.speedrun.com/static/user/xyrk56nj/image.png?v=793451e"
-			}],
-		"weblink":	"https://www.speedrun.com/teardown/runs/m3pg0wgz"
-	}, {
-		"run_id":	"z1edrdgy",
-		"verified_epoch":	1797537367,
-		"verified_iso":	"2026-12-17T19:56:07Z",
-		"game":	"Arkanoid Collection",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gk07x1/cover.png?v=2354ada",
-		"category":	"Any%",
-		"level":	"Level 3",
-		"subcats":	"",
-		"primary_t":	41,
-		"players":	"KonohaZ",
-		"players_data":	[{
-				"name":	"KonohaZ",
-				"weblink":	"https://www.speedrun.com/users/KonohaZ",
-				"image":	"https://www.speedrun.com/static/user/xznneerx/image.png?v=e79bc50"
-			}],
-		"weblink":	"https://www.speedrun.com/Arkanoid_Collection/runs/z1edrdgy"
-	}, {
-		"run_id":	"m3pgq1wz",
-		"verified_epoch":	1797537353,
-		"verified_iso":	"2026-12-17T19:55:53Z",
-		"game":	"ROBLOX: Zombie Strike",
-		"game_cover":	"https://www.speedrun.com/static/game/k6q4lx9d/cover.png?v=aaf3d51",
-		"category":	"Medium",
-		"level":	"The Factory",
-		"subcats":	"IL Player Count: 1 Player",
-		"primary_t":	65,
-		"players":	"Javano",
-		"players_data":	[{
-				"name":	"Javano",
-				"weblink":	"https://www.speedrun.com/users/Javano",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/roblox_zombie_strike/runs/m3pgq1wz"
-	}, {
-		"run_id":	"y87rppxz",
-		"verified_epoch":	1797537325,
-		"verified_iso":	"2026-12-17T19:55:25Z",
-		"game":	"Lacey's Flash Games",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxyep56/cover.png?v=92d0b53",
-		"category":	"Release",
-		"level":	"Maisie's Magic Potions",
-		"subcats":	"Potion Result: Succeed",
-		"primary_t":	3.567,
-		"players":	"Yura32tv",
-		"players_data":	[{
-				"name":	"Yura32tv",
-				"weblink":	"https://www.speedrun.com/users/Yura32tv",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Laceys_Flash_Games/runs/y87rppxz"
-	}, {
-		"run_id":	"y61ree0m",
-		"verified_epoch":	1797537322,
-		"verified_iso":	"2026-12-17T19:55:22Z",
-		"game":	"Chinese Super Mario World",
-		"game_cover":	"https://www.speedrun.com/static/game/m1ze5x10/cover.png?v=85a14e0",
-		"category":	"Die%",
-		"level":	"",
-		"subcats":	"Game version: Improvement",
-		"primary_t":	8.28,
-		"players":	"ttheolindaoo",
-		"players_data":	[{
-				"name":	"ttheolindaoo",
-				"weblink":	"https://www.speedrun.com/users/ttheolindaoo",
-				"image":	"https://www.speedrun.com/static/user/jmyqqpoj/image.png?v=0f0495d"
-			}],
-		"weblink":	"https://www.speedrun.com/csmw/runs/y61ree0m"
-	}, {
-		"run_id":	"zpjlw08z",
-		"verified_epoch":	1797537229,
-		"verified_iso":	"2026-12-17T19:53:49Z",
-		"game":	"ROBLOX: Zombie Strike",
-		"game_cover":	"https://www.speedrun.com/static/game/k6q4lx9d/cover.png?v=aaf3d51",
-		"category":	"Medium",
-		"level":	"The Retro City",
-		"subcats":	"IL Player Count: 1 Player",
-		"primary_t":	63,
-		"players":	"Javano",
-		"players_data":	[{
-				"name":	"Javano",
-				"weblink":	"https://www.speedrun.com/users/Javano",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/roblox_zombie_strike/runs/zpjlw08z"
-	}, {
-		"run_id":	"y87rppdz",
-		"verified_epoch":	1797537202,
-		"verified_iso":	"2026-12-17T19:53:22Z",
-		"game":	"Undertale Morningstar",
-		"game_cover":	"https://www.speedrun.com/static/game/46wjev7d/cover.png?v=3beb555",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	3311,
-		"players":	"Devara",
-		"players_data":	[{
-				"name":	"Devara",
-				"weblink":	"https://www.speedrun.com/users/Devara",
-				"image":	"https://www.speedrun.com/static/user/jpyk1o4j/image.png?v=ff9fbb1"
-			}],
-		"weblink":	"https://www.speedrun.com/utm/runs/y87rppdz"
-	}, {
-		"run_id":	"zg53gljy",
-		"verified_epoch":	1797537092,
-		"verified_iso":	"2026-12-17T19:51:32Z",
-		"game":	"Jungle Marble Blast",
-		"game_cover":	"https://www.speedrun.com/static/game/36989j8d/cover.png?v=43a1d15",
-		"category":	"Complete",
-		"level":	"Level 1",
-		"subcats":	"",
-		"primary_t":	4,
-		"players":	"KonohaZ",
-		"players_data":	[{
-				"name":	"KonohaZ",
-				"weblink":	"https://www.speedrun.com/users/KonohaZ",
-				"image":	"https://www.speedrun.com/static/user/xznneerx/image.png?v=e79bc50"
-			}],
-		"weblink":	"https://www.speedrun.com/jmb/runs/zg53gljy"
-	}, {
-		"run_id":	"z1e519ry",
-		"verified_epoch":	1797536982,
-		"verified_iso":	"2026-12-17T19:49:42Z",
-		"game":	"The Legend of Zelda: Twilight Princess",
-		"game_cover":	"https://www.speedrun.com/static/game/j1n97wdp/cover.png?v=2a338df",
-		"category":	"No Save & Quit",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	10532,
-		"players":	"bdamja",
-		"players_data":	[{
-				"name":	"bdamja",
-				"weblink":	"https://www.speedrun.com/users/bdamja",
-				"image":	"https://www.speedrun.com/static/user/o86vp93j/image.png?v=3a4523d"
-			}],
-		"weblink":	"https://www.speedrun.com/tp/runs/z1e519ry"
-	}, {
-		"run_id":	"yl8k48rz",
-		"verified_epoch":	1797536660,
-		"verified_iso":	"2026-12-17T19:44:20Z",
-		"game":	"AMF Bowling Pinbusters!",
-		"game_cover":	"https://www.speedrun.com/static/game/369weg2d/cover.png?v=8575a72",
-		"category":	"Bowl Now",
-		"level":	"",
-		"subcats":	"Disc/Emulator: Emulator",
-		"primary_t":	143,
-		"players":	"GrumpyDaddoo",
-		"players_data":	[{
-				"name":	"GrumpyDaddoo",
-				"weblink":	"https://www.speedrun.com/users/GrumpyDaddoo",
-				"image":	"https://www.speedrun.com/static/user/8w79z5zx/image.png?v=18e30e4"
-			}],
-		"weblink":	"https://www.speedrun.com/AMF_Bowling_Pinbusters/runs/yl8k48rz"
-	}, {
-		"run_id":	"y61req6m",
-		"verified_epoch":	1797536311,
-		"verified_iso":	"2026-12-17T19:38:31Z",
-		"game":	"Reign Fall",
-		"game_cover":	"https://www.speedrun.com/static/game/4d7pkend/cover.png?v=ee1fec3",
-		"category":	"Solo",
-		"level":	"Hospital",
-		"subcats":	"Hopsital Type: Escape, Difficulty: Normal, Modifiers: No Modifiers, Version: Post-Stamina, Glitch: Glitchless",
-		"primary_t":	278,
-		"players":	"JJubBigBug1284",
-		"players_data":	[{
-				"name":	"JJubBigBug1284",
-				"weblink":	"https://www.speedrun.com/users/JJubBigBug1284",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Reign_Fall/runs/y61req6m"
-	}, {
-		"run_id":	"y2odw25m",
-		"verified_epoch":	1797536289,
-		"verified_iso":	"2026-12-17T19:38:09Z",
-		"game":	"Windweaver",
-		"game_cover":	"https://www.speedrun.com/static/game/o1yr0v46/cover.png?v=51e5f35",
-		"category":	"Cherry Valley",
-		"level":	"Pink Plateau",
-		"subcats":	"Run category: No out of bounds",
-		"primary_t":	88.56,
-		"players":	"reveriedx",
-		"players_data":	[{
-				"name":	"reveriedx",
-				"weblink":	"https://www.speedrun.com/users/reveriedx",
-				"image":	"https://www.speedrun.com/static/user/jokv0y08/image.png?v=e53ab80"
-			}],
-		"weblink":	"https://www.speedrun.com/Windweaver/runs/y2odw25m"
-	}, {
-		"run_id":	"m3pgk46z",
-		"verified_epoch":	1797536114,
-		"verified_iso":	"2026-12-17T19:35:14Z",
-		"game":	"The Legend of Zelda: Ocarina of Time (2026)",
-		"game_cover":	"https://www.speedrun.com/static/game/y65zzo46/cover.png?v=e244b1b",
-		"category":	"Glitchless Any%",
-		"level":	"",
-		"subcats":	"Patch: 1.1.1, Medium: Digital",
-		"primary_t":	13034,
-		"players":	"Smaugy",
-		"players_data":	[{
-				"name":	"Smaugy",
-				"weblink":	"https://www.speedrun.com/users/Smaugy",
-				"image":	"https://www.speedrun.com/static/user/dx354dqj/image.png?v=e7a44f7"
-			}],
-		"weblink":	"https://www.speedrun.com/oot26/runs/m3pgk46z"
 	}]
