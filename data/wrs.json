@@ -1,4 +1,89 @@
 [{
+		"run_id":	"zx1d035y",
+		"verified_epoch":	1797581467,
+		"verified_iso":	"2026-12-18T08:11:07Z",
+		"game":	"Super Mario 64 DS (PC Port)",
+		"game_cover":	"https://www.speedrun.com/static/game/v1ppzv71/cover.png?v=8b1ba4d",
+		"category":	"80 Star",
+		"level":	"",
+		"subcats":	"Number of Players: 1P, Star Collection Type: Vanilla",
+		"primary_t":	4927,
+		"players":	"Mr.Needlemouse",
+		"players_data":	[{
+				"name":	"Mr.Needlemouse",
+				"weblink":	"https://www.speedrun.com/users/Mr.Needlemouse",
+				"image":	"https://www.speedrun.com/static/user/8geng2pj/image.png?v=e3a9379"
+			}],
+		"weblink":	"https://www.speedrun.com/Super_Mario_64_DS_PC_Port/runs/zx1d035y"
+	}, {
+		"run_id":	"z1eo6l9y",
+		"verified_epoch":	1797581264,
+		"verified_iso":	"2026-12-18T08:07:44Z",
+		"game":	"Downhill Domination",
+		"game_cover":	"https://www.speedrun.com/static/game/pdv5x96w/cover.png?v=2b7c347",
+		"category":	"Time Attack",
+		"level":	"Mt. Midoule FR",
+		"subcats":	"",
+		"primary_t":	140.13,
+		"players":	"gomon",
+		"players_data":	[{
+				"name":	"gomon",
+				"weblink":	"https://www.speedrun.com/users/gomon",
+				"image":	"https://www.speedrun.com/static/user/8g9rmypx/image.png?v=de52108"
+			}],
+		"weblink":	"https://www.speedrun.com/downhill_domination/runs/z1eo6l9y"
+	}, {
+		"run_id":	"yd704jjy",
+		"verified_epoch":	1797581116,
+		"verified_iso":	"2026-12-18T08:05:16Z",
+		"game":	"DRAINUS",
+		"game_cover":	"https://www.speedrun.com/static/game/j1ln2l76/cover.png?v=9eacc46",
+		"category":	"Both Loops - Easy",
+		"level":	"",
+		"subcats":	"1CC: 1CC",
+		"primary_t":	4212.633,
+		"players":	"LynnCarius",
+		"players_data":	[{
+				"name":	"LynnCarius",
+				"weblink":	"https://www.speedrun.com/users/LynnCarius",
+				"image":	"https://www.speedrun.com/static/user/8w0r3vvj/image.png?v=00063f5"
+			}],
+		"weblink":	"https://www.speedrun.com/drainus/runs/yd704jjy"
+	}, {
+		"run_id":	"yl8vj6rz",
+		"verified_epoch":	1797580962,
+		"verified_iso":	"2026-12-18T08:02:42Z",
+		"game":	"Dungeons 3",
+		"game_cover":	"https://www.speedrun.com/static/game/2689oj91/cover.png?v=5dadaa1",
+		"category":	"Separate levels",
+		"level":	"Once Upon A Catapult",
+		"subcats":	"Difficulty: Normal, %-progress: Any%",
+		"primary_t":	225,
+		"players":	"AlenorEmblem",
+		"players_data":	[{
+				"name":	"AlenorEmblem",
+				"weblink":	"https://www.speedrun.com/users/AlenorEmblem",
+				"image":	"https://www.speedrun.com/static/user/xyo5nyyj/image.png?v=dd47fb6"
+			}],
+		"weblink":	"https://www.speedrun.com/Dungeons_3/runs/yl8vj6rz"
+	}, {
+		"run_id":	"y9r1envy",
+		"verified_epoch":	1797580693,
+		"verified_iso":	"2026-12-18T07:58:13Z",
+		"game":	"Cruelty Squad",
+		"game_cover":	"https://www.speedrun.com/static/game/v1pxmg86/cover.png?v=de23f0f",
+		"category":	"Normal",
+		"level":	"Androgen Assault",
+		"subcats":	"",
+		"primary_t":	8.921,
+		"players":	"AitoLaku",
+		"players_data":	[{
+				"name":	"AitoLaku",
+				"weblink":	"https://www.speedrun.com/users/AitoLaku",
+				"image":	"https://www.speedrun.com/static/user/8g9773yx/image.png?v=820ec5d"
+			}],
+		"weblink":	"https://www.speedrun.com/cruelty_squad/runs/y9r1envy"
+	}, {
 		"run_id":	"yow3eldz",
 		"verified_epoch":	1797579398,
 		"verified_iso":	"2026-12-18T07:36:38Z",
@@ -13428,169 +13513,4 @@
 				"image":	"https://www.speedrun.com/static/user/x3pk7pk8/image.png?v=ed31957"
 			}],
 		"weblink":	"https://www.speedrun.com/jcw/runs/y845pndz"
-	}, {
-		"run_id":	"y246q6wz",
-		"verified_epoch":	1797495055,
-		"verified_iso":	"2026-12-17T08:10:55Z",
-		"game":	"JellyCar Worlds",
-		"game_cover":	"https://www.speedrun.com/static/game/yd4kjzx6/cover.png?v=fc461f2",
-		"category":	"Main Exit NG",
-		"level":	"6-7",
-		"subcats":	"Car Shape: cementtruck, Game Version: v1.3.x+",
-		"primary_t":	30.975,
-		"players":	"RaivoRJ",
-		"players_data":	[{
-				"name":	"RaivoRJ",
-				"weblink":	"https://www.speedrun.com/users/RaivoRJ",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/jcw/runs/y246q6wz"
-	}, {
-		"run_id":	"m74vo2wm",
-		"verified_epoch":	1797495006,
-		"verified_iso":	"2026-12-17T08:10:06Z",
-		"game":	"JellyCar Worlds",
-		"game_cover":	"https://www.speedrun.com/static/game/yd4kjzx6/cover.png?v=fc461f2",
-		"category":	"Main Exit NG",
-		"level":	"C1-4",
-		"subcats":	"Car Shape: sporty, Game Version: v1.3.x+",
-		"primary_t":	54.966,
-		"players":	"EthanGeorge, NOT_SUS",
-		"players_data":	[{
-				"name":	"EthanGeorge",
-				"weblink":	"https://www.speedrun.com/users/EthanGeorge",
-				"image":	""
-			}, {
-				"name":	"NOT_SUS",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/jcw/runs/m74vo2wm"
-	}, {
-		"run_id":	"ydxolg0z",
-		"verified_epoch":	1797494836,
-		"verified_iso":	"2026-12-17T08:07:16Z",
-		"game":	"JellyCar Worlds",
-		"game_cover":	"https://www.speedrun.com/static/game/yd4kjzx6/cover.png?v=fc461f2",
-		"category":	"Secret Exit NG",
-		"level":	"C1-5",
-		"subcats":	"Car Shape: bus, Game Version: v1.3.x+",
-		"primary_t":	69.916,
-		"players":	"EthanGeorge, NOT_SUS",
-		"players_data":	[{
-				"name":	"EthanGeorge",
-				"weblink":	"https://www.speedrun.com/users/EthanGeorge",
-				"image":	""
-			}, {
-				"name":	"NOT_SUS",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/jcw/runs/ydxolg0z"
-	}, {
-		"run_id":	"meq69q9m",
-		"verified_epoch":	1797494746,
-		"verified_iso":	"2026-12-17T08:05:46Z",
-		"game":	"Block Tales",
-		"game_cover":	"https://www.speedrun.com/static/game/9doxy97d/cover.png?v=4a9f743",
-		"category":	"Fire%",
-		"level":	"",
-		"subcats":	"Patch Version (Demo): Demo 5, Players:: One",
-		"primary_t":	5672,
-		"players":	"Sadiedoge",
-		"players_data":	[{
-				"name":	"Sadiedoge",
-				"weblink":	"https://www.speedrun.com/users/Sadiedoge",
-				"image":	"https://www.speedrun.com/static/user/jm6lm2e8/image.png?v=e6a4472"
-			}],
-		"weblink":	"https://www.speedrun.com/Block_Tales/runs/meq69q9m"
-	}, {
-		"run_id":	"zg5v2gdy",
-		"verified_epoch":	1797494619,
-		"verified_iso":	"2026-12-17T08:03:39Z",
-		"game":	"Nuclear Option",
-		"game_cover":	"https://www.speedrun.com/static/game/k6qp58od/cover.png?v=de3c5a5",
-		"category":	"Any%",
-		"level":	"Confrontation",
-		"subcats":	"Version: 0.34.6, Side: BDF, Players: Solo",
-		"primary_t":	294,
-		"players":	"quarkey",
-		"players_data":	[{
-				"name":	"quarkey",
-				"weblink":	"https://www.speedrun.com/users/quarkey",
-				"image":	"https://www.speedrun.com/static/user/jn75npd8/image.png?v=4404f24"
-			}],
-		"weblink":	"https://www.speedrun.com/Nuclear_Option/runs/zg5v2gdy"
-	}, {
-		"run_id":	"y87rklwz",
-		"verified_epoch":	1797493928,
-		"verified_iso":	"2026-12-17T07:52:08Z",
-		"game":	"Alruna: End of History",
-		"game_cover":	"https://www.speedrun.com/static/game/o1yrr526/cover.png?v=dc8177c",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	164,
-		"players":	"mandy_hi",
-		"players_data":	[{
-				"name":	"mandy_hi",
-				"weblink":	"https://www.speedrun.com/users/mandy_hi",
-				"image":	"https://www.speedrun.com/static/user/y8d029x6/image.png?v=7fc1ca5"
-			}],
-		"weblink":	"https://www.speedrun.com/alrunaeoh/runs/y87rklwz"
-	}, {
-		"run_id":	"z5q3k6dz",
-		"verified_epoch":	1797493866,
-		"verified_iso":	"2026-12-17T07:51:06Z",
-		"game":	"Ready or Not",
-		"game_cover":	"https://www.speedrun.com/static/game/9d3w3r91/cover.png?v=4aa2f33",
-		"category":	"Current Board",
-		"level":	"Red Silk Lantern Court (DLC)",
-		"subcats":	"[IL] Player Count: True Solo, [IL] Run Type: Any%, Difficulty: Casual, Input Device: Mouse/Keyboard",
-		"primary_t":	78,
-		"players":	"OnePunch",
-		"players_data":	[{
-				"name":	"OnePunch",
-				"weblink":	"https://www.speedrun.com/users/OnePunch",
-				"image":	"https://www.speedrun.com/static/user/8169edrx/image.png?v=3c48b05"
-			}],
-		"weblink":	"https://www.speedrun.com/ready_or_not/runs/z5q3k6dz"
-	}, {
-		"run_id":	"yvk5x0em",
-		"verified_epoch":	1797493793,
-		"verified_iso":	"2026-12-17T07:49:53Z",
-		"game":	"JellyCar Worlds",
-		"game_cover":	"https://www.speedrun.com/static/game/yd4kjzx6/cover.png?v=fc461f2",
-		"category":	"Main Exit NG",
-		"level":	"C1-5",
-		"subcats":	"Car Shape: bus, Game Version: v1.3.x+",
-		"primary_t":	59.7,
-		"players":	"EthanGeorge, NOT_SUS",
-		"players_data":	[{
-				"name":	"EthanGeorge",
-				"weblink":	"https://www.speedrun.com/users/EthanGeorge",
-				"image":	""
-			}, {
-				"name":	"NOT_SUS",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/jcw/runs/yvk5x0em"
-	}, {
-		"run_id":	"meq60pqm",
-		"verified_epoch":	1797493110,
-		"verified_iso":	"2026-12-17T07:38:30Z",
-		"game":	"Upwarp",
-		"game_cover":	"https://www.speedrun.com/static/game/369y8l21/cover.png?v=7fe73f8",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	270.44,
-		"players":	"Pointlessyeet",
-		"players_data":	[{
-				"name":	"Pointlessyeet",
-				"weblink":	"https://www.speedrun.com/users/Pointlessyeet",
-				"image":	"https://www.speedrun.com/static/user/863orrp8/image.png?v=4865228"
-			}],
-		"weblink":	"https://www.speedrun.com/Upwarp/runs/meq60pqm"
 	}]
