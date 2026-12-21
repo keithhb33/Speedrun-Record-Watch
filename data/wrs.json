@@ -1,4 +1,373 @@
 [{
+		"run_id":	"y9rn8jry",
+		"verified_epoch":	1797890897,
+		"verified_iso":	"2026-12-21T22:08:17Z",
+		"game":	"Two Button Bounce",
+		"game_cover":	"https://www.speedrun.com/static/game/76r44q41/cover.png?v=b379474",
+		"category":	"24 Levels",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	304.03,
+		"players":	"Pointlessyeet",
+		"players_data":	[{
+				"name":	"Pointlessyeet",
+				"weblink":	"https://www.speedrun.com/users/Pointlessyeet",
+				"image":	"https://www.speedrun.com/static/user/863orrp8/image.png?v=4865228"
+			}],
+		"weblink":	"https://www.speedrun.com/Two_Button_Bounce/runs/y9rn8jry"
+	}, {
+		"run_id":	"zql4x49y",
+		"verified_epoch":	1797890776,
+		"verified_iso":	"2026-12-21T22:06:16Z",
+		"game":	"Super Mario Land 2: 6 Golden Coins",
+		"game_cover":	"https://www.speedrun.com/static/game/3dxkk51y/cover.png?v=9f649b6",
+		"category":	"ACE",
+		"level":	"",
+		"subcats":	"Specific Platform: GBP with GBi",
+		"primary_t":	59.42,
+		"players":	"Rioyner",
+		"players_data":	[{
+				"name":	"Rioyner",
+				"weblink":	"https://www.speedrun.com/users/Rioyner",
+				"image":	"https://www.speedrun.com/static/user/98rm79gj/image.png?v=2d56e9b"
+			}],
+		"weblink":	"https://www.speedrun.com/sml2/runs/zql4x49y"
+	}, {
+		"run_id":	"yw90rgnm",
+		"verified_epoch":	1797890738,
+		"verified_iso":	"2026-12-21T22:05:38Z",
+		"game":	"Papa Louie: When Pizzas Attack!",
+		"game_cover":	"https://www.speedrun.com/static/game/kdkzzxld/cover.png?v=22a8224",
+		"category":	"Any%",
+		"level":	"Pasta Jungle Treetops",
+		"subcats":	"Modded?: No",
+		"primary_t":	49.958,
+		"players":	"Chory",
+		"players_data":	[{
+				"name":	"Chory",
+				"weblink":	"https://www.speedrun.com/users/Chory",
+				"image":	"https://www.speedrun.com/static/user/v81rk33x/image.png?v=c3a398e"
+			}],
+		"weblink":	"https://www.speedrun.com/pl/runs/yw90rgnm"
+	}, {
+		"run_id":	"y4dej8dy",
+		"verified_epoch":	1797890675,
+		"verified_iso":	"2026-12-21T22:04:35Z",
+		"game":	"Diamond Hollow 2",
+		"game_cover":	"https://www.speedrun.com/images/blankcover.png",
+		"category":	"Boss Rush - Heroic",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	256,
+		"players":	"SLScool",
+		"players_data":	[{
+				"name":	"SLScool",
+				"weblink":	"https://www.speedrun.com/users/SLScool",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/dh2/runs/y4dej8dy"
+	}, {
+		"run_id":	"yvd2pv8y",
+		"verified_epoch":	1797890408,
+		"verified_iso":	"2026-12-21T22:00:08Z",
+		"game":	"Papa Louie: When Pizzas Attack!",
+		"game_cover":	"https://www.speedrun.com/static/game/kdkzzxld/cover.png?v=22a8224",
+		"category":	"Any%",
+		"level":	"Jungle Ruins",
+		"subcats":	"Modded?: No",
+		"primary_t":	59.417,
+		"players":	"Chory",
+		"players_data":	[{
+				"name":	"Chory",
+				"weblink":	"https://www.speedrun.com/users/Chory",
+				"image":	"https://www.speedrun.com/static/user/v81rk33x/image.png?v=c3a398e"
+			}],
+		"weblink":	"https://www.speedrun.com/pl/runs/yvd2pv8y"
+	}, {
+		"run_id":	"mk68n6lz",
+		"verified_epoch":	1797890103,
+		"verified_iso":	"2026-12-21T21:55:03Z",
+		"game":	"Super Mario Land 2: 6 Golden Coins",
+		"game_cover":	"https://www.speedrun.com/static/game/3dxkk51y/cover.png?v=9f649b6",
+		"category":	"Glitchless route",
+		"level":	"Overworld 1 - Hippo",
+		"subcats":	"Specific Platform: SGB2, IGT: 658",
+		"primary_t":	34.055,
+		"players":	"Chubaloe020",
+		"players_data":	[{
+				"name":	"Chubaloe020",
+				"weblink":	"https://www.speedrun.com/users/Chubaloe020",
+				"image":	"https://www.speedrun.com/static/user/8geko7pj/image.png?v=94eecb5"
+			}],
+		"weblink":	"https://www.speedrun.com/sml2/runs/mk68n6lz"
+	}, {
+		"run_id":	"yvd2p88y",
+		"verified_epoch":	1797890058,
+		"verified_iso":	"2026-12-21T21:54:18Z",
+		"game":	"Wuthering Waves",
+		"game_cover":	"https://www.speedrun.com/static/game/j1lnyre6/cover.png?v=ce5cf4d",
+		"category":	"3 Characters",
+		"level":	"Lioness of Glory",
+		"subcats":	"Version: 3.8, Waypoint Module: No Waypoint Module",
+		"primary_t":	6.9,
+		"players":	"Leandromeda",
+		"players_data":	[{
+				"name":	"Leandromeda",
+				"weblink":	"https://www.speedrun.com/users/Leandromeda",
+				"image":	"https://www.speedrun.com/static/user/8q51l608/image.png?v=568459c"
+			}],
+		"weblink":	"https://www.speedrun.com/Wuthering_Waves/runs/yvd2p88y"
+	}, {
+		"run_id":	"zpj3wwvz",
+		"verified_epoch":	1797890042,
+		"verified_iso":	"2026-12-21T21:54:02Z",
+		"game":	"ROBLOX: Flee The Facility",
+		"game_cover":	"https://www.speedrun.com/static/game/46wpg3dr/cover.png?v=8756144",
+		"category":	"Survivor",
+		"level":	"",
+		"subcats":	"Survivor - Map: Haunted Mansion, Player Count: Four Players",
+		"primary_t":	107,
+		"players":	"Nype, 0_1xp, PrinceMinewalker, nfinitiy",
+		"players_data":	[{
+				"name":	"Nype",
+				"weblink":	"https://www.speedrun.com/users/Nype",
+				"image":	"https://www.speedrun.com/static/user/x3wyvw2j/image.png?v=6c09e62"
+			}, {
+				"name":	"0_1xp",
+				"weblink":	"https://www.speedrun.com/users/0_1xp",
+				"image":	"https://www.speedrun.com/static/user/j96124oj/image.png?v=127ac27"
+			}, {
+				"name":	"PrinceMinewalker",
+				"weblink":	"https://www.speedrun.com/users/PrinceMinewalker",
+				"image":	"https://www.speedrun.com/static/user/8v27gr5j/image.png?v=71d58de"
+			}, {
+				"name":	"nfinitiy",
+				"weblink":	"https://www.speedrun.com/users/nfinitiy",
+				"image":	"https://www.speedrun.com/static/user/8rrv2dd8/image.png?v=208cf83"
+			}],
+		"weblink":	"https://www.speedrun.com/roblox_ftf/runs/zpj3wwvz"
+	}, {
+		"run_id":	"mk67dqlz",
+		"verified_epoch":	1797890036,
+		"verified_iso":	"2026-12-21T21:53:56Z",
+		"game":	"Tekken 4",
+		"game_cover":	"https://www.speedrun.com/static/game/3dx3zydy/cover.png?v=30314eb",
+		"category":	"Tekken Force",
+		"level":	"",
+		"subcats":	"Character: Bryan",
+		"primary_t":	1057,
+		"players":	"AnimaatioKontiainen",
+		"players_data":	[{
+				"name":	"AnimaatioKontiainen",
+				"weblink":	"https://www.speedrun.com/users/AnimaatioKontiainen",
+				"image":	"https://www.speedrun.com/static/user/joz557e8/image.png?v=3b18b7c"
+			}],
+		"weblink":	"https://www.speedrun.com/tekken4/runs/mk67dqlz"
+	}, {
+		"run_id":	"yj0jnq3z",
+		"verified_epoch":	1797889933,
+		"verified_iso":	"2026-12-21T21:52:13Z",
+		"game":	"The Legend of Zelda: Ocarina of Time (2026)",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zzo46/cover.png?v=e244b1b",
+		"category":	"Glitchless Any%",
+		"level":	"",
+		"subcats":	"Patch: 1.1.1, Medium: Physical",
+		"primary_t":	14075,
+		"players":	"Ryuken",
+		"players_data":	[{
+				"name":	"Ryuken",
+				"weblink":	"https://www.speedrun.com/users/Ryuken",
+				"image":	"https://www.speedrun.com/static/user/98r2omqx/image.png?v=134fb47"
+			}],
+		"weblink":	"https://www.speedrun.com/oot26/runs/yj0jnq3z"
+	}, {
+		"run_id":	"znlq019y",
+		"verified_epoch":	1797889865,
+		"verified_iso":	"2026-12-21T21:51:05Z",
+		"game":	"Spooky's Jumpscare Mansion Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokroo1/cover.png?v=6bbe32e",
+		"category":	"Glitchless (Story Mode)",
+		"level":	"",
+		"subcats":	"Rooms: 1 - 50, Patch: 3.3+",
+		"primary_t":	119.34,
+		"players":	"damian5992",
+		"players_data":	[{
+				"name":	"damian5992",
+				"weblink":	"https://www.speedrun.com/users/damian5992",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/sjsmce/runs/znlq019y"
+	}, {
+		"run_id":	"yw90rrnm",
+		"verified_epoch":	1797889808,
+		"verified_iso":	"2026-12-21T21:50:08Z",
+		"game":	"Half-Life Rally",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qvnodg/cover.png?v=1e7689b",
+		"category":	"Standard",
+		"level":	"gt_speedtest",
+		"subcats":	"",
+		"primary_t":	24.5,
+		"players":	"schimmel_",
+		"players_data":	[{
+				"name":	"schimmel_",
+				"weblink":	"https://www.speedrun.com/users/schimmel_",
+				"image":	"https://www.speedrun.com/static/user/810r3prx/image.png?v=5da81c2"
+			}],
+		"weblink":	"https://www.speedrun.com/hlrally/runs/yw90rrnm"
+	}, {
+		"run_id":	"mk63n23z",
+		"verified_epoch":	1797889757,
+		"verified_iso":	"2026-12-21T21:49:17Z",
+		"game":	"Jurassic World Evolution 3",
+		"game_cover":	"https://www.speedrun.com/static/game/o1yrqm46/cover.png?v=3c69549",
+		"category":	"Badlands Breeding",
+		"level":	"",
+		"subcats":	"Badlands Difficulty: Easy, Star: 1 Star",
+		"primary_t":	87.71,
+		"players":	"N0vaa",
+		"players_data":	[{
+				"name":	"N0vaa",
+				"weblink":	"https://www.speedrun.com/users/N0vaa",
+				"image":	"https://www.speedrun.com/static/user/x7eopnv8/image.png?v=e15921f"
+			}],
+		"weblink":	"https://www.speedrun.com/Jurassic_World_Evolution_3/runs/mk63n23z"
+	}, {
+		"run_id":	"yl84elxz",
+		"verified_epoch":	1797889734,
+		"verified_iso":	"2026-12-21T21:48:54Z",
+		"game":	"The Legend of Zelda: Ocarina of Time (2026)",
+		"game_cover":	"https://www.speedrun.com/static/game/y65zzo46/cover.png?v=e244b1b",
+		"category":	"Glitchless Any%",
+		"level":	"",
+		"subcats":	"Patch: 1.1.2, Medium: Physical",
+		"primary_t":	13681,
+		"players":	"Ryuken",
+		"players_data":	[{
+				"name":	"Ryuken",
+				"weblink":	"https://www.speedrun.com/users/Ryuken",
+				"image":	"https://www.speedrun.com/static/user/98r2omqx/image.png?v=134fb47"
+			}],
+		"weblink":	"https://www.speedrun.com/oot26/runs/yl84elxz"
+	}, {
+		"run_id":	"yw90v99m",
+		"verified_epoch":	1797889535,
+		"verified_iso":	"2026-12-21T21:45:35Z",
+		"game":	"ULTRAKILL",
+		"game_cover":	"https://www.speedrun.com/static/game/369p3p81/cover.png?v=20432d0",
+		"category":	"Any%",
+		"level":	"4-2: God Damn The Sun",
+		"subcats":	"Patch: -- EA 17d4 (4/25/26) --, Revamp Split: Post-Revamp, Exit 4-2: Main Exit, Extra Subcategory: Inbounds",
+		"primary_t":	21.847,
+		"players":	"Raulfnsilv",
+		"players_data":	[{
+				"name":	"Raulfnsilv",
+				"weblink":	"https://www.speedrun.com/users/Raulfnsilv",
+				"image":	"https://www.speedrun.com/static/user/j0lew09j/image.png?v=ece8a2e"
+			}],
+		"weblink":	"https://www.speedrun.com/ultrakill/runs/yw90v99m"
+	}, {
+		"run_id":	"zg5xeqey",
+		"verified_epoch":	1797889500,
+		"verified_iso":	"2026-12-21T21:45:00Z",
+		"game":	"The Amazing Digital Circus: Tribute Game",
+		"game_cover":	"https://www.speedrun.com/static/game/m1m7z041/cover.png?v=fd67182",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"Glitches: Glitched",
+		"primary_t":	58.69,
+		"players":	"Cawis",
+		"players_data":	[{
+				"name":	"Cawis",
+				"weblink":	"https://www.speedrun.com/users/Cawis",
+				"image":	"https://www.speedrun.com/static/user/81mvrdq8/image.png?v=a471cf3"
+			}],
+		"weblink":	"https://www.speedrun.com/The_Amazing_Digital_Circus_Tribute_Game/runs/zg5xeqey"
+	}, {
+		"run_id":	"zx1633ky",
+		"verified_epoch":	1797889381,
+		"verified_iso":	"2026-12-21T21:43:01Z",
+		"game":	"Mars First Logistics",
+		"game_cover":	"https://www.speedrun.com/static/game/9d3wgn91/cover.png?v=131050c",
+		"category":	"Rocket Missions",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	2407,
+		"players":	"onra77",
+		"players_data":	[{
+				"name":	"onra77",
+				"weblink":	"https://www.speedrun.com/users/onra77",
+				"image":	"https://www.speedrun.com/static/user/8vk1wqyj/image.png?v=666a274"
+			}],
+		"weblink":	"https://www.speedrun.com/Mars_First_Logistics/runs/zx1633ky"
+	}, {
+		"run_id":	"mk672ovz",
+		"verified_epoch":	1797889218,
+		"verified_iso":	"2026-12-21T21:40:18Z",
+		"game":	"SEGA AGES Out Run (Switch)",
+		"game_cover":	"https://www.speedrun.com/static/game/lde3gqx6/cover.png?v=50387fb",
+		"category":	"Goal B",
+		"level":	"",
+		"subcats":	"Mode: Special, Game Version: New (Overseas), Difficulty: 3, Gear Gacha: No Gear Gacha",
+		"primary_t":	270.34,
+		"players":	"HasteRetroGaming",
+		"players_data":	[{
+				"name":	"HasteRetroGaming",
+				"weblink":	"https://www.speedrun.com/users/HasteRetroGaming",
+				"image":	"https://www.speedrun.com/static/user/8g9ywqpx/image.png?v=4a5cbd6"
+			}],
+		"weblink":	"https://www.speedrun.com/outrun_switch/runs/mk672ovz"
+	}, {
+		"run_id":	"zx163g5y",
+		"verified_epoch":	1797888945,
+		"verified_iso":	"2026-12-21T21:35:45Z",
+		"game":	"EA Sports FC 27",
+		"game_cover":	"https://www.speedrun.com/static/game/3dxz0x41/cover.png?v=0dae013",
+		"category":	"Records",
+		"level":	"",
+		"subcats":	"Plataform: PC, Record: Nap hand, Teams: Classic XI",
+		"primary_t":	52.65,
+		"players":	"Aikobogoss",
+		"players_data":	[{
+				"name":	"Aikobogoss",
+				"weblink":	"https://www.speedrun.com/users/Aikobogoss",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/EAFC27/runs/zx163g5y"
+	}, {
+		"run_id":	"meq6552m",
+		"verified_epoch":	1797888924,
+		"verified_iso":	"2026-12-21T21:35:24Z",
+		"game":	"Super Mario Land 2: 6 Golden Coins",
+		"game_cover":	"https://www.speedrun.com/static/game/3dxkk51y/cover.png?v=9f649b6",
+		"category":	"Glitchless route",
+		"level":	"Intro - Mushroom House",
+		"subcats":	"Specific Platform: SGB2, IGT: 345",
+		"primary_t":	44.904,
+		"players":	"Chubaloe020",
+		"players_data":	[{
+				"name":	"Chubaloe020",
+				"weblink":	"https://www.speedrun.com/users/Chubaloe020",
+				"image":	"https://www.speedrun.com/static/user/8geko7pj/image.png?v=94eecb5"
+			}],
+		"weblink":	"https://www.speedrun.com/sml2/runs/meq6552m"
+	}, {
+		"run_id":	"mrg4lrgz",
+		"verified_epoch":	1797888913,
+		"verified_iso":	"2026-12-21T21:35:13Z",
+		"game":	"Teardown",
+		"game_cover":	"https://www.speedrun.com/static/game/o1y9vrr6/cover.png?v=7fb0745",
+		"category":	"Alarm%",
+		"level":	"Shipping Logs",
+		"subcats":	"Alarm% Subcategory: Glitchless, Game Version: 1.0.0 - 1.7.0",
+		"primary_t":	9.718,
+		"players":	"ballistic_missile",
+		"players_data":	[{
+				"name":	"ballistic_missile",
+				"weblink":	"https://www.speedrun.com/users/ballistic_missile",
+				"image":	"https://www.speedrun.com/static/user/86pe5o5j/image.png?v=d37a75b"
+			}],
+		"weblink":	"https://www.speedrun.com/teardown/runs/mrg4lrgz"
+	}, {
 		"run_id":	"y87v60xz",
 		"verified_epoch":	1797888853,
 		"verified_iso":	"2026-12-21T21:34:13Z",
@@ -34196,1329 +34565,4 @@
 				"image":	"https://www.speedrun.com/static/user/jm7yvnej/image.png?v=f113077"
 			}],
 		"weblink":	"https://www.speedrun.com/mk8dx/runs/yw98po0m"
-	}, {
-		"run_id":	"y2ov715m",
-		"verified_epoch":	1797804490,
-		"verified_iso":	"2026-12-20T22:08:10Z",
-		"game":	"Pro Evolution Soccer 6",
-		"game_cover":	"https://www.speedrun.com/static/game/9d3rx99d/cover.png?v=209995b",
-		"category":	"Goal HS",
-		"level":	"",
-		"subcats":	"Platform: PS2, Team: Brazil",
-		"primary_t":	0.009,
-		"players":	"FelipeNascimento83",
-		"players_data":	[{
-				"name":	"FelipeNascimento83",
-				"weblink":	"https://www.speedrun.com/users/FelipeNascimento83",
-				"image":	"https://www.speedrun.com/static/user/68wne448/image.png?v=411b272"
-			}],
-		"weblink":	"https://www.speedrun.com/pro_evolution_soccer_6/runs/y2ov715m"
-	}, {
-		"run_id":	"zqlw619y",
-		"verified_epoch":	1797804385,
-		"verified_iso":	"2026-12-20T22:06:25Z",
-		"game":	"Mario Kart 8 Deluxe",
-		"game_cover":	"https://www.speedrun.com/static/game/46w0n91r/cover.png?v=264b144",
-		"category":	"96 Tracks",
-		"level":	"",
-		"subcats":	"cc: 150cc, Version: Digital, Patch Number: 4.0.0+, Items: No Items, Breaks: Breaks, Platform: Nintendo Switch",
-		"primary_t":	13548,
-		"players":	"LaserTrap_",
-		"players_data":	[{
-				"name":	"LaserTrap_",
-				"weblink":	"https://www.speedrun.com/users/LaserTrap_",
-				"image":	"https://www.speedrun.com/static/user/zxz9onr8/image.png?v=d93d947"
-			}],
-		"weblink":	"https://www.speedrun.com/mk8dx/runs/zqlw619y"
-	}, {
-		"run_id":	"y2o5ej5m",
-		"verified_epoch":	1797804118,
-		"verified_iso":	"2026-12-20T22:01:58Z",
-		"game":	"Blackhawk Rescue Mission 5",
-		"game_cover":	"https://www.speedrun.com/static/game/m1z32q2d/cover.png?v=3105a74",
-		"category":	"Ronograd",
-		"level":	"",
-		"subcats":	"Base: sochraina, Players: 1 Player",
-		"primary_t":	230,
-		"players":	"Eco854cd",
-		"players_data":	[{
-				"name":	"Eco854cd",
-				"weblink":	"https://www.speedrun.com/users/Eco854cd",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Blackhawk_Rescue_Mission_5/runs/y2o5ej5m"
-	}, {
-		"run_id":	"z146ne9z",
-		"verified_epoch":	1797804116,
-		"verified_iso":	"2026-12-20T22:01:56Z",
-		"game":	"PowerWash Simulator",
-		"game_cover":	"https://www.speedrun.com/static/game/9do887e1/cover.png?v=86bbe33",
-		"category":	"Multiplayer (2 players)",
-		"level":	"Duloc",
-		"subcats":	"Game Version: 1.0-1.3, 1.6+",
-		"primary_t":	2620.267,
-		"players":	"sexydexy, Leonard317",
-		"players_data":	[{
-				"name":	"sexydexy",
-				"weblink":	"https://www.speedrun.com/users/sexydexy",
-				"image":	"https://www.speedrun.com/static/user/jpm5eo5j/image.png?v=345348f"
-			}, {
-				"name":	"Leonard317",
-				"weblink":	"https://www.speedrun.com/users/Leonard317",
-				"image":	"https://www.speedrun.com/static/user/8vk6wo5j/image.png?v=7fcbadd"
-			}],
-		"weblink":	"https://www.speedrun.com/powerwash_simulator/runs/z146ne9z"
-	}, {
-		"run_id":	"yd79rkjy",
-		"verified_epoch":	1797804035,
-		"verified_iso":	"2026-12-20T22:00:35Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
-		"category":	"Explode the Gasoline%",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Set Seed",
-		"primary_t":	2.933,
-		"players":	"findersss",
-		"players_data":	[{
-				"name":	"findersss",
-				"weblink":	"https://www.speedrun.com/users/findersss",
-				"image":	"https://www.speedrun.com/static/user/j9ywv6ox/image.png?v=3838143"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/yd79rkjy"
-	}, {
-		"run_id":	"yd78xnwy",
-		"verified_epoch":	1797803841,
-		"verified_iso":	"2026-12-20T21:57:21Z",
-		"game":	"Rayman",
-		"game_cover":	"https://www.speedrun.com/static/game/pdvz2k6w/cover.png?v=a9217f3",
-		"category":	"Sega Saturn",
-		"level":	"",
-		"subcats":	"Category: Sax%",
-		"primary_t":	1621.38,
-		"players":	"Raymesis68",
-		"players_data":	[{
-				"name":	"Raymesis68",
-				"weblink":	"https://www.speedrun.com/users/Raymesis68",
-				"image":	"https://www.speedrun.com/static/user/xy9my7yj/image.png?v=5d157e0"
-			}],
-		"weblink":	"https://www.speedrun.com/rayman_1/runs/yd78xnwy"
-	}, {
-		"run_id":	"yd79r40y",
-		"verified_epoch":	1797803839,
-		"verified_iso":	"2026-12-20T21:57:19Z",
-		"game":	"The Amazing Digital Circus: Tribute Game",
-		"game_cover":	"https://www.speedrun.com/static/game/m1m7z041/cover.png?v=fd67182",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Glitches: Glitched",
-		"primary_t":	64,
-		"players":	"MegaSephiroth47",
-		"players_data":	[{
-				"name":	"MegaSephiroth47",
-				"weblink":	"https://www.speedrun.com/users/MegaSephiroth47",
-				"image":	"https://www.speedrun.com/static/user/kjpo5py8/image.png?v=b765021"
-			}],
-		"weblink":	"https://www.speedrun.com/The_Amazing_Digital_Circus_Tribute_Game/runs/yd79r40y"
-	}, {
-		"run_id":	"zx16g1qy",
-		"verified_epoch":	1797803800,
-		"verified_iso":	"2026-12-20T21:56:40Z",
-		"game":	"Chained Together",
-		"game_cover":	"https://www.speedrun.com/static/game/46wrw771/cover.png?v=09694db",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Map: The Corporate Ladder, Chains: N/A, Version: v1.8.6, Number of Players: 1 Player, Sub-Category: Restricted, Device Leaderboard: Main, Major Version: v1.7.3+",
-		"primary_t":	3775,
-		"players":	"Richard_Aldana",
-		"players_data":	[{
-				"name":	"Richard_Aldana",
-				"weblink":	"https://www.speedrun.com/users/Richard_Aldana",
-				"image":	"https://www.speedrun.com/static/user/j9v21qwx/image.png?v=d6ce74b"
-			}],
-		"weblink":	"https://www.speedrun.com/Chained_Together/runs/zx16g1qy"
-	}, {
-		"run_id":	"y2ovxnwm",
-		"verified_epoch":	1797803733,
-		"verified_iso":	"2026-12-20T21:55:33Z",
-		"game":	"The Amazing Digital Circus: Tribute Game",
-		"game_cover":	"https://www.speedrun.com/static/game/m1m7z041/cover.png?v=fd67182",
-		"category":	"Zooble%",
-		"level":	"",
-		"subcats":	"Glitches: Glitchless",
-		"primary_t":	267,
-		"players":	"Esteban300",
-		"players_data":	[{
-				"name":	"Esteban300",
-				"weblink":	"https://www.speedrun.com/users/Esteban300",
-				"image":	"https://www.speedrun.com/static/user/jpo1m4y8/image.png?v=1609183"
-			}],
-		"weblink":	"https://www.speedrun.com/The_Amazing_Digital_Circus_Tribute_Game/runs/y2ovxnwm"
-	}, {
-		"run_id":	"meq94k3m",
-		"verified_epoch":	1797803719,
-		"verified_iso":	"2026-12-20T21:55:19Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Sachsenring",
-		"subcats":	"Length: Fastest Lap, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/meq94k3m"
-	}, {
-		"run_id":	"yj015kgz",
-		"verified_epoch":	1797803709,
-		"verified_iso":	"2026-12-20T21:55:09Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Sachsenring",
-		"subcats":	"Length: 12 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yj015kgz"
-	}, {
-		"run_id":	"znno083z",
-		"verified_epoch":	1797803698,
-		"verified_iso":	"2026-12-20T21:54:58Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Sachsenring",
-		"subcats":	"Length: 11 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/znno083z"
-	}, {
-		"run_id":	"yvd2og6y",
-		"verified_epoch":	1797803685,
-		"verified_iso":	"2026-12-20T21:54:45Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Sachsenring",
-		"subcats":	"Length: 10 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yvd2og6y"
-	}, {
-		"run_id":	"y8715l1z",
-		"verified_epoch":	1797803677,
-		"verified_iso":	"2026-12-20T21:54:37Z",
-		"game":	"Mario Kart 8 Deluxe",
-		"game_cover":	"https://www.speedrun.com/static/game/46w0n91r/cover.png?v=264b144",
-		"category":	"Bonus Cups",
-		"level":	"",
-		"subcats":	"Individual Cup: Crossing Cup, cc: 150cc, Version: Cartridge, Patch Number: 4.0.0+, Items: No Items, Platform: Nintendo Switch",
-		"primary_t":	496,
-		"players":	"BlueJayc",
-		"players_data":	[{
-				"name":	"BlueJayc",
-				"weblink":	"https://www.speedrun.com/users/BlueJayc",
-				"image":	"https://www.speedrun.com/static/user/jn754428/image.png?v=a7422c5"
-			}],
-		"weblink":	"https://www.speedrun.com/mk8dx/runs/y8715l1z"
-	}, {
-		"run_id":	"y61697pm",
-		"verified_epoch":	1797803668,
-		"verified_iso":	"2026-12-20T21:54:28Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Sachsenring",
-		"subcats":	"Length: 9 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y61697pm"
-	}, {
-		"run_id":	"m7k871ez",
-		"verified_epoch":	1797803579,
-		"verified_iso":	"2026-12-20T21:52:59Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Sachsenring",
-		"subcats":	"Length: 8 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/m7k871ez"
-	}, {
-		"run_id":	"mk675l1z",
-		"verified_epoch":	1797803565,
-		"verified_iso":	"2026-12-20T21:52:45Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Sachsenring",
-		"subcats":	"Length: 7 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/mk675l1z"
-	}, {
-		"run_id":	"z1e8xd9y",
-		"verified_epoch":	1797803554,
-		"verified_iso":	"2026-12-20T21:52:34Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Sachsenring",
-		"subcats":	"Length: 6 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/z1e8xd9y"
-	}, {
-		"run_id":	"yvd220xy",
-		"verified_epoch":	1797803549,
-		"verified_iso":	"2026-12-20T21:52:29Z",
-		"game":	"Gambonanza",
-		"game_cover":	"https://www.speedrun.com/static/game/pdvggn4d/cover.png?v=ff70c90",
-		"category":	"Set Seed",
-		"level":	"",
-		"subcats":	"Completion Requirement: First Boss, Difficulty: Pawn",
-		"primary_t":	102.954,
-		"players":	"SirRocafort",
-		"players_data":	[{
-				"name":	"SirRocafort",
-				"weblink":	"https://www.speedrun.com/users/SirRocafort",
-				"image":	"https://www.speedrun.com/static/user/jmo669o8/image.png?v=3c80380"
-			}],
-		"weblink":	"https://www.speedrun.com/Gambonanza/runs/yvd220xy"
-	}, {
-		"run_id":	"y9rn3oky",
-		"verified_epoch":	1797803547,
-		"verified_iso":	"2026-12-20T21:52:27Z",
-		"game":	"Stickman Hook",
-		"game_cover":	"https://www.speedrun.com/static/game/268e8jk6/cover.png?v=08b36a7",
-		"category":	"Normal",
-		"level":	"",
-		"subcats":	"Version: Web, Category: Orange% (1-5)",
-		"primary_t":	15.6,
-		"players":	"UwU_Senpai",
-		"players_data":	[{
-				"name":	"UwU_Senpai",
-				"weblink":	"https://www.speedrun.com/users/UwU_Senpai",
-				"image":	"https://www.speedrun.com/static/user/j9pzqorx/image.png?v=8b15b4f"
-			}],
-		"weblink":	"https://www.speedrun.com/stickman_hook/runs/y9rn3oky"
-	}, {
-		"run_id":	"yd79e8jy",
-		"verified_epoch":	1797803543,
-		"verified_iso":	"2026-12-20T21:52:23Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Sachsenring",
-		"subcats":	"Length: 5 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yd79e8jy"
-	}, {
-		"run_id":	"y2ov799m",
-		"verified_epoch":	1797803543,
-		"verified_iso":	"2026-12-20T21:52:23Z",
-		"game":	"Peaks of Yore",
-		"game_cover":	"https://www.speedrun.com/static/game/y65rz341/cover.png?v=8beaa70",
-		"category":	"Pocketwatch% (1.9.5+)",
-		"level":	"Great Gaol",
-		"subcats":	"",
-		"primary_t":	29.72,
-		"players":	"Xearo",
-		"players_data":	[{
-				"name":	"Xearo",
-				"weblink":	"https://www.speedrun.com/users/Xearo",
-				"image":	"https://www.speedrun.com/static/user/j59ooegx/image.png?v=bb102bb"
-			}],
-		"weblink":	"https://www.speedrun.com/Peaks_of_Yore/runs/y2ov799m"
-	}, {
-		"run_id":	"zpj38ngz",
-		"verified_epoch":	1797803533,
-		"verified_iso":	"2026-12-20T21:52:13Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Sachsenring",
-		"subcats":	"Length: 4 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/zpj38ngz"
-	}, {
-		"run_id":	"meq94v3m",
-		"verified_epoch":	1797803517,
-		"verified_iso":	"2026-12-20T21:51:57Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Sachsenring",
-		"subcats":	"Length: 3 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/meq94v3m"
-	}, {
-		"run_id":	"yl8or3rz",
-		"verified_epoch":	1797803455,
-		"verified_iso":	"2026-12-20T21:50:55Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Assen",
-		"subcats":	"Length: Fastest Lap, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yl8or3rz"
-	}, {
-		"run_id":	"yj015jgz",
-		"verified_epoch":	1797803445,
-		"verified_iso":	"2026-12-20T21:50:45Z",
-		"game":	"Stickman Hook",
-		"game_cover":	"https://www.speedrun.com/static/game/268e8jk6/cover.png?v=08b36a7",
-		"category":	"Normal",
-		"level":	"",
-		"subcats":	"Version: Web, Category: King% (1-100)",
-		"primary_t":	435.2,
-		"players":	"UwU_Senpai",
-		"players_data":	[{
-				"name":	"UwU_Senpai",
-				"weblink":	"https://www.speedrun.com/users/UwU_Senpai",
-				"image":	"https://www.speedrun.com/static/user/j9pzqorx/image.png?v=8b15b4f"
-			}],
-		"weblink":	"https://www.speedrun.com/stickman_hook/runs/yj015jgz"
-	}, {
-		"run_id":	"yw90ke0m",
-		"verified_epoch":	1797803445,
-		"verified_iso":	"2026-12-20T21:50:45Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Assen",
-		"subcats":	"Length: 12 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yw90ke0m"
-	}, {
-		"run_id":	"znno0w3z",
-		"verified_epoch":	1797803431,
-		"verified_iso":	"2026-12-20T21:50:31Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Assen",
-		"subcats":	"Length: 11 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/znno0w3z"
-	}, {
-		"run_id":	"y87ve31z",
-		"verified_epoch":	1797803421,
-		"verified_iso":	"2026-12-20T21:50:21Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Assen",
-		"subcats":	"Length: 10 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y87ve31z"
-	}, {
-		"run_id":	"y61693pm",
-		"verified_epoch":	1797803396,
-		"verified_iso":	"2026-12-20T21:49:56Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Assen",
-		"subcats":	"Length: 9 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y61693pm"
-	}, {
-		"run_id":	"zqlg1xxy",
-		"verified_epoch":	1797803375,
-		"verified_iso":	"2026-12-20T21:49:35Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Assen",
-		"subcats":	"Length: 8 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/zqlg1xxy"
-	}, {
-		"run_id":	"y4d2rpdy",
-		"verified_epoch":	1797803362,
-		"verified_iso":	"2026-12-20T21:49:22Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Assen",
-		"subcats":	"Length: 7 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y4d2rpdy"
-	}, {
-		"run_id":	"m3pnre4z",
-		"verified_epoch":	1797803353,
-		"verified_iso":	"2026-12-20T21:49:13Z",
-		"game":	"ROBLOX: Flee The Facility",
-		"game_cover":	"https://www.speedrun.com/static/game/46wpg3dr/cover.png?v=8756144",
-		"category":	"Survivor",
-		"level":	"",
-		"subcats":	"Survivor - Map: The Library, Player Count: Four Players",
-		"primary_t":	98,
-		"players":	"Nype, nfinitiy, 0_1xp, PrinceMinewalker",
-		"players_data":	[{
-				"name":	"Nype",
-				"weblink":	"https://www.speedrun.com/users/Nype",
-				"image":	"https://www.speedrun.com/static/user/x3wyvw2j/image.png?v=6c09e62"
-			}, {
-				"name":	"nfinitiy",
-				"weblink":	"https://www.speedrun.com/users/nfinitiy",
-				"image":	"https://www.speedrun.com/static/user/8rrv2dd8/image.png?v=208cf83"
-			}, {
-				"name":	"0_1xp",
-				"weblink":	"https://www.speedrun.com/users/0_1xp",
-				"image":	"https://www.speedrun.com/static/user/j96124oj/image.png?v=127ac27"
-			}, {
-				"name":	"PrinceMinewalker",
-				"weblink":	"https://www.speedrun.com/users/PrinceMinewalker",
-				"image":	"https://www.speedrun.com/static/user/8v27gr5j/image.png?v=71d58de"
-			}],
-		"weblink":	"https://www.speedrun.com/roblox_ftf/runs/m3pnre4z"
-	}, {
-		"run_id":	"y2ov9n9m",
-		"verified_epoch":	1797803346,
-		"verified_iso":	"2026-12-20T21:49:06Z",
-		"game":	"Grand Theft Auto Online",
-		"game_cover":	"https://www.speedrun.com/static/game/j1nqoy1p/cover.png?v=10e60c7",
-		"category":	"Beat Mission Solo",
-		"level":	"Fuelling the Flames",
-		"subcats":	"Version: 1.68",
-		"primary_t":	99,
-		"players":	"EI31-lll",
-		"players_data":	[{
-				"name":	"EI31-lll",
-				"weblink":	"https://www.speedrun.com/users/EI31-lll",
-				"image":	"https://www.speedrun.com/static/user/0jmklqyx/image.png?v=cc2bb55"
-			}],
-		"weblink":	"https://www.speedrun.com/gtao/runs/y2ov9n9m"
-	}, {
-		"run_id":	"mrg413dz",
-		"verified_epoch":	1797803336,
-		"verified_iso":	"2026-12-20T21:48:56Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Assen",
-		"subcats":	"Length: 6 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/mrg413dz"
-	}, {
-		"run_id":	"m7k8drez",
-		"verified_epoch":	1797803318,
-		"verified_iso":	"2026-12-20T21:48:38Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Assen",
-		"subcats":	"Length: 5 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/m7k8drez"
-	}, {
-		"run_id":	"z1e8rw9y",
-		"verified_epoch":	1797803302,
-		"verified_iso":	"2026-12-20T21:48:22Z",
-		"game":	"Nintendo World Championships 1990",
-		"game_cover":	"https://www.speedrun.com/static/game/yd4o4vp1/cover.png?v=f0c98f9",
-		"category":	"Super Mario Bros + Rad Racer",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	179.504,
-		"players":	"TegaMech",
-		"players_data":	[{
-				"name":	"TegaMech",
-				"weblink":	"https://www.speedrun.com/users/TegaMech",
-				"image":	"https://www.speedrun.com/static/user/jmoo1nz8/image.png?v=cc73256"
-			}],
-		"weblink":	"https://www.speedrun.com/nwc/runs/z1e8rw9y"
-	}, {
-		"run_id":	"mk67gj1z",
-		"verified_epoch":	1797803296,
-		"verified_iso":	"2026-12-20T21:48:16Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Assen",
-		"subcats":	"Length: 4 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/mk67gj1z"
-	}, {
-		"run_id":	"mk67go5z",
-		"verified_epoch":	1797803280,
-		"verified_iso":	"2026-12-20T21:48:00Z",
-		"game":	"ULTRAKILL",
-		"game_cover":	"https://www.speedrun.com/static/game/369p3p81/cover.png?v=20432d0",
-		"category":	"Any%",
-		"level":	"7-3: No Sound, No Memory",
-		"subcats":	"Patch: -- EA 17d4 (4/25/26) --, Revamp Split: Post-Revamp, Extra Subcategory: None, Exit 7-3: Main Exit",
-		"primary_t":	24.685,
-		"players":	"winterrr",
-		"players_data":	[{
-				"name":	"winterrr",
-				"weblink":	"https://www.speedrun.com/users/winterrr",
-				"image":	"https://www.speedrun.com/static/user/8d962rlx/image.png?v=dbf16fa"
-			}],
-		"weblink":	"https://www.speedrun.com/ultrakill/runs/mk67go5z"
-	}, {
-		"run_id":	"y9rn94ky",
-		"verified_epoch":	1797803276,
-		"verified_iso":	"2026-12-20T21:47:56Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Assen",
-		"subcats":	"Length: 3 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y9rn94ky"
-	}, {
-		"run_id":	"zpj317gz",
-		"verified_epoch":	1797803207,
-		"verified_iso":	"2026-12-20T21:46:47Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Mugello",
-		"subcats":	"Length: Fastest Lap, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/zpj317gz"
-	}, {
-		"run_id":	"yvd24n6y",
-		"verified_epoch":	1797803204,
-		"verified_iso":	"2026-12-20T21:46:44Z",
-		"game":	"Grand Theft Auto Online",
-		"game_cover":	"https://www.speedrun.com/static/game/j1nqoy1p/cover.png?v=10e60c7",
-		"category":	"Beat Mission Solo",
-		"level":	"Wet Workers",
-		"subcats":	"Version: 1.68",
-		"primary_t":	180,
-		"players":	"EI31-lll",
-		"players_data":	[{
-				"name":	"EI31-lll",
-				"weblink":	"https://www.speedrun.com/users/EI31-lll",
-				"image":	"https://www.speedrun.com/static/user/0jmklqyx/image.png?v=cc2bb55"
-			}],
-		"weblink":	"https://www.speedrun.com/gtao/runs/yvd24n6y"
-	}, {
-		"run_id":	"meq97r3m",
-		"verified_epoch":	1797803192,
-		"verified_iso":	"2026-12-20T21:46:32Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Mugello",
-		"subcats":	"Length: 12 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/meq97r3m"
-	}, {
-		"run_id":	"yl8oqgrz",
-		"verified_epoch":	1797803182,
-		"verified_iso":	"2026-12-20T21:46:22Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Mugello",
-		"subcats":	"Length: 11 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yl8oqgrz"
-	}, {
-		"run_id":	"znno1d3z",
-		"verified_epoch":	1797803167,
-		"verified_iso":	"2026-12-20T21:46:07Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Mugello",
-		"subcats":	"Length: 10 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/znno1d3z"
-	}, {
-		"run_id":	"yvd21w6y",
-		"verified_epoch":	1797803150,
-		"verified_iso":	"2026-12-20T21:45:50Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Mugello",
-		"subcats":	"Length: 9 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yvd21w6y"
-	}, {
-		"run_id":	"y87vd51z",
-		"verified_epoch":	1797803140,
-		"verified_iso":	"2026-12-20T21:45:40Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Mugello",
-		"subcats":	"Length: 8 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y87vd51z"
-	}, {
-		"run_id":	"z0g6rvey",
-		"verified_epoch":	1797803130,
-		"verified_iso":	"2026-12-20T21:45:30Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Mugello",
-		"subcats":	"Length: 7 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/z0g6rvey"
-	}, {
-		"run_id":	"y2ovxl9m",
-		"verified_epoch":	1797803111,
-		"verified_iso":	"2026-12-20T21:45:11Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Mugello",
-		"subcats":	"Length: 6 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y2ovxl9m"
-	}, {
-		"run_id":	"y87vd75z",
-		"verified_epoch":	1797803091,
-		"verified_iso":	"2026-12-20T21:44:51Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Mugello",
-		"subcats":	"Length: 5 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y87vd75z"
-	}, {
-		"run_id":	"y616d11m",
-		"verified_epoch":	1797803080,
-		"verified_iso":	"2026-12-20T21:44:40Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Mugello",
-		"subcats":	"Length: 4 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y616d11m"
-	}, {
-		"run_id":	"z0g6rg4y",
-		"verified_epoch":	1797803063,
-		"verified_iso":	"2026-12-20T21:44:23Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Mugello",
-		"subcats":	"Length: 3 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/z0g6rg4y"
-	}, {
-		"run_id":	"zqlg1n5y",
-		"verified_epoch":	1797803059,
-		"verified_iso":	"2026-12-20T21:44:19Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
-		"category":	"ve1.0",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Random Seed, Difficulty: No Granny, Grandpa: No Grandpa, Difficulty (No Granny): Easy",
-		"primary_t":	25.967,
-		"players":	"sprut1kkkk",
-		"players_data":	[{
-				"name":	"sprut1kkkk",
-				"weblink":	"https://www.speedrun.com/users/sprut1kkkk",
-				"image":	"https://www.speedrun.com/static/user/8wglnwqx/image.png?v=121138a"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/zqlg1n5y"
-	}, {
-		"run_id":	"y9rn9rvy",
-		"verified_epoch":	1797802981,
-		"verified_iso":	"2026-12-20T21:43:01Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Aragon",
-		"subcats":	"Length: Fastest Lap, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y9rn9rvy"
-	}, {
-		"run_id":	"yd79r7wy",
-		"verified_epoch":	1797802970,
-		"verified_iso":	"2026-12-20T21:42:50Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Aragon",
-		"subcats":	"Length: 12 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yd79r7wy"
-	}, {
-		"run_id":	"yow97w7z",
-		"verified_epoch":	1797802957,
-		"verified_iso":	"2026-12-20T21:42:37Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Aragon",
-		"subcats":	"Length: 11 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yow97w7z"
-	}, {
-		"run_id":	"zg5xg5vy",
-		"verified_epoch":	1797802930,
-		"verified_iso":	"2026-12-20T21:42:10Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Aragon",
-		"subcats":	"Length: 10 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/zg5xg5vy"
-	}, {
-		"run_id":	"mrg41r4z",
-		"verified_epoch":	1797802922,
-		"verified_iso":	"2026-12-20T21:42:02Z",
-		"game":	"Neon White",
-		"game_cover":	"https://www.speedrun.com/static/game/pdv27nv6/cover.png?v=fcbf150",
-		"category":	"PC (Steam)",
-		"level":	"Benediction",
-		"subcats":	"Benediction: Zipline",
-		"primary_t":	10.461,
-		"players":	"x3Noelle",
-		"players_data":	[{
-				"name":	"x3Noelle",
-				"weblink":	"https://www.speedrun.com/users/x3Noelle",
-				"image":	"https://www.speedrun.com/static/user/7j44rpmj/image.png?v=914aa64"
-			}],
-		"weblink":	"https://www.speedrun.com/neon_white/runs/mrg41r4z"
-	}, {
-		"run_id":	"yl8oq8kz",
-		"verified_epoch":	1797802918,
-		"verified_iso":	"2026-12-20T21:41:58Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Aragon",
-		"subcats":	"Length: 9 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yl8oq8kz"
-	}, {
-		"run_id":	"yw90q9pm",
-		"verified_epoch":	1797802903,
-		"verified_iso":	"2026-12-20T21:41:43Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Aragon",
-		"subcats":	"Length: 8 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yw90q9pm"
-	}, {
-		"run_id":	"yvd21d4y",
-		"verified_epoch":	1797802869,
-		"verified_iso":	"2026-12-20T21:41:09Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Aragon",
-		"subcats":	"Length: 7 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yvd21d4y"
-	}, {
-		"run_id":	"z0g6r44y",
-		"verified_epoch":	1797802838,
-		"verified_iso":	"2026-12-20T21:40:38Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Aragon",
-		"subcats":	"Length: 6 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/z0g6r44y"
-	}, {
-		"run_id":	"zqlg1o5y",
-		"verified_epoch":	1797802813,
-		"verified_iso":	"2026-12-20T21:40:13Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Aragon",
-		"subcats":	"Length: 5 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/zqlg1o5y"
-	}, {
-		"run_id":	"y4d2r4ny",
-		"verified_epoch":	1797802800,
-		"verified_iso":	"2026-12-20T21:40:00Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Aragon",
-		"subcats":	"Length: 4 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y4d2r4ny"
-	}, {
-		"run_id":	"m3pnr4wz",
-		"verified_epoch":	1797802786,
-		"verified_iso":	"2026-12-20T21:39:46Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Aragon",
-		"subcats":	"Length: 3 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/m3pnr4wz"
-	}, {
-		"run_id":	"yd79rxwy",
-		"verified_epoch":	1797802669,
-		"verified_iso":	"2026-12-20T21:37:49Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Silverstone",
-		"subcats":	"Length: Fastest Lap, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yd79rxwy"
-	}, {
-		"run_id":	"zpj31e8z",
-		"verified_epoch":	1797802655,
-		"verified_iso":	"2026-12-20T21:37:35Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Silverstone",
-		"subcats":	"Length: 12 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/zpj31e8z"
-	}, {
-		"run_id":	"zg5xg0vy",
-		"verified_epoch":	1797802640,
-		"verified_iso":	"2026-12-20T21:37:20Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Silverstone",
-		"subcats":	"Length: 11 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/zg5xg0vy"
-	}, {
-		"run_id":	"z5q3q9jz",
-		"verified_epoch":	1797802628,
-		"verified_iso":	"2026-12-20T21:37:08Z",
-		"game":	"Granny",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jl725d/cover.png?v=d530372",
-		"category":	"v1.0",
-		"level":	"",
-		"subcats":	"Sub-category: Any%",
-		"primary_t":	28.333,
-		"players":	"panabaja",
-		"players_data":	[{
-				"name":	"panabaja",
-				"weblink":	"https://www.speedrun.com/users/panabaja",
-				"image":	"https://www.speedrun.com/static/user/jp6w3y28/image.png?v=06af993"
-			}],
-		"weblink":	"https://www.speedrun.com/granny/runs/z5q3q9jz"
-	}, {
-		"run_id":	"yj01gv3z",
-		"verified_epoch":	1797802626,
-		"verified_iso":	"2026-12-20T21:37:06Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Silverstone",
-		"subcats":	"Length: 10 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yj01gv3z"
-	}, {
-		"run_id":	"yw90q7pm",
-		"verified_epoch":	1797802616,
-		"verified_iso":	"2026-12-20T21:36:56Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Silverstone",
-		"subcats":	"Length: 9 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/yw90q7pm"
-	}, {
-		"run_id":	"znno1l8z",
-		"verified_epoch":	1797802606,
-		"verified_iso":	"2026-12-20T21:36:46Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Silverstone",
-		"subcats":	"Length: 8 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/znno1l8z"
-	}, {
-		"run_id":	"y87vdl5z",
-		"verified_epoch":	1797802597,
-		"verified_iso":	"2026-12-20T21:36:37Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Silverstone",
-		"subcats":	"Length: 7 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y87vdl5z"
-	}, {
-		"run_id":	"y616dw1m",
-		"verified_epoch":	1797802588,
-		"verified_iso":	"2026-12-20T21:36:28Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Silverstone",
-		"subcats":	"Length: 6 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y616dw1m"
-	}, {
-		"run_id":	"y2ovx66m",
-		"verified_epoch":	1797802579,
-		"verified_iso":	"2026-12-20T21:36:19Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Silverstone",
-		"subcats":	"Length: 5 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y2ovx66m"
-	}, {
-		"run_id":	"y4d2rvny",
-		"verified_epoch":	1797802567,
-		"verified_iso":	"2026-12-20T21:36:07Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Silverstone",
-		"subcats":	"Length: 4 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/y4d2rvny"
-	}, {
-		"run_id":	"m3pnr8wz",
-		"verified_epoch":	1797802556,
-		"verified_iso":	"2026-12-20T21:35:56Z",
-		"game":	"MotoGP 25",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkq5nqd/cover.png?v=60eaaf9",
-		"category":	"Motard",
-		"level":	"Silverstone",
-		"subcats":	"Length: 3 Laps, Game Experience: Arcade",
-		"primary_t":	1,
-		"players":	"Not Applicable",
-		"players_data":	[{
-				"name":	"Not Applicable",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/MotoGP_25/runs/m3pnr8wz"
 	}]
