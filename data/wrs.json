@@ -1,4 +1,72 @@
 [{
+		"run_id":	"y2ovjlwm",
+		"verified_epoch":	1797924379,
+		"verified_iso":	"2026-12-22T07:26:19Z",
+		"game":	"Big Shot Boxing",
+		"game_cover":	"https://www.speedrun.com/static/game/m1zyozz6/cover.png?v=d740727",
+		"category":	"Novice World Champion (Web)",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	417.2,
+		"players":	"davidsalazar",
+		"players_data":	[{
+				"name":	"davidsalazar",
+				"weblink":	"https://www.speedrun.com/users/davidsalazar",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Big_Shot_Boxing/runs/y2ovjlwm"
+	}, {
+		"run_id":	"y4d26wny",
+		"verified_epoch":	1797923607,
+		"verified_iso":	"2026-12-22T07:13:27Z",
+		"game":	"Driver: You Are The Wheelman",
+		"game_cover":	"https://www.speedrun.com/static/game/o1y3mo6q/cover.png?v=4f26569",
+		"category":	"Any% PS",
+		"level":	"",
+		"subcats":	"Cop difficulty: Easy, Segments: RTA, System: Emulator",
+		"primary_t":	3810,
+		"players":	"ViperUK",
+		"players_data":	[{
+				"name":	"ViperUK",
+				"weblink":	"https://www.speedrun.com/users/ViperUK",
+				"image":	"https://www.speedrun.com/static/user/18qr7qjn/image.png?v=9efd228"
+			}],
+		"weblink":	"https://www.speedrun.com/driver_1/runs/y4d26wny"
+	}, {
+		"run_id":	"y9rnk5vy",
+		"verified_epoch":	1797923491,
+		"verified_iso":	"2026-12-22T07:11:31Z",
+		"game":	"Colin McRae Rally",
+		"game_cover":	"https://www.speedrun.com/static/game/lde5vjd3/cover.png?v=abecc83",
+		"category":	"Stage 3",
+		"level":	"Indonesia",
+		"subcats":	"Difficulty(IL): Expert",
+		"primary_t":	198.12,
+		"players":	"LS98",
+		"players_data":	[{
+				"name":	"LS98",
+				"weblink":	"https://www.speedrun.com/users/LS98",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/cmr1/runs/y9rnk5vy"
+	}, {
+		"run_id":	"zx16wxky",
+		"verified_epoch":	1797923476,
+		"verified_iso":	"2026-12-22T07:11:16Z",
+		"game":	"Silent Hill f",
+		"game_cover":	"https://www.speedrun.com/static/game/3dxyn456/cover.png?v=50050c2",
+		"category":	"New Game+",
+		"level":	"",
+		"subcats":	"Action Difficulty (NG+): Casual/Story, Puzzle Difficulty: Story, NG+ Ending Type: Full, Platform: PC",
+		"primary_t":	3342,
+		"players":	"ashitaba_820",
+		"players_data":	[{
+				"name":	"ashitaba_820",
+				"weblink":	"https://www.speedrun.com/users/ashitaba_820",
+				"image":	"https://www.speedrun.com/static/user/8wldqvvj/image.png?v=8b17d0c"
+			}],
+		"weblink":	"https://www.speedrun.com/shf/runs/zx16wxky"
+	}, {
 		"run_id":	"yvd2vnxy",
 		"verified_epoch":	1797923077,
 		"verified_iso":	"2026-12-22T07:04:37Z",
@@ -31332,266 +31400,4 @@
 				"image":	"https://www.speedrun.com/static/user/xy9ly4vj/image.png?v=56e6a84"
 			}],
 		"weblink":	"https://www.speedrun.com/Corebound/runs/mk67envz"
-	}, {
-		"run_id":	"zpj321xz",
-		"verified_epoch":	1797838318,
-		"verified_iso":	"2026-12-21T07:31:58Z",
-		"game":	"Dave Mirra Freestyle BMX 2",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mx3vx6/cover.png?v=0258b0b",
-		"category":	"All Pro (GCN/XBOX)",
-		"level":	"",
-		"subcats":	"All Pro (GCN/XBOX): Emulator",
-		"primary_t":	1890,
-		"players":	"Rukifellth",
-		"players_data":	[{
-				"name":	"Rukifellth",
-				"weblink":	"https://www.speedrun.com/users/Rukifellth",
-				"image":	"https://www.speedrun.com/static/user/j2yr9rp8/image.png?v=d9f8cc3"
-			}],
-		"weblink":	"https://www.speedrun.com/dmfbmx2/runs/zpj321xz"
-	}, {
-		"run_id":	"zpjrn9rz",
-		"verified_epoch":	1797837693,
-		"verified_iso":	"2026-12-21T07:21:33Z",
-		"game":	"Split Fiction",
-		"game_cover":	"https://www.speedrun.com/static/game/y65rj741/cover.png?v=82b835b",
-		"category":	"Any%",
-		"level":	"Rise of the Dragon Realm",
-		"subcats":	"Connection: Online, Connection: PC",
-		"primary_t":	1937,
-		"players":	"areskamui, DLDD",
-		"players_data":	[{
-				"name":	"areskamui",
-				"weblink":	"https://www.speedrun.com/users/areskamui",
-				"image":	"https://www.speedrun.com/static/user/jm0pvrn8/image.png?v=8619721"
-			}, {
-				"name":	"DLDD",
-				"weblink":	"https://www.speedrun.com/users/DLDD",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/splitfiction/runs/zpjrn9rz"
-	}, {
-		"run_id":	"yj0ljxnz",
-		"verified_epoch":	1797837690,
-		"verified_iso":	"2026-12-21T07:21:30Z",
-		"game":	"Split Fiction",
-		"game_cover":	"https://www.speedrun.com/static/game/y65rj741/cover.png?v=82b835b",
-		"category":	"Any%",
-		"level":	"Neon Revenge",
-		"subcats":	"Connection: Online, Connection: PC",
-		"primary_t":	1323,
-		"players":	"areskamui, DLDD",
-		"players_data":	[{
-				"name":	"areskamui",
-				"weblink":	"https://www.speedrun.com/users/areskamui",
-				"image":	"https://www.speedrun.com/static/user/jm0pvrn8/image.png?v=8619721"
-			}, {
-				"name":	"DLDD",
-				"weblink":	"https://www.speedrun.com/users/DLDD",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/splitfiction/runs/yj0ljxnz"
-	}, {
-		"run_id":	"z1e5dpry",
-		"verified_epoch":	1797837687,
-		"verified_iso":	"2026-12-21T07:21:27Z",
-		"game":	"Split Fiction",
-		"game_cover":	"https://www.speedrun.com/static/game/y65rj741/cover.png?v=82b835b",
-		"category":	"Any%",
-		"level":	"The Hollow",
-		"subcats":	"Connection: Online, Connection: PC",
-		"primary_t":	1338,
-		"players":	"areskamui, DLDD",
-		"players_data":	[{
-				"name":	"areskamui",
-				"weblink":	"https://www.speedrun.com/users/areskamui",
-				"image":	"https://www.speedrun.com/static/user/jm0pvrn8/image.png?v=8619721"
-			}, {
-				"name":	"DLDD",
-				"weblink":	"https://www.speedrun.com/users/DLDD",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/splitfiction/runs/z1e5dpry"
-	}, {
-		"run_id":	"mk63q63z",
-		"verified_epoch":	1797837686,
-		"verified_iso":	"2026-12-21T07:21:26Z",
-		"game":	"Split Fiction",
-		"game_cover":	"https://www.speedrun.com/static/game/y65rj741/cover.png?v=82b835b",
-		"category":	"Any%",
-		"level":	"Final Dawn",
-		"subcats":	"Connection: Online, Connection: PC",
-		"primary_t":	1449,
-		"players":	"areskamui, DLDD",
-		"players_data":	[{
-				"name":	"areskamui",
-				"weblink":	"https://www.speedrun.com/users/areskamui",
-				"image":	"https://www.speedrun.com/static/user/jm0pvrn8/image.png?v=8619721"
-			}, {
-				"name":	"DLDD",
-				"weblink":	"https://www.speedrun.com/users/DLDD",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/splitfiction/runs/mk63q63z"
-	}, {
-		"run_id":	"zx12978y",
-		"verified_epoch":	1797837684,
-		"verified_iso":	"2026-12-21T07:21:24Z",
-		"game":	"Split Fiction",
-		"game_cover":	"https://www.speedrun.com/static/game/y65rj741/cover.png?v=82b835b",
-		"category":	"Inbounds",
-		"level":	"The Hollow",
-		"subcats":	"Connection: Online, Connection: PC",
-		"primary_t":	1338,
-		"players":	"areskamui, DLDD",
-		"players_data":	[{
-				"name":	"areskamui",
-				"weblink":	"https://www.speedrun.com/users/areskamui",
-				"image":	"https://www.speedrun.com/static/user/jm0pvrn8/image.png?v=8619721"
-			}, {
-				"name":	"DLDD",
-				"weblink":	"https://www.speedrun.com/users/DLDD",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/splitfiction/runs/zx12978y"
-	}, {
-		"run_id":	"yowk72dz",
-		"verified_epoch":	1797837681,
-		"verified_iso":	"2026-12-21T07:21:21Z",
-		"game":	"Split Fiction",
-		"game_cover":	"https://www.speedrun.com/static/game/y65rj741/cover.png?v=82b835b",
-		"category":	"Any%",
-		"level":	"Split",
-		"subcats":	"Connection: Online, Connection: PC",
-		"primary_t":	985,
-		"players":	"areskamui, DLDD",
-		"players_data":	[{
-				"name":	"areskamui",
-				"weblink":	"https://www.speedrun.com/users/areskamui",
-				"image":	"https://www.speedrun.com/static/user/jm0pvrn8/image.png?v=8619721"
-			}, {
-				"name":	"DLDD",
-				"weblink":	"https://www.speedrun.com/users/DLDD",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/splitfiction/runs/yowk72dz"
-	}, {
-		"run_id":	"yw90j59m",
-		"verified_epoch":	1797837652,
-		"verified_iso":	"2026-12-21T07:20:52Z",
-		"game":	"Spark the Electric Jester 3",
-		"game_cover":	"https://www.speedrun.com/static/game/9d388my1/cover.png?v=6d24ea9",
-		"category":	"v1.2",
-		"level":	"Planetary Stripe",
-		"subcats":	"Clear Condition (IL): Clear",
-		"primary_t":	45.73,
-		"players":	"iKowa",
-		"players_data":	[{
-				"name":	"iKowa",
-				"weblink":	"https://www.speedrun.com/users/iKowa",
-				"image":	"https://www.speedrun.com/static/user/j5rmgenx/image.png?v=2b304d8"
-			}],
-		"weblink":	"https://www.speedrun.com/spark3/runs/yw90j59m"
-	}, {
-		"run_id":	"zpjld8xz",
-		"verified_epoch":	1797837620,
-		"verified_iso":	"2026-12-21T07:20:20Z",
-		"game":	"Split Fiction",
-		"game_cover":	"https://www.speedrun.com/static/game/y65rj741/cover.png?v=82b835b",
-		"category":	"Solo Co-op",
-		"level":	"Split",
-		"subcats":	"Category: 100%, Platform: PC",
-		"primary_t":	1637,
-		"players":	"Rostislaviusalim",
-		"players_data":	[{
-				"name":	"Rostislaviusalim",
-				"weblink":	"https://www.speedrun.com/users/Rostislaviusalim",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/splitfiction/runs/zpjld8xz"
-	}, {
-		"run_id":	"yl8v1enz",
-		"verified_epoch":	1797837604,
-		"verified_iso":	"2026-12-21T07:20:04Z",
-		"game":	"Split Fiction",
-		"game_cover":	"https://www.speedrun.com/static/game/y65rj741/cover.png?v=82b835b",
-		"category":	"Solo Co-op",
-		"level":	"Split",
-		"subcats":	"Category: Inbounds, Platform: PC",
-		"primary_t":	1637,
-		"players":	"Rostislaviusalim",
-		"players_data":	[{
-				"name":	"Rostislaviusalim",
-				"weblink":	"https://www.speedrun.com/users/Rostislaviusalim",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/splitfiction/runs/yl8v1enz"
-	}, {
-		"run_id":	"y2odewjm",
-		"verified_epoch":	1797837600,
-		"verified_iso":	"2026-12-21T07:20:00Z",
-		"game":	"Split Fiction",
-		"game_cover":	"https://www.speedrun.com/static/game/y65rj741/cover.png?v=82b835b",
-		"category":	"Solo Co-op",
-		"level":	"Split",
-		"subcats":	"Category: Any%, Platform: PC",
-		"primary_t":	1637,
-		"players":	"Rostislaviusalim",
-		"players_data":	[{
-				"name":	"Rostislaviusalim",
-				"weblink":	"https://www.speedrun.com/users/Rostislaviusalim",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/splitfiction/runs/y2odewjm"
-	}, {
-		"run_id":	"zxqvj3em",
-		"verified_epoch":	1797837544,
-		"verified_iso":	"2026-12-21T07:19:04Z",
-		"game":	"New Super Lucky's Tale",
-		"game_cover":	"https://www.speedrun.com/static/game/o1y97826/cover.png?v=e1bd09f",
-		"category":	"All Pages",
-		"level":	"",
-		"subcats":	"Platform: PC (Steam/Epic), All Pages subcats: Unrestricted, Digital/Physical: Digital",
-		"primary_t":	7268,
-		"players":	"MooshPaw",
-		"players_data":	[{
-				"name":	"MooshPaw",
-				"weblink":	"https://www.speedrun.com/users/MooshPaw",
-				"image":	"https://www.speedrun.com/static/user/xkopz228/image.png?v=d1858a8"
-			}],
-		"weblink":	"https://www.speedrun.com/nslt/runs/zxqvj3em"
-	}, {
-		"run_id":	"yllgkxky",
-		"verified_epoch":	1797837542,
-		"verified_iso":	"2026-12-21T07:19:02Z",
-		"game":	"New Super Lucky's Tale",
-		"game_cover":	"https://www.speedrun.com/static/game/o1y97826/cover.png?v=e1bd09f",
-		"category":	"100%",
-		"level":	"",
-		"subcats":	"Platform: PC (Steam/Epic), 100% subcats: Unrestricted, Digital/Physical: Digital",
-		"primary_t":	9341,
-		"players":	"MooshPaw",
-		"players_data":	[{
-				"name":	"MooshPaw",
-				"weblink":	"https://www.speedrun.com/users/MooshPaw",
-				"image":	"https://www.speedrun.com/static/user/xkopz228/image.png?v=d1858a8"
-			}],
-		"weblink":	"https://www.speedrun.com/nslt/runs/yllgkxky"
-	}, {
-		"run_id":	"y2ov06wm",
-		"verified_epoch":	1797837392,
-		"verified_iso":	"2026-12-21T07:16:32Z",
-		"game":	"Happy-HG Network",
-		"game_cover":	"https://www.speedrun.com/static/game/4d7wpn67/cover.png?v=51161ec",
-		"category":	"Parkour",
-		"level":	"Expedition Parkour",
-		"subcats":	"Minecraft Version: 1.19.3 - 1.20.6, Type: Exploitless",
-		"primary_t":	126.547,
-		"players":	"HighOnAir",
-		"players_data":	[{
-				"name":	"HighOnAir",
-				"weblink":	"https://www.speedrun.com/users/HighOnAir",
-				"image":	"https://www.speedrun.com/static/user/x3qdq7ej/image.png?v=bdd9b9c"
-			}],
-		"weblink":	"https://www.speedrun.com/hhgn/runs/y2ov06wm"
 	}]
