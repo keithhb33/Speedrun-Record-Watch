@@ -1,4 +1,322 @@
 [{
+		"run_id":	"zx1d1vky",
+		"verified_epoch":	1797973646,
+		"verified_iso":	"2026-12-22T21:07:26Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"All Sports",
+		"level":	"",
+		"subcats":	"Copy: Digital, Version: 1.1.0",
+		"primary_t":	1186,
+		"players":	"Murasaki",
+		"players_data":	[{
+				"name":	"Murasaki",
+				"weblink":	"https://www.speedrun.com/users/Murasaki",
+				"image":	"https://www.speedrun.com/static/user/0jmgvwyj/image.png?v=f8d9cf4"
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/zx1d1vky"
+	}, {
+		"run_id":	"y9r1k2vy",
+		"verified_epoch":	1797973575,
+		"verified_iso":	"2026-12-22T21:06:15Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Opponents",
+		"level":	"Boxing",
+		"subcats":	"Copy: Digital, Version: 1.1.0, Difficulty: Strong",
+		"primary_t":	89,
+		"players":	"BlueJay7",
+		"players_data":	[{
+				"name":	"BlueJay7",
+				"weblink":	"https://www.speedrun.com/users/BlueJay7",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/y9r1k2vy"
+	}, {
+		"run_id":	"mk67ogvz",
+		"verified_epoch":	1797973541,
+		"verified_iso":	"2026-12-22T21:05:41Z",
+		"game":	"Sker Ritual",
+		"game_cover":	"https://www.speedrun.com/static/game/76r3z246/cover.png?v=7bd1bf0",
+		"category":	"Complete Round 20 (Pistol)",
+		"level":	"Tides of Terror",
+		"subcats":	"Difficulty: Normal+, Player count: Two",
+		"primary_t":	973,
+		"players":	"Petekkstacy, SuPR_Xe",
+		"players_data":	[{
+				"name":	"Petekkstacy",
+				"weblink":	"https://www.speedrun.com/users/Petekkstacy",
+				"image":	"https://www.speedrun.com/static/user/xyq61lm8/image.png?v=a4f8d94"
+			}, {
+				"name":	"SuPR_Xe",
+				"weblink":	"https://www.speedrun.com/users/SuPR_Xe",
+				"image":	"https://www.speedrun.com/static/user/j014zv3x/image.png?v=297da5c"
+			}],
+		"weblink":	"https://www.speedrun.com/sker_ritual/runs/mk67ogvz"
+	}, {
+		"run_id":	"zpj3k18z",
+		"verified_epoch":	1797973479,
+		"verified_iso":	"2026-12-22T21:04:39Z",
+		"game":	"World // Zero",
+		"game_cover":	"https://www.speedrun.com/static/game/m1zjp806/cover.png?v=21d924a",
+		"category":	"Duo",
+		"level":	"North Pole (Event)",
+		"subcats":	"Diff: Normal",
+		"primary_t":	67,
+		"players":	"WhokilledVail, Naps",
+		"players_data":	[{
+				"name":	"WhokilledVail",
+				"weblink":	"https://www.speedrun.com/users/WhokilledVail",
+				"image":	"https://www.speedrun.com/static/user/8lo97448/image.png?v=299c05e"
+			}, {
+				"name":	"Naps",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/world_zero/runs/zpj3k18z"
+	}, {
+		"run_id":	"yl8opqkz",
+		"verified_epoch":	1797973442,
+		"verified_iso":	"2026-12-22T21:04:02Z",
+		"game":	"Sker Ritual",
+		"game_cover":	"https://www.speedrun.com/static/game/76r3z246/cover.png?v=7bd1bf0",
+		"category":	"Main Quest (Any%)",
+		"level":	"House of the Damned",
+		"subcats":	"Difficulty: Normal+, Player count: Two",
+		"primary_t":	149,
+		"players":	"Petekkstacy, SuPR_Xe",
+		"players_data":	[{
+				"name":	"Petekkstacy",
+				"weblink":	"https://www.speedrun.com/users/Petekkstacy",
+				"image":	"https://www.speedrun.com/static/user/xyq61lm8/image.png?v=a4f8d94"
+			}, {
+				"name":	"SuPR_Xe",
+				"weblink":	"https://www.speedrun.com/users/SuPR_Xe",
+				"image":	"https://www.speedrun.com/static/user/j014zv3x/image.png?v=297da5c"
+			}],
+		"weblink":	"https://www.speedrun.com/sker_ritual/runs/yl8opqkz"
+	}, {
+		"run_id":	"y4d2jeny",
+		"verified_epoch":	1797973212,
+		"verified_iso":	"2026-12-22T21:00:12Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
+		"category":	"Extra Locks%",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Set Seed, Sub-category: Any% Glitchless, Difficulty: No Granny, Grandpa: No Grandpa",
+		"primary_t":	43.867,
+		"players":	"ogbuda",
+		"players_data":	[{
+				"name":	"ogbuda",
+				"weblink":	"https://www.speedrun.com/users/ogbuda",
+				"image":	"https://www.speedrun.com/static/user/j4e0wndx/image.png?v=39e0f14"
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/y4d2jeny"
+	}, {
+		"run_id":	"y9rndg2y",
+		"verified_epoch":	1797972991,
+		"verified_iso":	"2026-12-22T20:56:31Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
+		"category":	"ve1.8",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Set Seed, Sub-category: Any% Glitched, Difficulty: Extreme, Grandpa: No Grandpa, Ending: Cellar Ending",
+		"primary_t":	38.833,
+		"players":	"sprut1kkkk",
+		"players_data":	[{
+				"name":	"sprut1kkkk",
+				"weblink":	"https://www.speedrun.com/users/sprut1kkkk",
+				"image":	"https://www.speedrun.com/static/user/8wglnwqx/image.png?v=121138a"
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/y9rndg2y"
+	}, {
+		"run_id":	"y61r1lqm",
+		"verified_epoch":	1797972920,
+		"verified_iso":	"2026-12-22T20:55:20Z",
+		"game":	"Star Wars: Battlefront II",
+		"game_cover":	"https://www.speedrun.com/static/game/j1neg91p/cover.png?v=cbfde33",
+		"category":	"Dagobah",
+		"level":	"Search All IL Times Here",
+		"subcats":	"Dagobah: DLC: Assault, Version: CC",
+		"primary_t":	470.15,
+		"players":	"Kazumus",
+		"players_data":	[{
+				"name":	"Kazumus",
+				"weblink":	"https://www.speedrun.com/users/Kazumus",
+				"image":	"https://www.speedrun.com/static/user/jmzd73ex/image.png?v=8c4b28c"
+			}],
+		"weblink":	"https://www.speedrun.com/swbf2/runs/y61r1lqm"
+	}, {
+		"run_id":	"y616gr1m",
+		"verified_epoch":	1797972675,
+		"verified_iso":	"2026-12-22T20:51:15Z",
+		"game":	"The Amazing Digital Circus: Tribute Game",
+		"game_cover":	"https://www.speedrun.com/static/game/m1m7z041/cover.png?v=fd67182",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"Glitches: Glitched",
+		"primary_t":	54.828,
+		"players":	"Freax",
+		"players_data":	[{
+				"name":	"Freax",
+				"weblink":	"https://www.speedrun.com/users/Freax",
+				"image":	"https://www.speedrun.com/static/user/j4p744dj/image.png?v=4d4b216"
+			}],
+		"weblink":	"https://www.speedrun.com/The_Amazing_Digital_Circus_Tribute_Game/runs/y616gr1m"
+	}, {
+		"run_id":	"yw90n99m",
+		"verified_epoch":	1797972570,
+		"verified_iso":	"2026-12-22T20:49:30Z",
+		"game":	"Super Mario Galaxy 2",
+		"game_cover":	"https://www.speedrun.com/static/game/kdkzlgdm/cover.png?v=5955170",
+		"category":	"Single Star",
+		"level":	"Sky Station Galaxy",
+		"subcats":	"Star: Peewee Piranha's Temper Tantrum, Character: Luigi, Mode: 1P, Modified: Modded, Release: Original",
+		"primary_t":	89.25,
+		"players":	"lunar_bong",
+		"players_data":	[{
+				"name":	"lunar_bong",
+				"weblink":	"https://www.speedrun.com/users/lunar_bong",
+				"image":	"https://www.speedrun.com/static/user/8wgqer4x/image.png?v=063b199"
+			}],
+		"weblink":	"https://www.speedrun.com/smg2/runs/yw90n99m"
+	}, {
+		"run_id":	"m7k804wz",
+		"verified_epoch":	1797972487,
+		"verified_iso":	"2026-12-22T20:48:07Z",
+		"game":	"Devil May Cry",
+		"game_cover":	"https://www.speedrun.com/static/game/xldegn13/cover.png?v=8e6fe40",
+		"category":	"Low%",
+		"level":	"",
+		"subcats":	"Difficulty: Hard, Costume: Super Dante",
+		"primary_t":	2846,
+		"players":	"abbyy",
+		"players_data":	[{
+				"name":	"abbyy",
+				"weblink":	"https://www.speedrun.com/users/abbyy",
+				"image":	"https://www.speedrun.com/static/user/jog7lolx/image.png?v=738ef34"
+			}],
+		"weblink":	"https://www.speedrun.com/dmc/runs/m7k804wz"
+	}, {
+		"run_id":	"zg5v5k0y",
+		"verified_epoch":	1797972400,
+		"verified_iso":	"2026-12-22T20:46:40Z",
+		"game":	"Star Wars: Battlefront II",
+		"game_cover":	"https://www.speedrun.com/static/game/j1neg91p/cover.png?v=cbfde33",
+		"category":	"Kashyyyk",
+		"level":	"Search All IL Times Here",
+		"subcats":	"Kashyyyk: DLC: Assault, Version: CC",
+		"primary_t":	470.283,
+		"players":	"Kazumus",
+		"players_data":	[{
+				"name":	"Kazumus",
+				"weblink":	"https://www.speedrun.com/users/Kazumus",
+				"image":	"https://www.speedrun.com/static/user/jmzd73ex/image.png?v=8c4b28c"
+			}],
+		"weblink":	"https://www.speedrun.com/swbf2/runs/zg5v5k0y"
+	}, {
+		"run_id":	"z1e8vogy",
+		"verified_epoch":	1797972302,
+		"verified_iso":	"2026-12-22T20:45:02Z",
+		"game":	"Guns of Eschaton",
+		"game_cover":	"https://www.speedrun.com/static/game/m1m7oe31/cover.png?v=fa10c57",
+		"category":	"Damnation",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	4235,
+		"players":	"PierreCHT",
+		"players_data":	[{
+				"name":	"PierreCHT",
+				"weblink":	"https://www.speedrun.com/users/PierreCHT",
+				"image":	"https://www.speedrun.com/static/user/jmo2e5z8/image.png?v=7d07fd8"
+			}],
+		"weblink":	"https://www.speedrun.com/Guns_of_Eschaton/runs/z1e8vogy"
+	}, {
+		"run_id":	"z0g6838y",
+		"verified_epoch":	1797971997,
+		"verified_iso":	"2026-12-22T20:39:57Z",
+		"game":	"Roblox: Isle 10",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gk45o1/cover.png?v=35fc034",
+		"category":	"Orbit I",
+		"level":	"",
+		"subcats":	"Player Count: 1P, Portals: Panel, Version: Isle 10.3",
+		"primary_t":	16.223,
+		"players":	"Cyrtoro",
+		"players_data":	[{
+				"name":	"Cyrtoro",
+				"weblink":	"https://www.speedrun.com/users/Cyrtoro",
+				"image":	"https://www.speedrun.com/static/user/x351kd7j/image.png?v=c1f0beb"
+			}],
+		"weblink":	"https://www.speedrun.com/roblox_isle_10/runs/z0g6838y"
+	}, {
+		"run_id":	"y61r15qm",
+		"verified_epoch":	1797971863,
+		"verified_iso":	"2026-12-22T20:37:43Z",
+		"game":	"Star Wars: Battlefront II",
+		"game_cover":	"https://www.speedrun.com/static/game/j1neg91p/cover.png?v=cbfde33",
+		"category":	"Polis Massa",
+		"level":	"Search All IL Times Here",
+		"subcats":	"Polis Massa: DLC: Assault, Version: CC",
+		"primary_t":	502.983,
+		"players":	"Kazumus",
+		"players_data":	[{
+				"name":	"Kazumus",
+				"weblink":	"https://www.speedrun.com/users/Kazumus",
+				"image":	"https://www.speedrun.com/static/user/jmzd73ex/image.png?v=8c4b28c"
+			}],
+		"weblink":	"https://www.speedrun.com/swbf2/runs/y61r15qm"
+	}, {
+		"run_id":	"zx16lqgy",
+		"verified_epoch":	1797971843,
+		"verified_iso":	"2026-12-22T20:37:23Z",
+		"game":	"Pokémon Crystal",
+		"game_cover":	"https://www.speedrun.com/static/game/pdv22k6w/cover.png?v=b95a718",
+		"category":	"Manipless",
+		"level":	"",
+		"subcats":	"Language: ENG",
+		"primary_t":	11794,
+		"players":	"nerdynerd32",
+		"players_data":	[{
+				"name":	"nerdynerd32",
+				"weblink":	"https://www.speedrun.com/users/nerdynerd32",
+				"image":	"https://www.speedrun.com/static/user/x7q1y268/image.png?v=1920df1"
+			}],
+		"weblink":	"https://www.speedrun.com/pkmncrystal/runs/zx16lqgy"
+	}, {
+		"run_id":	"z0g6854y",
+		"verified_epoch":	1797971822,
+		"verified_iso":	"2026-12-22T20:37:02Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Valencia",
+		"subcats":	"Game Experience: Arcade, Length: Time Trial, Weather: Dry",
+		"primary_t":	82.503,
+		"players":	"JTH_SD",
+		"players_data":	[{
+				"name":	"JTH_SD",
+				"weblink":	"https://www.speedrun.com/users/JTH_SD",
+				"image":	"https://www.speedrun.com/static/user/8go3vq1x/image.png?v=92750c8"
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/z0g6854y"
+	}, {
+		"run_id":	"z5q0ljgz",
+		"verified_epoch":	1797971738,
+		"verified_iso":	"2026-12-22T20:35:38Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Portimão",
+		"subcats":	"Game Experience: Arcade, Length: Time Trial, Weather: Dry",
+		"primary_t":	88.8,
+		"players":	"JTH_SD",
+		"players_data":	[{
+				"name":	"JTH_SD",
+				"weblink":	"https://www.speedrun.com/users/JTH_SD",
+				"image":	"https://www.speedrun.com/static/user/8go3vq1x/image.png?v=92750c8"
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/z5q0ljgz"
+	}, {
 		"run_id":	"mk67o3vz",
 		"verified_epoch":	1797971663,
 		"verified_iso":	"2026-12-22T20:34:23Z",
@@ -2249,6 +2567,23 @@
 				"image":	"https://www.speedrun.com/static/user/8wqmlq38/image.png?v=409f600"
 			}],
 		"weblink":	"https://www.speedrun.com/The_Amazing_Digital_Circus_Tribute_Game/runs/z0g6qn9y"
+	}, {
+		"run_id":	"zpj3xwxz",
+		"verified_epoch":	1797962755,
+		"verified_iso":	"2026-12-22T18:05:55Z",
+		"game":	"The Amazing Digital Circus: Tribute Game",
+		"game_cover":	"https://www.speedrun.com/static/game/m1m7z041/cover.png?v=fd67182",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"Glitches: Glitched",
+		"primary_t":	57.52,
+		"players":	"TheXV1",
+		"players_data":	[{
+				"name":	"TheXV1",
+				"weblink":	"https://www.speedrun.com/users/TheXV1",
+				"image":	"https://www.speedrun.com/static/user/8dwp675j/image.png?v=b051843"
+			}],
+		"weblink":	"https://www.speedrun.com/The_Amazing_Digital_Circus_Tribute_Game/runs/zpj3xwxz"
 	}, {
 		"run_id":	"m3pnj34z",
 		"verified_epoch":	1797962623,
@@ -15840,837 +16175,4 @@
 				"image":	""
 			}],
 		"weblink":	"https://www.speedrun.com/sml2/runs/y2odxrwm"
-	}, {
-		"run_id":	"z1e8l27y",
-		"verified_epoch":	1797887236,
-		"verified_iso":	"2026-12-21T21:07:16Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Bells above the Clouds",
-		"subcats":	"",
-		"primary_t":	31,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/z1e8l27y"
-	}, {
-		"run_id":	"y9rn8ley",
-		"verified_epoch":	1797887207,
-		"verified_iso":	"2026-12-21T21:06:47Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Cloud Anchor Harbour",
-		"subcats":	"",
-		"primary_t":	26,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/y9rn8ley"
-	}, {
-		"run_id":	"zpj3w2xz",
-		"verified_epoch":	1797887172,
-		"verified_iso":	"2026-12-21T21:06:12Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Sails of the Tailwind",
-		"subcats":	"",
-		"primary_t":	31,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/zpj3w2xz"
-	}, {
-		"run_id":	"zg5xedey",
-		"verified_epoch":	1797887140,
-		"verified_iso":	"2026-12-21T21:05:40Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Courier Rings",
-		"subcats":	"",
-		"primary_t":	31,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/zg5xedey"
-	}, {
-		"run_id":	"yl8o6enz",
-		"verified_epoch":	1797887118,
-		"verified_iso":	"2026-12-21T21:05:18Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Sky Express",
-		"subcats":	"",
-		"primary_t":	29,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/yl8o6enz"
-	}, {
-		"run_id":	"yj012xdz",
-		"verified_epoch":	1797887095,
-		"verified_iso":	"2026-12-21T21:04:55Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Gardens Above the Storm",
-		"subcats":	"",
-		"primary_t":	27,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/yj012xdz"
-	}, {
-		"run_id":	"znnov77z",
-		"verified_epoch":	1797887068,
-		"verified_iso":	"2026-12-21T21:04:28Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Cannon Above the Clouds",
-		"subcats":	"",
-		"primary_t":	26,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/znnov77z"
-	}, {
-		"run_id":	"y9rn6kry",
-		"verified_epoch":	1797887047,
-		"verified_iso":	"2026-12-21T21:04:07Z",
-		"game":	"Our Empire Remake",
-		"game_cover":	"https://www.speedrun.com/static/game/j1n4rzl6/cover.png?v=a9a2f3d",
-		"category":	"Form Nation",
-		"level":	"",
-		"subcats":	"Formable Nations: Greater Russia, All Territories?: Any%",
-		"primary_t":	2.05,
-		"players":	"Canescupguy2",
-		"players_data":	[{
-				"name":	"Canescupguy2",
-				"weblink":	"https://www.speedrun.com/users/Canescupguy2",
-				"image":	"https://www.speedrun.com/static/user/xknz24kx/image.png?v=231d0a3"
-			}],
-		"weblink":	"https://www.speedrun.com/our_empire_re/runs/y9rn6kry"
-	}, {
-		"run_id":	"yvd2pqoy",
-		"verified_epoch":	1797887045,
-		"verified_iso":	"2026-12-21T21:04:05Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Morok: Heart of the Storm",
-		"subcats":	"",
-		"primary_t":	118,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/yvd2pqoy"
-	}, {
-		"run_id":	"z0g6jo9y",
-		"verified_epoch":	1797886978,
-		"verified_iso":	"2026-12-21T21:02:58Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Where Wind is Born",
-		"subcats":	"",
-		"primary_t":	33,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/z0g6jo9y"
-	}, {
-		"run_id":	"m3pnq6dz",
-		"verified_epoch":	1797886929,
-		"verified_iso":	"2026-12-21T21:02:09Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Letters Without Addresses",
-		"subcats":	"",
-		"primary_t":	35,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/m3pnq6dz"
-	}, {
-		"run_id":	"mrg4lngz",
-		"verified_epoch":	1797886906,
-		"verified_iso":	"2026-12-21T21:01:46Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Lightning Catchers",
-		"subcats":	"",
-		"primary_t":	31,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/mrg4lngz"
-	}, {
-		"run_id":	"znnknq8z",
-		"verified_epoch":	1797886902,
-		"verified_iso":	"2026-12-21T21:01:42Z",
-		"game":	"Super Mario Land 2: 6 Golden Coins",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxkk51y/cover.png?v=9f649b6",
-		"category":	"Glitchless route",
-		"level":	"Macro 1 - Sewers",
-		"subcats":	"Specific Platform: BGB, IGT: 333",
-		"primary_t":	54.799,
-		"players":	"Sayre_mth",
-		"players_data":	[{
-				"name":	"Sayre_mth",
-				"weblink":	"https://www.speedrun.com/users/Sayre_mth",
-				"image":	"https://www.speedrun.com/static/user/j0neovw8/image.png?v=ca81b8e"
-			}],
-		"weblink":	"https://www.speedrun.com/sml2/runs/znnknq8z"
-	}, {
-		"run_id":	"mk6705xz",
-		"verified_epoch":	1797886880,
-		"verified_iso":	"2026-12-21T21:01:20Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Racing the Thunder",
-		"subcats":	"",
-		"primary_t":	25,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/mk6705xz"
-	}, {
-		"run_id":	"y9rn83ey",
-		"verified_epoch":	1797886857,
-		"verified_iso":	"2026-12-21T21:00:57Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Memories of the Sky Ruins",
-		"subcats":	"",
-		"primary_t":	30,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/y9rn83ey"
-	}, {
-		"run_id":	"meq9l40m",
-		"verified_epoch":	1797886820,
-		"verified_iso":	"2026-12-21T21:00:20Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
-		"category":	"ve1.0",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: v1.2/v1.3, Seed System: Set Seed, Difficulty: Impossible, Grandpa: No Grandpa",
-		"primary_t":	18.783,
-		"players":	"GeneralRuckus",
-		"players_data":	[{
-				"name":	"GeneralRuckus",
-				"weblink":	"https://www.speedrun.com/users/GeneralRuckus",
-				"image":	"https://www.speedrun.com/static/user/j2e6p57j/image.png?v=c6167ed"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/meq9l40m"
-	}, {
-		"run_id":	"zg5xerey",
-		"verified_epoch":	1797886816,
-		"verified_iso":	"2026-12-21T21:00:16Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Three Forgotten Signals",
-		"subcats":	"",
-		"primary_t":	33,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/zg5xerey"
-	}, {
-		"run_id":	"yl8o6rnz",
-		"verified_epoch":	1797886785,
-		"verified_iso":	"2026-12-21T20:59:45Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Stormbound Isles",
-		"subcats":	"",
-		"primary_t":	24,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/yl8o6rnz"
-	}, {
-		"run_id":	"yvd2pooy",
-		"verified_epoch":	1797886711,
-		"verified_iso":	"2026-12-21T20:58:31Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Morok: Copper Armor",
-		"subcats":	"",
-		"primary_t":	68,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/yvd2pooy"
-	}, {
-		"run_id":	"yd764r0y",
-		"verified_epoch":	1797886688,
-		"verified_iso":	"2026-12-21T20:58:08Z",
-		"game":	"Super Mario Land 2: 6 Golden Coins",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxkk51y/cover.png?v=9f649b6",
-		"category":	"small Mario",
-		"level":	"Tree 4 - Bees",
-		"subcats":	"Specific Platform: Nintendo Switch, IGT: 329",
-		"primary_t":	57.762,
-		"players":	"MisterSensitive",
-		"players_data":	[{
-				"name":	"MisterSensitive",
-				"weblink":	"https://www.speedrun.com/users/MisterSensitive",
-				"image":	"https://www.speedrun.com/static/user/xz2299rx/image.png?v=a12a7a6"
-			}],
-		"weblink":	"https://www.speedrun.com/sml2/runs/yd764r0y"
-	}, {
-		"run_id":	"y2ovg75m",
-		"verified_epoch":	1797886629,
-		"verified_iso":	"2026-12-21T20:57:09Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"The Mail Express's Last Run",
-		"subcats":	"",
-		"primary_t":	39,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/y2ovg75m"
-	}, {
-		"run_id":	"m7kgwkwz",
-		"verified_epoch":	1797886603,
-		"verified_iso":	"2026-12-21T20:56:43Z",
-		"game":	"Granny: Chapter Two (PC)",
-		"game_cover":	"https://www.speedrun.com/static/game/ldej3kn1/cover.png?v=fcaedb6",
-		"category":	"Extreme",
-		"level":	"",
-		"subcats":	"Version: v1.1.7, Sub-category: Any% Glitchless, Ending: Helicopter Ending",
-		"primary_t":	185.325,
-		"players":	"FMT-yueyue",
-		"players_data":	[{
-				"name":	"FMT-yueyue",
-				"weblink":	"https://www.speedrun.com/users/FMT-yueyue",
-				"image":	"https://www.speedrun.com/static/user/xko3g528/image.png?v=fb97f8c"
-			}],
-		"weblink":	"https://www.speedrun.com/granny_2_pc/runs/m7kgwkwz"
-	}, {
-		"run_id":	"y87v6e1z",
-		"verified_epoch":	1797886586,
-		"verified_iso":	"2026-12-21T20:56:26Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Foundry at Sunset",
-		"subcats":	"",
-		"primary_t":	36,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/y87v6e1z"
-	}, {
-		"run_id":	"yl8o7krz",
-		"verified_epoch":	1797886571,
-		"verified_iso":	"2026-12-21T20:56:11Z",
-		"game":	"ANTONBLAST",
-		"game_cover":	"https://www.speedrun.com/static/game/yd4k3zk6/cover.png?v=75b4ce4",
-		"category":	"Any%",
-		"level":	"Boiler City",
-		"subcats":	"Game Version: v1.2.10, Playable Character: Anton/Annie, Difficulty: Normal",
-		"primary_t":	131.883,
-		"players":	"Vaipperi",
-		"players_data":	[{
-				"name":	"Vaipperi",
-				"weblink":	"https://www.speedrun.com/users/Vaipperi",
-				"image":	"https://www.speedrun.com/static/user/8q549od8/image.png?v=4e92702"
-			}],
-		"weblink":	"https://www.speedrun.com/antonblast/runs/yl8o7krz"
-	}, {
-		"run_id":	"z0g6j7ey",
-		"verified_epoch":	1797886559,
-		"verified_iso":	"2026-12-21T20:55:59Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Mystery of the Dry Canal",
-		"subcats":	"",
-		"primary_t":	35,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/z0g6j7ey"
-	}, {
-		"run_id":	"yow9jq7z",
-		"verified_epoch":	1797886552,
-		"verified_iso":	"2026-12-21T20:55:52Z",
-		"game":	"Destiny 2 Portal",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxynwv6/cover.png?v=862b49d",
-		"category":	"Fireteam Ops",
-		"level":	"",
-		"subcats":	"Difficulty: Grandmaster, Modifiers: Yes, Activity: The Sunless Cell, Player Count: Solo, Expansion: Monument of Triumph",
-		"primary_t":	502.6,
-		"players":	"REKTZ",
-		"players_data":	[{
-				"name":	"REKTZ",
-				"weblink":	"https://www.speedrun.com/users/REKTZ",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/destiny2portal/runs/yow9jq7z"
-	}, {
-		"run_id":	"y2ovg79m",
-		"verified_epoch":	1797886532,
-		"verified_iso":	"2026-12-21T20:55:32Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Clocks that Climb",
-		"subcats":	"",
-		"primary_t":	44,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/y2ovg79m"
-	}, {
-		"run_id":	"y4d2ordy",
-		"verified_epoch":	1797886493,
-		"verified_iso":	"2026-12-21T20:54:53Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Conveyor Mail",
-		"subcats":	"",
-		"primary_t":	23,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/y4d2ordy"
-	}, {
-		"run_id":	"z5q0prnz",
-		"verified_epoch":	1797886472,
-		"verified_iso":	"2026-12-21T20:54:32Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Heart of the Waterwheels",
-		"subcats":	"",
-		"primary_t":	29,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/z5q0prnz"
-	}, {
-		"run_id":	"mk670g1z",
-		"verified_epoch":	1797886449,
-		"verified_iso":	"2026-12-21T20:54:09Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Above the City Rooftops",
-		"subcats":	"",
-		"primary_t":	46,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/mk670g1z"
-	}, {
-		"run_id":	"yj03q1nz",
-		"verified_epoch":	1797886434,
-		"verified_iso":	"2026-12-21T20:53:54Z",
-		"game":	"Super Mario Land 2: 6 Golden Coins",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxkk51y/cover.png?v=9f649b6",
-		"category":	"unrestricted*",
-		"level":	"Tree 4 - Bees",
-		"subcats":	"Specific Platform: Nintendo Switch, IGT: 335",
-		"primary_t":	53.794,
-		"players":	"MisterSensitive",
-		"players_data":	[{
-				"name":	"MisterSensitive",
-				"weblink":	"https://www.speedrun.com/users/MisterSensitive",
-				"image":	"https://www.speedrun.com/static/user/xz2299rx/image.png?v=a12a7a6"
-			}],
-		"weblink":	"https://www.speedrun.com/sml2/runs/yj03q1nz"
-	}, {
-		"run_id":	"yd79jrjy",
-		"verified_epoch":	1797886412,
-		"verified_iso":	"2026-12-21T20:53:32Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Morok: Stolen Wind",
-		"subcats":	"",
-		"primary_t":	31,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/yd79jrjy"
-	}, {
-		"run_id":	"yl8o6qrz",
-		"verified_epoch":	1797886388,
-		"verified_iso":	"2026-12-21T20:53:08Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"A Spark in the Sealed Valley",
-		"subcats":	"",
-		"primary_t":	29,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/yl8o6qrz"
-	}, {
-		"run_id":	"znnov13z",
-		"verified_epoch":	1797886365,
-		"verified_iso":	"2026-12-21T20:52:45Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Headwind Mills",
-		"subcats":	"",
-		"primary_t":	29,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/znnov13z"
-	}, {
-		"run_id":	"yvd2p16y",
-		"verified_epoch":	1797886336,
-		"verified_iso":	"2026-12-21T20:52:16Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Bell Bridges",
-		"subcats":	"",
-		"primary_t":	29,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/yvd2p16y"
-	}, {
-		"run_id":	"y9rn32ky",
-		"verified_epoch":	1797886262,
-		"verified_iso":	"2026-12-21T20:51:02Z",
-		"game":	"MX vs. ATV Untamed",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2e353d/cover.png?v=3d398f6",
-		"category":	"Fast Lap",
-		"level":	"Lakewood - B Opencross(360/PS3)",
-		"subcats":	"Vehicle: Trophy Truck",
-		"primary_t":	201.63,
-		"players":	"HappyWaffle7",
-		"players_data":	[{
-				"name":	"HappyWaffle7",
-				"weblink":	"https://www.speedrun.com/users/HappyWaffle7",
-				"image":	"https://www.speedrun.com/static/user/819er6rx/image.png?v=5a680f2"
-			}],
-		"weblink":	"https://www.speedrun.com/mx_vs_atv_untamed/runs/y9rn32ky"
-	}, {
-		"run_id":	"m3pn51dz",
-		"verified_epoch":	1797886260,
-		"verified_iso":	"2026-12-21T20:51:00Z",
-		"game":	"MX vs. ATV Untamed",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2e353d/cover.png?v=3d398f6",
-		"category":	"Fast Lap",
-		"level":	"Pine Lakes Opencross(360/PS3)",
-		"subcats":	"Vehicle: Orv Sport",
-		"primary_t":	117.24,
-		"players":	"HappyWaffle7",
-		"players_data":	[{
-				"name":	"HappyWaffle7",
-				"weblink":	"https://www.speedrun.com/users/HappyWaffle7",
-				"image":	"https://www.speedrun.com/static/user/819er6rx/image.png?v=5a680f2"
-			}],
-		"weblink":	"https://www.speedrun.com/mx_vs_atv_untamed/runs/m3pn51dz"
-	}, {
-		"run_id":	"y2ov535m",
-		"verified_epoch":	1797886258,
-		"verified_iso":	"2026-12-21T20:50:58Z",
-		"game":	"MX vs. ATV Untamed",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2e353d/cover.png?v=3d398f6",
-		"category":	"Fast Lap",
-		"level":	"Copper Valley National(360/PS3)",
-		"subcats":	"Vehicle: Mx",
-		"primary_t":	122.85,
-		"players":	"HappyWaffle7",
-		"players_data":	[{
-				"name":	"HappyWaffle7",
-				"weblink":	"https://www.speedrun.com/users/HappyWaffle7",
-				"image":	"https://www.speedrun.com/static/user/819er6rx/image.png?v=5a680f2"
-			}],
-		"weblink":	"https://www.speedrun.com/mx_vs_atv_untamed/runs/y2ov535m"
-	}, {
-		"run_id":	"zqlrl49y",
-		"verified_epoch":	1797886237,
-		"verified_iso":	"2026-12-21T20:50:37Z",
-		"game":	"Granny: Chapter Two (PC)",
-		"game_cover":	"https://www.speedrun.com/static/game/ldej3kn1/cover.png?v=fcaedb6",
-		"category":	"Hard",
-		"level":	"",
-		"subcats":	"Version: v1.2+, Sub-category: Any%, Ending: Door Ending",
-		"primary_t":	191.4,
-		"players":	"SpeedKing468",
-		"players_data":	[{
-				"name":	"SpeedKing468",
-				"weblink":	"https://www.speedrun.com/users/SpeedKing468",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/granny_2_pc/runs/zqlrl49y"
-	}, {
-		"run_id":	"m3pnqn4z",
-		"verified_epoch":	1797886230,
-		"verified_iso":	"2026-12-21T20:50:30Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Skyroot Gardens",
-		"subcats":	"",
-		"primary_t":	25,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/m3pnqn4z"
-	}, {
-		"run_id":	"z5q0p0nz",
-		"verified_epoch":	1797886212,
-		"verified_iso":	"2026-12-21T20:50:12Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Lightning Bridges",
-		"subcats":	"",
-		"primary_t":	19,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/z5q0p0nz"
-	}, {
-		"run_id":	"mrg4l4dz",
-		"verified_epoch":	1797886184,
-		"verified_iso":	"2026-12-21T20:49:44Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"Singing Slopes",
-		"subcats":	"",
-		"primary_t":	17,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/mrg4l4dz"
-	}, {
-		"run_id":	"y4d2o3ny",
-		"verified_epoch":	1797886163,
-		"verified_iso":	"2026-12-21T20:49:23Z",
-		"game":	"THE DOG Island",
-		"game_cover":	"https://www.speedrun.com/static/game/9dow7we1/cover.png?v=48b09a1",
-		"category":	"Racing",
-		"level":	"Minigames",
-		"subcats":	"Racing Level: Lake",
-		"primary_t":	36.9,
-		"players":	"Coley",
-		"players_data":	[{
-				"name":	"Coley",
-				"weblink":	"https://www.speedrun.com/users/Coley",
-				"image":	"https://www.speedrun.com/static/user/j4r7vdl8/image.png?v=caf4f96"
-			}],
-		"weblink":	"https://www.speedrun.com/the_dog_island/runs/y4d2o3ny"
-	}, {
-		"run_id":	"m7k808ez",
-		"verified_epoch":	1797886161,
-		"verified_iso":	"2026-12-21T20:49:21Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"A Letter at World's End",
-		"subcats":	"",
-		"primary_t":	17,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/m7k808ez"
-	}, {
-		"run_id":	"zpj3w3gz",
-		"verified_epoch":	1797886012,
-		"verified_iso":	"2026-12-21T20:46:52Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Difficulty: Hard",
-		"primary_t":	3064,
-		"players":	"Legion",
-		"players_data":	[{
-				"name":	"Legion",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/zpj3w3gz"
-	}, {
-		"run_id":	"z5q0p7gz",
-		"verified_epoch":	1797885971,
-		"verified_iso":	"2026-12-21T20:46:11Z",
-		"game":	"THE DOG Island",
-		"game_cover":	"https://www.speedrun.com/static/game/9dow7we1/cover.png?v=48b09a1",
-		"category":	"Racing",
-		"level":	"Minigames",
-		"subcats":	"Racing Level: Forest",
-		"primary_t":	44.33,
-		"players":	"Coley",
-		"players_data":	[{
-				"name":	"Coley",
-				"weblink":	"https://www.speedrun.com/users/Coley",
-				"image":	"https://www.speedrun.com/static/user/j4r7vdl8/image.png?v=caf4f96"
-			}],
-		"weblink":	"https://www.speedrun.com/the_dog_island/runs/z5q0p7gz"
-	}, {
-		"run_id":	"zg5xexdy",
-		"verified_epoch":	1797885916,
-		"verified_iso":	"2026-12-21T20:45:16Z",
-		"game":	"Stormtail",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkvroe1/cover.png?v=ba4f1c9",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Difficulty: Easy",
-		"primary_t":	1947,
-		"players":	"Cmdr",
-		"players_data":	[{
-				"name":	"Cmdr",
-				"weblink":	"https://www.speedrun.com/users/Cmdr",
-				"image":	"https://www.speedrun.com/static/user/48g5vo7j/image.png?v=4436553"
-			}],
-		"weblink":	"https://www.speedrun.com/Stormtail/runs/zg5xexdy"
-	}, {
-		"run_id":	"mrg4rv4z",
-		"verified_epoch":	1797885887,
-		"verified_iso":	"2026-12-21T20:44:47Z",
-		"game":	"10 Million Pixels",
-		"game_cover":	"https://www.speedrun.com/static/game/4d7peegd/cover.png?v=1a6c3a1",
-		"category":	"Low%",
-		"level":	"",
-		"subcats":	"Glitch Rules: Glitchless",
-		"primary_t":	241.364,
-		"players":	"momb",
-		"players_data":	[{
-				"name":	"momb",
-				"weblink":	"https://www.speedrun.com/users/momb",
-				"image":	"https://www.speedrun.com/static/user/zx763g0j/image.png?v=ae92610"
-			}],
-		"weblink":	"https://www.speedrun.com/10_Million_Pixels/runs/mrg4rv4z"
-	}, {
-		"run_id":	"yj018vnz",
-		"verified_epoch":	1797885509,
-		"verified_iso":	"2026-12-21T20:38:29Z",
-		"game":	"Spooky's Jumpscare Mansion Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/9dokroo1/cover.png?v=6bbe32e",
-		"category":	"Glitchless (Story Mode)",
-		"level":	"",
-		"subcats":	"Rooms: 1 - 50, Patch: 3.3+",
-		"primary_t":	119.833,
-		"players":	"Luca0001",
-		"players_data":	[{
-				"name":	"Luca0001",
-				"weblink":	"https://www.speedrun.com/users/Luca0001",
-				"image":	"https://www.speedrun.com/static/user/xknql9mx/image.png?v=8ad5b77"
-			}],
-		"weblink":	"https://www.speedrun.com/sjsmce/runs/yj018vnz"
 	}]
