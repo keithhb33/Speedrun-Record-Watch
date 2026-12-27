@@ -1,4 +1,556 @@
 [{
+		"run_id":	"yd79v7qy",
+		"verified_epoch":	1798366073,
+		"verified_iso":	"2026-12-27T10:07:53Z",
+		"game":	"Queen's Domain",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2w85ed/cover.png?v=2b71ff5",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"Any% Subcategory: Restricted, Version: 1.01.08",
+		"primary_t":	2333,
+		"players":	"Evandar",
+		"players_data":	[{
+				"name":	"Evandar",
+				"weblink":	"https://www.speedrun.com/users/Evandar",
+				"image":	"https://www.speedrun.com/static/user/y8dy5wm8/image.png?v=9a161ad"
+			}],
+		"weblink":	"https://www.speedrun.com/Queens_Domain/runs/yd79v7qy"
+	}, {
+		"run_id":	"y2oxg6wm",
+		"verified_epoch":	1798366047,
+		"verified_iso":	"2026-12-27T10:07:27Z",
+		"game":	"Hydro Thunder Hurricane",
+		"game_cover":	"https://www.speedrun.com/static/game/pd0nwl1e/cover.png?v=d659e1f",
+		"category":	"Gauntlet",
+		"level":	"Area 51",
+		"subcats":	"Glitches: Glitchless",
+		"primary_t":	103.96,
+		"players":	"oAo_T4ore",
+		"players_data":	[{
+				"name":	"oAo_T4ore",
+				"weblink":	"https://www.speedrun.com/users/oAo_T4ore",
+				"image":	"https://www.speedrun.com/static/user/8r1706qj/image.png?v=ba23a18"
+			}],
+		"weblink":	"https://www.speedrun.com/hydro_thunder_hurricane/runs/y2oxg6wm"
+	}, {
+		"run_id":	"m3prqn4z",
+		"verified_epoch":	1798366043,
+		"verified_iso":	"2026-12-27T10:07:23Z",
+		"game":	"Foxo's Fun Schoolhouse",
+		"game_cover":	"https://www.speedrun.com/static/game/v1plzzz6/cover.png?v=17e580d",
+		"category":	"Classic 2.0",
+		"level":	"",
+		"subcats":	"Mode: Chaos",
+		"primary_t":	66.266,
+		"players":	"1nc00r3ctLOVE",
+		"players_data":	[{
+				"name":	"1nc00r3ctLOVE",
+				"weblink":	"https://www.speedrun.com/users/1nc00r3ctLOVE",
+				"image":	"https://www.speedrun.com/static/user/x7yo3k6x/image.png?v=c7fc738"
+			}],
+		"weblink":	"https://www.speedrun.com/Foxos_Fun_Schoolhouse/runs/m3prqn4z"
+	}, {
+		"run_id":	"zql1jn8y",
+		"verified_epoch":	1798366039,
+		"verified_iso":	"2026-12-27T10:07:19Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP Sprint",
+		"level":	"Canterbury Park",
+		"subcats":	"Game Experience: Arcade, Length: 25%, Weather: Dry",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/zql1jn8y"
+	}, {
+		"run_id":	"y4drovky",
+		"verified_epoch":	1798366030,
+		"verified_iso":	"2026-12-27T10:07:10Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP Sprint",
+		"level":	"Mont Lagard",
+		"subcats":	"Game Experience: Arcade, Length: 25%, Weather: Dry",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/y4drovky"
+	}, {
+		"run_id":	"m3prq8qz",
+		"verified_epoch":	1798366017,
+		"verified_iso":	"2026-12-27T10:06:57Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP Sprint",
+		"level":	"Borgo Caselle",
+		"subcats":	"Game Experience: Arcade, Length: 25%, Weather: Dry",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/m3prq8qz"
+	}, {
+		"run_id":	"z5qrpnez",
+		"verified_epoch":	1798365965,
+		"verified_iso":	"2026-12-27T10:06:05Z",
+		"game":	"S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition",
+		"game_cover":	"https://www.speedrun.com/static/game/m1z3m02d/cover.png?v=829c3b6",
+		"category":	"True Ending",
+		"level":	"",
+		"subcats":	"Difficulty: Master",
+		"primary_t":	5466,
+		"players":	"HexTree",
+		"players_data":	[{
+				"name":	"HexTree",
+				"weblink":	"https://www.speedrun.com/users/HexTree",
+				"image":	"https://www.speedrun.com/static/user/0jmwvwyx/image.png?v=92544a5"
+			}],
+		"weblink":	"https://www.speedrun.com/STALKER_Shadow_of_Chornobyl__Enhanced_Edition/runs/z5qrpnez"
+	}, {
+		"run_id":	"zqlg2vxy",
+		"verified_epoch":	1798365935,
+		"verified_iso":	"2026-12-27T10:05:35Z",
+		"game":	"Queen's Domain",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2w85ed/cover.png?v=2b71ff5",
+		"category":	"Ending 2",
+		"level":	"",
+		"subcats":	"Ending 2 Subcategory: Restricted, Version: 1.01.08",
+		"primary_t":	3056,
+		"players":	"CptBastos",
+		"players_data":	[{
+				"name":	"CptBastos",
+				"weblink":	"https://www.speedrun.com/users/CptBastos",
+				"image":	"https://www.speedrun.com/static/user/j5ee0zqj/image.png?v=4a0dcfb"
+			}],
+		"weblink":	"https://www.speedrun.com/Queens_Domain/runs/zqlg2vxy"
+	}, {
+		"run_id":	"zx1g3p8y",
+		"verified_epoch":	1798365934,
+		"verified_iso":	"2026-12-27T10:05:34Z",
+		"game":	"S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition",
+		"game_cover":	"https://www.speedrun.com/static/game/m1z3m02d/cover.png?v=829c3b6",
+		"category":	"True Ending",
+		"level":	"",
+		"subcats":	"Difficulty: Any",
+		"primary_t":	5466,
+		"players":	"HexTree",
+		"players_data":	[{
+				"name":	"HexTree",
+				"weblink":	"https://www.speedrun.com/users/HexTree",
+				"image":	"https://www.speedrun.com/static/user/0jmwvwyx/image.png?v=92544a5"
+			}],
+		"weblink":	"https://www.speedrun.com/STALKER_Shadow_of_Chornobyl__Enhanced_Edition/runs/zx1g3p8y"
+	}, {
+		"run_id":	"mrg1lw7z",
+		"verified_epoch":	1798365918,
+		"verified_iso":	"2026-12-27T10:05:18Z",
+		"game":	"Sker Ritual",
+		"game_cover":	"https://www.speedrun.com/static/game/76r3z246/cover.png?v=7bd1bf0",
+		"category":	"Complete Round 20",
+		"level":	"Ashes of Sker Hotel",
+		"subcats":	"Difficulty: Normal+, Player count: Three",
+		"primary_t":	612,
+		"players":	"Petekkstacy, SuPR_Xe, Wheeliebin",
+		"players_data":	[{
+				"name":	"Petekkstacy",
+				"weblink":	"https://www.speedrun.com/users/Petekkstacy",
+				"image":	"https://www.speedrun.com/static/user/xyq61lm8/image.png?v=a4f8d94"
+			}, {
+				"name":	"SuPR_Xe",
+				"weblink":	"https://www.speedrun.com/users/SuPR_Xe",
+				"image":	"https://www.speedrun.com/static/user/j014zv3x/image.png?v=297da5c"
+			}, {
+				"name":	"Wheeliebin",
+				"weblink":	"https://www.speedrun.com/users/Wheeliebin",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/sker_ritual/runs/mrg1lw7z"
+	}, {
+		"run_id":	"m7kd0jwz",
+		"verified_epoch":	1798365904,
+		"verified_iso":	"2026-12-27T10:05:04Z",
+		"game":	"S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition",
+		"game_cover":	"https://www.speedrun.com/static/game/m1z3m02d/cover.png?v=829c3b6",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"Difficulty: Master",
+		"primary_t":	5466,
+		"players":	"HexTree",
+		"players_data":	[{
+				"name":	"HexTree",
+				"weblink":	"https://www.speedrun.com/users/HexTree",
+				"image":	"https://www.speedrun.com/static/user/0jmwvwyx/image.png?v=92544a5"
+			}],
+		"weblink":	"https://www.speedrun.com/STALKER_Shadow_of_Chornobyl__Enhanced_Edition/runs/m7kd0jwz"
+	}, {
+		"run_id":	"y2oxg8jm",
+		"verified_epoch":	1798365894,
+		"verified_iso":	"2026-12-27T10:04:54Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
+		"category":	"ve1.8",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Random Seed, Sub-category: Any% Glitchless, Difficulty: No Granny, Grandpa: No Grandpa, Ending: Robot Ending",
+		"primary_t":	454.517,
+		"players":	"findersss",
+		"players_data":	[{
+				"name":	"findersss",
+				"weblink":	"https://www.speedrun.com/users/findersss",
+				"image":	"https://www.speedrun.com/static/user/j9ywv6ox/image.png?v=3838143"
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/y2oxg8jm"
+	}, {
+		"run_id":	"mk6g0x5z",
+		"verified_epoch":	1798365816,
+		"verified_iso":	"2026-12-27T10:03:36Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Canterbury Park",
+		"subcats":	"Game Experience: Pro, Length: Fastest Lap, Weather: Wet",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/mk6g0x5z"
+	}, {
+		"run_id":	"z1erl0ry",
+		"verified_epoch":	1798365805,
+		"verified_iso":	"2026-12-27T10:03:25Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Mont Lagard",
+		"subcats":	"Game Experience: Pro, Length: Fastest Lap, Weather: Wet",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/z1erl0ry"
+	}, {
+		"run_id":	"y9r98gny",
+		"verified_epoch":	1798365796,
+		"verified_iso":	"2026-12-27T10:03:16Z",
+		"game":	"S.T.A.L.K.E.R.: Shadow of Chornobyl - Enhanced Edition",
+		"game_cover":	"https://www.speedrun.com/static/game/m1z3m02d/cover.png?v=829c3b6",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"Difficulty: Any",
+		"primary_t":	5466,
+		"players":	"HexTree",
+		"players_data":	[{
+				"name":	"HexTree",
+				"weblink":	"https://www.speedrun.com/users/HexTree",
+				"image":	"https://www.speedrun.com/static/user/0jmwvwyx/image.png?v=92544a5"
+			}],
+		"weblink":	"https://www.speedrun.com/STALKER_Shadow_of_Chornobyl__Enhanced_Edition/runs/y9r98gny"
+	}, {
+		"run_id":	"yd7rjp0y",
+		"verified_epoch":	1798365794,
+		"verified_iso":	"2026-12-27T10:03:14Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Borgo Caselle",
+		"subcats":	"Game Experience: Pro, Length: Fastest Lap, Weather: Wet",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/yd7rjp0y"
+	}, {
+		"run_id":	"meq7ld8m",
+		"verified_epoch":	1798365784,
+		"verified_iso":	"2026-12-27T10:03:04Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Lusail",
+		"subcats":	"Game Experience: Pro, Length: Fastest Lap, Weather: Wet",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/meq7ld8m"
+	}, {
+		"run_id":	"yl8q623z",
+		"verified_epoch":	1798365713,
+		"verified_iso":	"2026-12-27T10:01:53Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Canterbury Park",
+		"subcats":	"Game Experience: Arcade, Length: Fastest Lap, Weather: Wet",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/yl8q623z"
+	}, {
+		"run_id":	"yj0g27nz",
+		"verified_epoch":	1798365699,
+		"verified_iso":	"2026-12-27T10:01:39Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Mont Lagard",
+		"subcats":	"Game Experience: Arcade, Length: Fastest Lap, Weather: Wet",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/yj0g27nz"
+	}, {
+		"run_id":	"yw9qr59m",
+		"verified_epoch":	1798365687,
+		"verified_iso":	"2026-12-27T10:01:27Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Borgo Caselle",
+		"subcats":	"Game Experience: Arcade, Length: Fastest Lap, Weather: Wet",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/yw9qr59m"
+	}, {
+		"run_id":	"znn1v5lz",
+		"verified_epoch":	1798365676,
+		"verified_iso":	"2026-12-27T10:01:16Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Lusail",
+		"subcats":	"Game Experience: Arcade, Length: Fastest Lap, Weather: Wet",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/znn1v5lz"
+	}, {
+		"run_id":	"y87d6nnz",
+		"verified_epoch":	1798365627,
+		"verified_iso":	"2026-12-27T10:00:27Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Canterbury Park",
+		"subcats":	"Game Experience: Pro, Length: Fastest Lap, Weather: Dry",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/y87d6nnz"
+	}, {
+		"run_id":	"y61d28jm",
+		"verified_epoch":	1798365616,
+		"verified_iso":	"2026-12-27T10:00:16Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Mont Lagard",
+		"subcats":	"Game Experience: Pro, Length: Fastest Lap, Weather: Dry",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/y61d28jm"
+	}, {
+		"run_id":	"y2oxgrwm",
+		"verified_epoch":	1798365603,
+		"verified_iso":	"2026-12-27T10:00:03Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Borgo Caselle",
+		"subcats":	"Game Experience: Pro, Length: Fastest Lap, Weather: Dry",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/y2oxgrwm"
+	}, {
+		"run_id":	"y87d6nwz",
+		"verified_epoch":	1798365564,
+		"verified_iso":	"2026-12-27T09:59:24Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Canterbury Park",
+		"subcats":	"Game Experience: Arcade, Length: Fastest Lap, Weather: Dry",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/y87d6nwz"
+	}, {
+		"run_id":	"y2oxgrjm",
+		"verified_epoch":	1798365552,
+		"verified_iso":	"2026-12-27T09:59:12Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Mont Lagard",
+		"subcats":	"Game Experience: Arcade, Length: Fastest Lap, Weather: Dry",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/y2oxgrjm"
+	}, {
+		"run_id":	"mk6g071z",
+		"verified_epoch":	1798365551,
+		"verified_iso":	"2026-12-27T09:59:11Z",
+		"game":	"Foxo's Fun Schoolhouse",
+		"game_cover":	"https://www.speedrun.com/static/game/v1plzzz6/cover.png?v=17e580d",
+		"category":	"Classic 2.0",
+		"level":	"",
+		"subcats":	"Mode: Normal",
+		"primary_t":	69.433,
+		"players":	"1nc00r3ctLOVE",
+		"players_data":	[{
+				"name":	"1nc00r3ctLOVE",
+				"weblink":	"https://www.speedrun.com/users/1nc00r3ctLOVE",
+				"image":	"https://www.speedrun.com/static/user/x7yo3k6x/image.png?v=c7fc738"
+			}],
+		"weblink":	"https://www.speedrun.com/Foxos_Fun_Schoolhouse/runs/mk6g071z"
+	}, {
+		"run_id":	"zql1j59y",
+		"verified_epoch":	1798365538,
+		"verified_iso":	"2026-12-27T09:58:58Z",
+		"game":	"MotoGP 26",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokxy71/cover.png?v=ef52874",
+		"category":	"MotoGP",
+		"level":	"Borgo Caselle",
+		"subcats":	"Game Experience: Arcade, Length: Fastest Lap, Weather: Dry",
+		"primary_t":	1,
+		"players":	"Not Applicable",
+		"players_data":	[{
+				"name":	"Not Applicable",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/MotoGP_26/runs/zql1j59y"
+	}, {
+		"run_id":	"yd7rwkwy",
+		"verified_epoch":	1798365085,
+		"verified_iso":	"2026-12-27T09:51:25Z",
+		"game":	"Survive and Kill the Killers in Area 51 Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/o6gk3o91/cover.png?v=3374452",
+		"category":	"All Papers",
+		"level":	"",
+		"subcats":	"All Papers: No Gamepass",
+		"primary_t":	153.033,
+		"players":	"Lord_Noob55555",
+		"players_data":	[{
+				"name":	"Lord_Noob55555",
+				"weblink":	"https://www.speedrun.com/users/Lord_Noob55555",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/saktkia51ce/runs/yd7rwkwy"
+	}, {
+		"run_id":	"y61d2p1m",
+		"verified_epoch":	1798364455,
+		"verified_iso":	"2026-12-27T09:40:55Z",
+		"game":	"Hello, Neighbor! Reborn",
+		"game_cover":	"https://www.speedrun.com/static/game/2689ll91/cover.png?v=67c95b0",
+		"category":	"Alpha 1 (Pre-Rewritten)",
+		"level":	"",
+		"subcats":	"Sub-Category: Any%, Version: 1.3",
+		"primary_t":	46.267,
+		"players":	"feelschadman",
+		"players_data":	[{
+				"name":	"feelschadman",
+				"weblink":	"https://www.speedrun.com/users/feelschadman",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/HNR/runs/y61d2p1m"
+	}, {
+		"run_id":	"y2oxg59m",
+		"verified_epoch":	1798364343,
+		"verified_iso":	"2026-12-27T09:39:03Z",
+		"game":	"PUKEY GODDESS SHOT TRICK",
+		"game_cover":	"https://www.speedrun.com/static/game/268p885d/cover.png?v=0fc04f2",
+		"category":	"Lussuria%",
+		"level":	"",
+		"subcats":	"New Game: New Game+, Difficulty: Strong",
+		"primary_t":	1872,
+		"players":	"Sad_C",
+		"players_data":	[{
+				"name":	"Sad_C",
+				"weblink":	"https://www.speedrun.com/users/Sad_C",
+				"image":	"https://www.speedrun.com/static/user/xkzn9o6x/image.png?v=e59fc68"
+			}],
+		"weblink":	"https://www.speedrun.com/PUKEY_GODDESS_SHOT_TRICK/runs/y2oxg59m"
+	}, {
+		"run_id":	"yj0gp03z",
+		"verified_epoch":	1798364235,
+		"verified_iso":	"2026-12-27T09:37:15Z",
+		"game":	"Hello Neighbor 2: Alternative Reality",
+		"game_cover":	"https://www.speedrun.com/static/game/nd274rr1/cover.png?v=e56d19a",
+		"category":	"Prototype 1",
+		"level":	"",
+		"subcats":	"Version: 1.0, Category: Any%",
+		"primary_t":	38.883,
+		"players":	"goopyy",
+		"players_data":	[{
+				"name":	"goopyy",
+				"weblink":	"https://www.speedrun.com/users/goopyy",
+				"image":	"https://www.speedrun.com/static/user/jo1oz00x/image.png?v=3b6ad6c"
+			}],
+		"weblink":	"https://www.speedrun.com/HN2AR/runs/yj0gp03z"
+	}, {
 		"run_id":	"y2ov8qwm",
 		"verified_epoch":	1798363944,
 		"verified_iso":	"2026-12-27T09:32:24Z",
@@ -20482,599 +21034,4 @@
 				"image":	"https://www.speedrun.com/static/user/68w59p48/image.png?v=a1d5e2d"
 			}],
 		"weblink":	"https://www.speedrun.com/Y2ROLL/runs/y9r9leny"
-	}, {
-		"run_id":	"zpj105gz",
-		"verified_epoch":	1798279611,
-		"verified_iso":	"2026-12-26T10:06:51Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Death Wind II",
-		"subcats":	"Machine: Fire Stingray, Version: 1.7.1, Shortcut: No",
-		"primary_t":	107.18,
-		"players":	"MKDSmaster91",
-		"players_data":	[{
-				"name":	"MKDSmaster91",
-				"weblink":	"https://www.speedrun.com/users/MKDSmaster91",
-				"image":	"https://www.speedrun.com/static/user/qj20opnx/image.png?v=60a92ec"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/zpj105gz"
-	}, {
-		"run_id":	"y9r92kvy",
-		"verified_epoch":	1798279608,
-		"verified_iso":	"2026-12-26T10:06:48Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Mirror Sand Storm II",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: No",
-		"primary_t":	100.38,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/y9r92kvy"
-	}, {
-		"run_id":	"yj0g4w3z",
-		"verified_epoch":	1798279603,
-		"verified_iso":	"2026-12-26T10:06:43Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Mirror Port Town II",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: Yes",
-		"primary_t":	119.32,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/yj0g4w3z"
-	}, {
-		"run_id":	"yvd1jv4y",
-		"verified_epoch":	1798279600,
-		"verified_iso":	"2026-12-26T10:06:40Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Mirror Port Town I",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: Yes",
-		"primary_t":	85.9,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/yvd1jv4y"
-	}, {
-		"run_id":	"m3proqwz",
-		"verified_epoch":	1798279596,
-		"verified_iso":	"2026-12-26T10:06:36Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Mirror Mute City I",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: No",
-		"primary_t":	99.66,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/m3proqwz"
-	}, {
-		"run_id":	"mk6g90vz",
-		"verified_epoch":	1798279593,
-		"verified_iso":	"2026-12-26T10:06:33Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Sand Storm II",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: No",
-		"primary_t":	91.97,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/mk6g90vz"
-	}, {
-		"run_id":	"z1er1lgy",
-		"verified_epoch":	1798279588,
-		"verified_iso":	"2026-12-26T10:06:28Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Big Blue II",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: No",
-		"primary_t":	102.86,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/z1er1lgy"
-	}, {
-		"run_id":	"yd7r3jwy",
-		"verified_epoch":	1798279585,
-		"verified_iso":	"2026-12-26T10:06:25Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Red Canyon II",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: No",
-		"primary_t":	115.37,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/yd7r3jwy"
-	}, {
-		"run_id":	"zg5g7evy",
-		"verified_epoch":	1798279581,
-		"verified_iso":	"2026-12-26T10:06:21Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Port Town II",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: Yes",
-		"primary_t":	119.42,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/zg5g7evy"
-	}, {
-		"run_id":	"m7k8j15z",
-		"verified_epoch":	1798279578,
-		"verified_iso":	"2026-12-26T10:06:18Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Mirror Big Blue",
-		"subcats":	"Machine: Fire Stingray, Version: 1.7.1, Shortcut: No",
-		"primary_t":	106.95,
-		"players":	"Yyukitoh",
-		"players_data":	[{
-				"name":	"Yyukitoh",
-				"weblink":	"https://www.speedrun.com/users/Yyukitoh",
-				"image":	"https://www.speedrun.com/static/user/8w37wvvj/image.png?v=0bb8666"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/m7k8j15z"
-	}, {
-		"run_id":	"m7k8g65z",
-		"verified_epoch":	1798279574,
-		"verified_iso":	"2026-12-26T10:06:14Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice Fast Lap",
-		"level":	"Classic Sand Ocean",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: No",
-		"primary_t":	30.28,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/m7k8g65z"
-	}, {
-		"run_id":	"z0g9v49y",
-		"verified_epoch":	1798279571,
-		"verified_iso":	"2026-12-26T10:06:11Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Port Town I",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: Yes",
-		"primary_t":	85.24,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/z0g9v49y"
-	}, {
-		"run_id":	"m3pge4dz",
-		"verified_epoch":	1798279568,
-		"verified_iso":	"2026-12-26T10:06:08Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Mute City IV",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: No",
-		"primary_t":	92.13,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/m3pge4dz"
-	}, {
-		"run_id":	"m7k5rj4z",
-		"verified_epoch":	1798279564,
-		"verified_iso":	"2026-12-26T10:06:04Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Mute City III",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: No",
-		"primary_t":	101.03,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/m7k5rj4z"
-	}, {
-		"run_id":	"zpjl7vxz",
-		"verified_epoch":	1798279561,
-		"verified_iso":	"2026-12-26T10:06:01Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Mute City II",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: No",
-		"primary_t":	102.89,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/zpjl7vxz"
-	}, {
-		"run_id":	"y87r5ldz",
-		"verified_epoch":	1798279558,
-		"verified_iso":	"2026-12-26T10:05:58Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Mute City I",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: No",
-		"primary_t":	100.92,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/y87r5ldz"
-	}, {
-		"run_id":	"z0g9v29y",
-		"verified_epoch":	1798279555,
-		"verified_iso":	"2026-12-26T10:05:55Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Practice",
-		"level":	"Mirror Death Wind I",
-		"subcats":	"Machine: Golden Fox, Version: 1.7.1, Shortcut: No",
-		"primary_t":	102.69,
-		"players":	"PLK20241",
-		"players_data":	[{
-				"name":	"PLK20241",
-				"weblink":	"https://www.speedrun.com/users/PLK20241",
-				"image":	"https://www.speedrun.com/static/user/8lr154v8/image.png?v=a55b3ea"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/z0g9v29y"
-	}, {
-		"run_id":	"yl8k8v2z",
-		"verified_epoch":	1798279552,
-		"verified_iso":	"2026-12-26T10:05:52Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Race",
-		"level":	"Classic Fire Field",
-		"subcats":	"Machine: Blue Falcon, Version: 1.7.1, Shortcut: No, Skyway: No, Lobby type: Private, KOs: 0 KOs, Meteor: None",
-		"primary_t":	176.68,
-		"players":	"TacoBurrito",
-		"players_data":	[{
-				"name":	"TacoBurrito",
-				"weblink":	"https://www.speedrun.com/users/TacoBurrito",
-				"image":	"https://www.speedrun.com/static/user/jm7gw2zj/image.png?v=e24d3a7"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/yl8k8v2z"
-	}, {
-		"run_id":	"yj0l067z",
-		"verified_epoch":	1798279549,
-		"verified_iso":	"2026-12-26T10:05:49Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Race",
-		"level":	"Classic Mute City II",
-		"subcats":	"Machine: Blue Falcon, Version: 1.7.1, Shortcut: No, Skyway: No, Lobby type: Private, KOs: 0 KOs, Meteor: None",
-		"primary_t":	110.18,
-		"players":	"TacoBurrito",
-		"players_data":	[{
-				"name":	"TacoBurrito",
-				"weblink":	"https://www.speedrun.com/users/TacoBurrito",
-				"image":	"https://www.speedrun.com/static/user/jm7gw2zj/image.png?v=e24d3a7"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/yj0l067z"
-	}, {
-		"run_id":	"yvd6d9xy",
-		"verified_epoch":	1798279546,
-		"verified_iso":	"2026-12-26T10:05:46Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Race",
-		"level":	"Classic Sand Storm I",
-		"subcats":	"Machine: Blue Falcon, Version: 1.7.1, Shortcut: No, Skyway: No, Lobby type: Private, KOs: 0 KOs, Meteor: None",
-		"primary_t":	100.58,
-		"players":	"TacoBurrito",
-		"players_data":	[{
-				"name":	"TacoBurrito",
-				"weblink":	"https://www.speedrun.com/users/TacoBurrito",
-				"image":	"https://www.speedrun.com/static/user/jm7gw2zj/image.png?v=e24d3a7"
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/yvd6d9xy"
-	}, {
-		"run_id":	"zpjrdjrz",
-		"verified_epoch":	1798279542,
-		"verified_iso":	"2026-12-26T10:05:42Z",
-		"game":	"F-Zero 99",
-		"game_cover":	"https://www.speedrun.com/static/game/m1mengpd/cover.png?v=ae37460",
-		"category":	"Race",
-		"level":	"Classic Big Blue II",
-		"subcats":	"Machine: Wild Goose, Version: 1.7.1, Shortcut: No, Skyway: No, Lobby type: Public, KOs: 0 KOs, Meteor: None",
-		"primary_t":	106.96,
-		"players":	"Dillion",
-		"players_data":	[{
-				"name":	"Dillion",
-				"weblink":	"https://www.speedrun.com/users/Dillion",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/FZero99/runs/zpjrdjrz"
-	}, {
-		"run_id":	"zpj373rz",
-		"verified_epoch":	1798279483,
-		"verified_iso":	"2026-12-26T10:04:43Z",
-		"game":	"STELLAR BLADE",
-		"game_cover":	"https://www.speedrun.com/static/game/46wr5w71/cover.png?v=2d2acd8",
-		"category":	"Boss Challenge Mode Individual Fights",
-		"level":	"Gigas (Eidos 7)",
-		"subcats":	"EVE Preset: Maximum (NG+), Difficulty: Hard",
-		"primary_t":	17.72,
-		"players":	"Tulyar",
-		"players_data":	[{
-				"name":	"Tulyar",
-				"weblink":	"https://www.speedrun.com/users/Tulyar",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/STELLAR_BLADE/runs/zpj373rz"
-	}, {
-		"run_id":	"y9rn43ny",
-		"verified_epoch":	1798279449,
-		"verified_iso":	"2026-12-26T10:04:09Z",
-		"game":	"STELLAR BLADE",
-		"game_cover":	"https://www.speedrun.com/static/game/46wr5w71/cover.png?v=2d2acd8",
-		"category":	"Boss Challenge Mode Individual Fights",
-		"level":	"Abaddon (Eidos 7)",
-		"subcats":	"EVE Preset: Maximum (NG+), Difficulty: Hard",
-		"primary_t":	13.84,
-		"players":	"Tulyar",
-		"players_data":	[{
-				"name":	"Tulyar",
-				"weblink":	"https://www.speedrun.com/users/Tulyar",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/STELLAR_BLADE/runs/y9rn43ny"
-	}, {
-		"run_id":	"y87d3k5z",
-		"verified_epoch":	1798279340,
-		"verified_iso":	"2026-12-26T10:02:20Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
-		"category":	"ve1.5",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: v1.9, Seed System: Set Seed, Sub-category: Any% Glitched, Difficulty: Extreme, Grandpa: No Grandpa, Ending: Door Ending",
-		"primary_t":	77.483,
-		"players":	"Landsl1de9091",
-		"players_data":	[{
-				"name":	"Landsl1de9091",
-				"weblink":	"https://www.speedrun.com/users/Landsl1de9091",
-				"image":	"https://www.speedrun.com/static/user/x314ykq8/image.png?v=95da383"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/y87d3k5z"
-	}, {
-		"run_id":	"meq9n79m",
-		"verified_epoch":	1798279039,
-		"verified_iso":	"2026-12-26T09:57:19Z",
-		"game":	"Blocky Parkour 3D",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zy5726/cover.png?v=e12c64a",
-		"category":	"Mobile",
-		"level":	"Level 20",
-		"subcats":	"",
-		"primary_t":	7.5,
-		"players":	"KonohaZ",
-		"players_data":	[{
-				"name":	"KonohaZ",
-				"weblink":	"https://www.speedrun.com/users/KonohaZ",
-				"image":	"https://www.speedrun.com/static/user/xznneerx/image.png?v=e79bc50"
-			}],
-		"weblink":	"https://www.speedrun.com/Blocky_Parkour_3D/runs/meq9n79m"
-	}, {
-		"run_id":	"zqlg2g5y",
-		"verified_epoch":	1798279037,
-		"verified_iso":	"2026-12-26T09:57:17Z",
-		"game":	"Blocky Parkour 3D",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zy5726/cover.png?v=e12c64a",
-		"category":	"Mobile",
-		"level":	"Level 17",
-		"subcats":	"",
-		"primary_t":	5.3,
-		"players":	"KonohaZ",
-		"players_data":	[{
-				"name":	"KonohaZ",
-				"weblink":	"https://www.speedrun.com/users/KonohaZ",
-				"image":	"https://www.speedrun.com/static/user/xznneerx/image.png?v=e79bc50"
-			}],
-		"weblink":	"https://www.speedrun.com/Blocky_Parkour_3D/runs/zqlg2g5y"
-	}, {
-		"run_id":	"mrg1607z",
-		"verified_epoch":	1798278838,
-		"verified_iso":	"2026-12-26T09:53:58Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
-		"category":	"ve1.8",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Set Seed, Sub-category: Any% Glitched, Difficulty: Extreme, Grandpa: No Grandpa, Ending: Door Ending",
-		"primary_t":	43.367,
-		"players":	"Bezdarnyyy",
-		"players_data":	[{
-				"name":	"Bezdarnyyy",
-				"weblink":	"https://www.speedrun.com/users/Bezdarnyyy",
-				"image":	"https://www.speedrun.com/static/user/jm6119e8/image.png?v=92b68fe"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/mrg1607z"
-	}, {
-		"run_id":	"y4dr8kqy",
-		"verified_epoch":	1798278404,
-		"verified_iso":	"2026-12-26T09:46:44Z",
-		"game":	"A Dance of Fire and Ice",
-		"game_cover":	"https://www.speedrun.com/static/game/76rxmvl6/cover.png?v=6977def",
-		"category":	"Pass",
-		"level":	"9-X Classic Pursuit",
-		"subcats":	"Speed: ≥25.0x, PC/Mobile: Mobile",
-		"primary_t":	3.517,
-		"players":	"ryota_ryota_ryota",
-		"players_data":	[{
-				"name":	"ryota_ryota_ryota",
-				"weblink":	"https://www.speedrun.com/users/ryota_ryota_ryota",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/adofai/runs/y4dr8kqy"
-	}, {
-		"run_id":	"mk6geklz",
-		"verified_epoch":	1798278352,
-		"verified_iso":	"2026-12-26T09:45:52Z",
-		"game":	"A Dance of Fire and Ice",
-		"game_cover":	"https://www.speedrun.com/static/game/76rxmvl6/cover.png?v=6977def",
-		"category":	"Pass",
-		"level":	"CI-X REINCARNA✝ION!! Idol Graduation",
-		"subcats":	"Speed: 2.1x, PC/Mobile: PC",
-		"primary_t":	72.5,
-		"players":	"Merukuria",
-		"players_data":	[{
-				"name":	"Merukuria",
-				"weblink":	"https://www.speedrun.com/users/Merukuria",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/adofai/runs/mk6geklz"
-	}, {
-		"run_id":	"z0gr96oy",
-		"verified_epoch":	1798278292,
-		"verified_iso":	"2026-12-26T09:44:52Z",
-		"game":	"ROBLOX: Speed Run 4",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0py36e/cover.png?v=96bc1ee",
-		"category":	"No Skips",
-		"level":	"Level 5",
-		"subcats":	"World: Main World, Game Version: Current",
-		"primary_t":	23.62,
-		"players":	"QueSpids",
-		"players_data":	[{
-				"name":	"QueSpids",
-				"weblink":	"https://www.speedrun.com/users/QueSpids",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/robloxsr4/runs/z0gr96oy"
-	}, {
-		"run_id":	"mrg16egz",
-		"verified_epoch":	1798278252,
-		"verified_iso":	"2026-12-26T09:44:12Z",
-		"game":	"A Dance of Fire and Ice",
-		"game_cover":	"https://www.speedrun.com/static/game/76rxmvl6/cover.png?v=6977def",
-		"category":	"Pass",
-		"level":	"8-X Jungle City",
-		"subcats":	"Speed: ≥25.0x, PC/Mobile: Mobile",
-		"primary_t":	4.467,
-		"players":	"ryota_ryota_ryota",
-		"players_data":	[{
-				"name":	"ryota_ryota_ryota",
-				"weblink":	"https://www.speedrun.com/users/ryota_ryota_ryota",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/adofai/runs/mrg16egz"
-	}, {
-		"run_id":	"y2oxvkwm",
-		"verified_epoch":	1798278141,
-		"verified_iso":	"2026-12-26T09:42:21Z",
-		"game":	"A Dance of Fire and Ice",
-		"game_cover":	"https://www.speedrun.com/static/game/76rxmvl6/cover.png?v=6977def",
-		"category":	"Pass",
-		"level":	"XM-X Miko Skip",
-		"subcats":	"Speed: 2.6x, PC/Mobile: Mobile",
-		"primary_t":	49.433,
-		"players":	"ryota_ryota_ryota",
-		"players_data":	[{
-				"name":	"ryota_ryota_ryota",
-				"weblink":	"https://www.speedrun.com/users/ryota_ryota_ryota",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/adofai/runs/y2oxvkwm"
-	}, {
-		"run_id":	"yvd16x4y",
-		"verified_epoch":	1798278098,
-		"verified_iso":	"2026-12-26T09:41:38Z",
-		"game":	"ROBLOX: Speed Run 4",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0py36e/cover.png?v=96bc1ee",
-		"category":	"Main World",
-		"level":	"",
-		"subcats":	"Dimensions: Default, Route: No Skips, Levels: 8 Levels, Game Version: Current",
-		"primary_t":	200.817,
-		"players":	"QueSpids",
-		"players_data":	[{
-				"name":	"QueSpids",
-				"weblink":	"https://www.speedrun.com/users/QueSpids",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/robloxsr4/runs/yvd16x4y"
-	}, {
-		"run_id":	"meq7608m",
-		"verified_epoch":	1798278005,
-		"verified_iso":	"2026-12-26T09:40:05Z",
-		"game":	"A Dance of Fire and Ice",
-		"game_cover":	"https://www.speedrun.com/static/game/76rxmvl6/cover.png?v=6977def",
-		"category":	"Pass",
-		"level":	"12-X Artificial Chariot",
-		"subcats":	"Speed: ≥25.0x, PC/Mobile: Mobile",
-		"primary_t":	5.017,
-		"players":	"ryota_ryota_ryota",
-		"players_data":	[{
-				"name":	"ryota_ryota_ryota",
-				"weblink":	"https://www.speedrun.com/users/ryota_ryota_ryota",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/adofai/runs/meq7608m"
-	}, {
-		"run_id":	"y4dregky",
-		"verified_epoch":	1798277910,
-		"verified_iso":	"2026-12-26T09:38:30Z",
-		"game":	"A Dance of Fire and Ice",
-		"game_cover":	"https://www.speedrun.com/static/game/76rxmvl6/cover.png?v=6977def",
-		"category":	"Pass",
-		"level":	"7-X Spin 2 Win",
-		"subcats":	"Speed: ≥25.0x, PC/Mobile: Mobile",
-		"primary_t":	3.517,
-		"players":	"ryota_ryota_ryota",
-		"players_data":	[{
-				"name":	"ryota_ryota_ryota",
-				"weblink":	"https://www.speedrun.com/users/ryota_ryota_ryota",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/adofai/runs/y4dregky"
 	}]
