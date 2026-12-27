@@ -1,4 +1,89 @@
 [{
+		"run_id":	"m7kd2x9z",
+		"verified_epoch":	1798334850,
+		"verified_iso":	"2026-12-27T01:27:30Z",
+		"game":	"IFR",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4nld/cover.png?v=f1e748f",
+		"category":	"100% (TAS)",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	4,
+		"players":	"socrates1024",
+		"players_data":	[{
+				"name":	"socrates1024",
+				"weblink":	"https://www.speedrun.com/users/socrates1024",
+				"image":	"https://www.speedrun.com/static/user/xz07q208/image.png?v=e388fba"
+			}],
+		"weblink":	"https://www.speedrun.com/IFR/runs/m7kd2x9z"
+	}, {
+		"run_id":	"z0grn69y",
+		"verified_epoch":	1798334366,
+		"verified_iso":	"2026-12-27T01:19:26Z",
+		"game":	"vivid/stasis",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qp2qzd/cover.png?v=26237db",
+		"category":	"Current Patch",
+		"level":	"",
+		"subcats":	"Chapter (Modern): Final Chapter (plaudite.), Version: 5.4.0",
+		"primary_t":	6840,
+		"players":	"frostingold",
+		"players_data":	[{
+				"name":	"frostingold",
+				"weblink":	"https://www.speedrun.com/users/frostingold",
+				"image":	"https://www.speedrun.com/static/user/xkg4w77j/image.png?v=ae1f010"
+			}],
+		"weblink":	"https://www.speedrun.com/vividstasis/runs/z0grn69y"
+	}, {
+		"run_id":	"z5qre25z",
+		"verified_epoch":	1798334246,
+		"verified_iso":	"2026-12-27T01:17:26Z",
+		"game":	"Cloning Clyde",
+		"game_cover":	"https://www.speedrun.com/static/game/y654kw4d/cover.png?v=dd10184",
+		"category":	"Any%",
+		"level":	"T: Rocket Bayou",
+		"subcats":	"Players: Single Player, NG: NG+, System: PC, Players: 1 Player",
+		"primary_t":	28.01,
+		"players":	"xander784",
+		"players_data":	[{
+				"name":	"xander784",
+				"weblink":	"https://www.speedrun.com/users/xander784",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/cloning_clyde/runs/z5qre25z"
+	}, {
+		"run_id":	"z1erq27y",
+		"verified_epoch":	1798334132,
+		"verified_iso":	"2026-12-27T01:15:32Z",
+		"game":	"Stray Children",
+		"game_cover":	"https://www.speedrun.com/static/game/pdv9koo1/cover.png?v=e52f5d4",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	11669,
+		"players":	"poco_cpp",
+		"players_data":	[{
+				"name":	"poco_cpp",
+				"weblink":	"https://www.speedrun.com/users/poco_cpp",
+				"image":	"https://www.speedrun.com/static/user/xz0poo08/image.png?v=01d9765"
+			}],
+		"weblink":	"https://www.speedrun.com/Stray_Children/runs/z1erq27y"
+	}, {
+		"run_id":	"meq7xg9m",
+		"verified_epoch":	1798334124,
+		"verified_iso":	"2026-12-27T01:15:24Z",
+		"game":	"Mortal Kombat (2011)",
+		"game_cover":	"https://www.speedrun.com/static/game/268zok6p/cover.png?v=edd49cc",
+		"category":	"Ladder",
+		"level":	"Nightwolf",
+		"subcats":	"",
+		"primary_t":	527,
+		"players":	"NerdCaos",
+		"players_data":	[{
+				"name":	"NerdCaos",
+				"weblink":	"https://www.speedrun.com/users/NerdCaos",
+				"image":	"https://www.speedrun.com/static/user/819n7yrx/image.png?v=798366c"
+			}],
+		"weblink":	"https://www.speedrun.com/mk9/runs/meq7xg9m"
+	}, {
 		"run_id":	"znn1kplz",
 		"verified_epoch":	1798333407,
 		"verified_iso":	"2026-12-27T01:03:27Z",
@@ -20772,72 +20857,4 @@
 				"image":	"https://www.speedrun.com/static/user/qj2zdy6j/image.png?v=3bef22e"
 			}],
 		"weblink":	"https://www.speedrun.com/MLBrothership/runs/meq763qm"
-	}, {
-		"run_id":	"zx1gd7gy",
-		"verified_epoch":	1798249023,
-		"verified_iso":	"2026-12-26T01:37:03Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
-		"category":	"ve1.3",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Preset, Sub-category: Any% Glitched, Difficulty: No Granny, Grandpa: No Grandpa",
-		"primary_t":	75.2,
-		"players":	"Eyeless742617000027",
-		"players_data":	[{
-				"name":	"Eyeless742617000027",
-				"weblink":	"https://www.speedrun.com/users/Eyeless742617000027",
-				"image":	"https://www.speedrun.com/static/user/j22366lj/image.png?v=29e615d"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/zx1gd7gy"
-	}, {
-		"run_id":	"y87v8rdz",
-		"verified_epoch":	1798248310,
-		"verified_iso":	"2026-12-26T01:25:10Z",
-		"game":	"Myths are 100% True",
-		"game_cover":	"https://www.speedrun.com/static/game/4d7x5k31/cover.png?v=030a0fc",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Shop: Shopless",
-		"primary_t":	1947.09,
-		"players":	"Snekatie",
-		"players_data":	[{
-				"name":	"Snekatie",
-				"weblink":	"https://www.speedrun.com/users/Snekatie",
-				"image":	"https://www.speedrun.com/static/user/8rrnev38/image.png?v=0b6494e"
-			}],
-		"weblink":	"https://www.speedrun.com/Myths_are_100_True/runs/y87v8rdz"
-	}, {
-		"run_id":	"zx1g2qqy",
-		"verified_epoch":	1798248254,
-		"verified_iso":	"2026-12-26T01:24:14Z",
-		"game":	"Hollow Knight: Silksong",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r7g81/cover.png?v=07cf3f1",
-		"category":	"Sea of Sorrow",
-		"level":	"",
-		"subcats":	"Patch: 1.1.33502, Sea of Sorrow Subcategory: No Major Glitches",
-		"primary_t":	4500,
-		"players":	"Demtex",
-		"players_data":	[{
-				"name":	"Demtex",
-				"weblink":	"https://www.speedrun.com/users/Demtex",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/silksong/runs/zx1g2qqy"
-	}, {
-		"run_id":	"yvd9xvoy",
-		"verified_epoch":	1798247697,
-		"verified_iso":	"2026-12-26T01:14:57Z",
-		"game":	"Portal Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/v1p4rp18/cover.png?v=018315f",
-		"category":	"Least Portals",
-		"level":	"17",
-		"subcats":	"Subcategory: Out of Bounds, Ticks: 2602, Portals: 0 Portals",
-		"primary_t":	39.03,
-		"players":	"Smited",
-		"players_data":	[{
-				"name":	"Smited",
-				"weblink":	"https://www.speedrun.com/users/Smited",
-				"image":	"https://www.speedrun.com/static/user/xk1g4omj/image.png?v=5ae0ef4"
-			}],
-		"weblink":	"https://www.speedrun.com/portal_category_extensions/runs/yvd9xvoy"
 	}]
