@@ -1,4 +1,276 @@
 [{
+		"run_id":	"z5qrlgjz",
+		"verified_epoch":	1798493655,
+		"verified_iso":	"2026-12-28T21:34:15Z",
+		"game":	"Forza Horizon 3",
+		"game_cover":	"https://www.speedrun.com/static/game/o1y95rk6/cover.png?v=b4906ea",
+		"category":	"Rivals",
+		"level":	"Street Racing - Rainforest Escape",
+		"subcats":	"Car Class: B",
+		"primary_t":	147.247,
+		"players":	"xNinjaFishx",
+		"players_data":	[{
+				"name":	"xNinjaFishx",
+				"weblink":	"https://www.speedrun.com/users/xNinjaFishx",
+				"image":	"https://www.speedrun.com/static/user/48gyv4y8/image.png?v=ec8e4ef"
+			}],
+		"weblink":	"https://www.speedrun.com/fh3/runs/z5qrlgjz"
+	}, {
+		"run_id":	"m3prwjgz",
+		"verified_epoch":	1798493652,
+		"verified_iso":	"2026-12-28T21:34:12Z",
+		"game":	"Forza Horizon 3",
+		"game_cover":	"https://www.speedrun.com/static/game/o1y95rk6/cover.png?v=b4906ea",
+		"category":	"Exhibition",
+		"level":	"Street Racing - Rainforest Escape",
+		"subcats":	"Car Class: B",
+		"primary_t":	151.885,
+		"players":	"xNinjaFishx",
+		"players_data":	[{
+				"name":	"xNinjaFishx",
+				"weblink":	"https://www.speedrun.com/users/xNinjaFishx",
+				"image":	"https://www.speedrun.com/static/user/48gyv4y8/image.png?v=ec8e4ef"
+			}],
+		"weblink":	"https://www.speedrun.com/fh3/runs/m3prwjgz"
+	}, {
+		"run_id":	"y9r9gjey",
+		"verified_epoch":	1798493648,
+		"verified_iso":	"2026-12-28T21:34:08Z",
+		"game":	"Billy Hatcher and the Giant Egg",
+		"game_cover":	"https://www.speedrun.com/static/game/xkdkp21m/cover.png?v=2906fba",
+		"category":	"Time Attack",
+		"level":	"(7-5) - Save the 8 Chickens!",
+		"subcats":	"",
+		"primary_t":	201.04,
+		"players":	"RealMim",
+		"players_data":	[{
+				"name":	"RealMim",
+				"weblink":	"https://www.speedrun.com/users/RealMim",
+				"image":	"https://www.speedrun.com/static/user/j03gl33j/image.png?v=2178154"
+			}],
+		"weblink":	"https://www.speedrun.com/bh/runs/y9r9gjey"
+	}, {
+		"run_id":	"z1er06wy",
+		"verified_epoch":	1798493296,
+		"verified_iso":	"2026-12-28T21:28:16Z",
+		"game":	"Bobos FunZone",
+		"game_cover":	"https://www.speedrun.com/static/game/k6q9zoz1/cover.png?v=31e8540",
+		"category":	"Any%",
+		"level":	"Golf",
+		"subcats":	"",
+		"primary_t":	114,
+		"players":	"Vancy",
+		"players_data":	[{
+				"name":	"Vancy",
+				"weblink":	"https://www.speedrun.com/users/Vancy",
+				"image":	"https://www.speedrun.com/static/user/j0l20yrj/image.png?v=246aaff"
+			}],
+		"weblink":	"https://www.speedrun.com/Bobos_FunZone/runs/z1er06wy"
+	}, {
+		"run_id":	"zx16prky",
+		"verified_epoch":	1798493158,
+		"verified_iso":	"2026-12-28T21:25:58Z",
+		"game":	"Breaking the Bank - Devolved",
+		"game_cover":	"https://www.speedrun.com/static/game/ldej72e1/cover.png?v=8d312e2",
+		"category":	"All Choices",
+		"level":	"",
+		"subcats":	"Category: No Refresh",
+		"primary_t":	66.433,
+		"players":	"level0",
+		"players_data":	[{
+				"name":	"level0",
+				"weblink":	"https://www.speedrun.com/users/level0",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/btbd/runs/zx16prky"
+	}, {
+		"run_id":	"zg5g16jy",
+		"verified_epoch":	1798493132,
+		"verified_iso":	"2026-12-28T21:25:32Z",
+		"game":	"Bobos FunZone",
+		"game_cover":	"https://www.speedrun.com/static/game/k6q9zoz1/cover.png?v=31e8540",
+		"category":	"Any%",
+		"level":	"Bobo Chase",
+		"subcats":	"",
+		"primary_t":	79,
+		"players":	"Vancy",
+		"players_data":	[{
+				"name":	"Vancy",
+				"weblink":	"https://www.speedrun.com/users/Vancy",
+				"image":	"https://www.speedrun.com/static/user/j0l20yrj/image.png?v=246aaff"
+			}],
+		"weblink":	"https://www.speedrun.com/Bobos_FunZone/runs/zg5g16jy"
+	}, {
+		"run_id":	"yl8q2jxz",
+		"verified_epoch":	1798493085,
+		"verified_iso":	"2026-12-28T21:24:45Z",
+		"game":	"Bobos FunZone",
+		"game_cover":	"https://www.speedrun.com/static/game/k6q9zoz1/cover.png?v=31e8540",
+		"category":	"Sprintless",
+		"level":	"Bobo Chase",
+		"subcats":	"",
+		"primary_t":	32949,
+		"players":	"not possible",
+		"players_data":	[{
+				"name":	"not possible",
+				"weblink":	"",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Bobos_FunZone/runs/yl8q2jxz"
+	}, {
+		"run_id":	"yw9qo2nm",
+		"verified_epoch":	1798492980,
+		"verified_iso":	"2026-12-28T21:23:00Z",
+		"game":	"Bobos FunZone",
+		"game_cover":	"https://www.speedrun.com/static/game/k6q9zoz1/cover.png?v=31e8540",
+		"category":	"Any%",
+		"level":	"Basement",
+		"subcats":	"",
+		"primary_t":	88,
+		"players":	"Vancy",
+		"players_data":	[{
+				"name":	"Vancy",
+				"weblink":	"https://www.speedrun.com/users/Vancy",
+				"image":	"https://www.speedrun.com/static/user/j0l20yrj/image.png?v=246aaff"
+			}],
+		"weblink":	"https://www.speedrun.com/Bobos_FunZone/runs/yw9qo2nm"
+	}, {
+		"run_id":	"znn16gvz",
+		"verified_epoch":	1798492905,
+		"verified_iso":	"2026-12-28T21:21:45Z",
+		"game":	"Bobos FunZone",
+		"game_cover":	"https://www.speedrun.com/static/game/k6q9zoz1/cover.png?v=31e8540",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	723,
+		"players":	"Vancy",
+		"players_data":	[{
+				"name":	"Vancy",
+				"weblink":	"https://www.speedrun.com/users/Vancy",
+				"image":	"https://www.speedrun.com/static/user/j0l20yrj/image.png?v=246aaff"
+			}],
+		"weblink":	"https://www.speedrun.com/Bobos_FunZone/runs/znn16gvz"
+	}, {
+		"run_id":	"znn1627z",
+		"verified_epoch":	1798492868,
+		"verified_iso":	"2026-12-28T21:21:08Z",
+		"game":	"Grand Theft Auto V",
+		"game_cover":	"https://www.speedrun.com/static/game/om1mx362/cover.png?v=1d6e037",
+		"category":	"Any%",
+		"level":	"Casing The Jewel Store",
+		"subcats":	"",
+		"primary_t":	201,
+		"players":	"JOHNlYY",
+		"players_data":	[{
+				"name":	"JOHNlYY",
+				"weblink":	"https://www.speedrun.com/users/JOHNlYY",
+				"image":	"https://www.speedrun.com/static/user/xy99ovyj/image.png?v=5bcdcb3"
+			}],
+		"weblink":	"https://www.speedrun.com/gtav/runs/znn1627z"
+	}, {
+		"run_id":	"z1er7djy",
+		"verified_epoch":	1798492853,
+		"verified_iso":	"2026-12-28T21:20:53Z",
+		"game":	"Doom (Playstation)",
+		"game_cover":	"https://www.speedrun.com/static/game/26840ydp/cover.png?v=4f57316",
+		"category":	"UV-Max",
+		"level":	"Doom - E2M3: Refinery",
+		"subcats":	"",
+		"primary_t":	352.883,
+		"players":	"Andry66power",
+		"players_data":	[{
+				"name":	"Andry66power",
+				"weblink":	"https://www.speedrun.com/users/Andry66power",
+				"image":	"https://www.speedrun.com/static/user/j5qp9zzj/image.png?v=f9500fc"
+			}],
+		"weblink":	"https://www.speedrun.com/doom_playstation/runs/z1er7djy"
+	}, {
+		"run_id":	"mk6gxgvz",
+		"verified_epoch":	1798492651,
+		"verified_iso":	"2026-12-28T21:17:31Z",
+		"game":	"Grand Theft Auto V",
+		"game_cover":	"https://www.speedrun.com/static/game/om1mx362/cover.png?v=1d6e037",
+		"category":	"Any%",
+		"level":	"Daddy's Little Girl",
+		"subcats":	"",
+		"primary_t":	205,
+		"players":	"JOHNlYY",
+		"players_data":	[{
+				"name":	"JOHNlYY",
+				"weblink":	"https://www.speedrun.com/users/JOHNlYY",
+				"image":	"https://www.speedrun.com/static/user/xy99ovyj/image.png?v=5bcdcb3"
+			}],
+		"weblink":	"https://www.speedrun.com/gtav/runs/mk6gxgvz"
+	}, {
+		"run_id":	"yd7r6wqy",
+		"verified_epoch":	1798492555,
+		"verified_iso":	"2026-12-28T21:15:55Z",
+		"game":	"Kirby and the Forgotten Land Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/46wrzg31/cover.png?v=4a6dbc2",
+		"category":	"3 Endings",
+		"level":	"",
+		"subcats":	"Version: Digital",
+		"primary_t":	11882,
+		"players":	"Senkotsu",
+		"players_data":	[{
+				"name":	"Senkotsu",
+				"weblink":	"https://www.speedrun.com/users/Senkotsu",
+				"image":	"https://www.speedrun.com/static/user/j2qwe6oj/image.png?v=2ec7e36"
+			}],
+		"weblink":	"https://www.speedrun.com/kflce/runs/yd7r6wqy"
+	}, {
+		"run_id":	"yow7e11z",
+		"verified_epoch":	1798492441,
+		"verified_iso":	"2026-12-28T21:14:01Z",
+		"game":	"Doom (Playstation)",
+		"game_cover":	"https://www.speedrun.com/static/game/26840ydp/cover.png?v=4f57316",
+		"category":	"UV-Max",
+		"level":	"Doom - E2M2: Containment Area",
+		"subcats":	"",
+		"primary_t":	336.417,
+		"players":	"Andry66power",
+		"players_data":	[{
+				"name":	"Andry66power",
+				"weblink":	"https://www.speedrun.com/users/Andry66power",
+				"image":	"https://www.speedrun.com/static/user/j5qp9zzj/image.png?v=f9500fc"
+			}],
+		"weblink":	"https://www.speedrun.com/doom_playstation/runs/yow7e11z"
+	}, {
+		"run_id":	"mrg1w0gz",
+		"verified_epoch":	1798492391,
+		"verified_iso":	"2026-12-28T21:13:11Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
+		"category":	"ve1.8",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: v1.2/v1.3, Seed System: Set Seed, Sub-category: Any% Glitched, Difficulty: Impossible, Grandpa: No Grandpa, Ending: Car Ending",
+		"primary_t":	78.733,
+		"players":	"Alex_RO",
+		"players_data":	[{
+				"name":	"Alex_RO",
+				"weblink":	"https://www.speedrun.com/users/Alex_RO",
+				"image":	"https://www.speedrun.com/static/user/8w532gz8/image.png?v=26fc3ac"
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/mrg1w0gz"
+	}, {
+		"run_id":	"y61d330m",
+		"verified_epoch":	1798492247,
+		"verified_iso":	"2026-12-28T21:10:47Z",
+		"game":	"Payback 2",
+		"game_cover":	"https://www.speedrun.com/static/game/j1llm971/cover.png?v=d07b808",
+		"category":	"Story Mode",
+		"level":	"",
+		"subcats":	"Chapter: Remote Control, Glitch: Glitchless",
+		"primary_t":	52.1,
+		"players":	"ThomasM09",
+		"players_data":	[{
+				"name":	"ThomasM09",
+				"weblink":	"https://www.speedrun.com/users/ThomasM09",
+				"image":	"https://www.speedrun.com/static/user/x76wrrvj/image.png?v=b822f00"
+			}],
+		"weblink":	"https://www.speedrun.com/payback2/runs/y61d330m"
+	}, {
 		"run_id":	"yvd1nx8y",
 		"verified_epoch":	1798492070,
 		"verified_iso":	"2026-12-28T21:07:50Z",
@@ -18225,739 +18497,4 @@
 				"image":	""
 			}],
 		"weblink":	"https://www.speedrun.com/nfsuc/runs/z5q7qxez"
-	}, {
-		"run_id":	"mk67w8vz",
-		"verified_epoch":	1798407280,
-		"verified_iso":	"2026-12-27T21:34:40Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Harmonia Grove [8768]",
-		"subcats":	"",
-		"primary_t":	426.47,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/mk67w8vz"
-	}, {
-		"run_id":	"z0gro59y",
-		"verified_epoch":	1798407225,
-		"verified_iso":	"2026-12-27T21:33:45Z",
-		"game":	"Dragon Ball Z: Budokai 3",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2wrqd0/cover.png?v=285f5c2",
-		"category":	"Any% (Breakthrough)",
-		"level":	"Teen Gohan",
-		"subcats":	"Difficulty: Z3, Version: PS2",
-		"primary_t":	773,
-		"players":	"Adrian_proshka",
-		"players_data":	[{
-				"name":	"Adrian_proshka",
-				"weblink":	"https://www.speedrun.com/users/Adrian_proshka",
-				"image":	"https://www.speedrun.com/static/user/8w0q234j/image.png?v=005572b"
-			}],
-		"weblink":	"https://www.speedrun.com/dbzb3/runs/z0gro59y"
-	}, {
-		"run_id":	"znnog38z",
-		"verified_epoch":	1798407197,
-		"verified_iso":	"2026-12-27T21:33:17Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Riverland Farm [8453]",
-		"subcats":	"",
-		"primary_t":	438.8,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/znnog38z"
-	}, {
-		"run_id":	"mk6g19vz",
-		"verified_epoch":	1798407146,
-		"verified_iso":	"2026-12-27T21:32:26Z",
-		"game":	"Kingdom Hearts III",
-		"game_cover":	"https://www.speedrun.com/static/game/j1llyq71/cover.png?v=e2eef7c",
-		"category":	"Level 1 Any%",
-		"level":	"",
-		"subcats":	"Patch: 1.0.0.0 PC, Hardrive Type: SSD, New Game or NG+ - Level 1: New Game, Difficulty - Level 1: Critical, Re:Mind Installed: Yes, PC/Console: PC",
-		"primary_t":	9524,
-		"players":	"Yidamoda",
-		"players_data":	[{
-				"name":	"Yidamoda",
-				"weblink":	"https://www.speedrun.com/users/Yidamoda",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/kh3/runs/mk6g19vz"
-	}, {
-		"run_id":	"y87vg25z",
-		"verified_epoch":	1798407145,
-		"verified_iso":	"2026-12-27T21:32:25Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Cott's Humble Home [7117]",
-		"subcats":	"",
-		"primary_t":	245.74,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/y87vg25z"
-	}, {
-		"run_id":	"y616j51m",
-		"verified_epoch":	1798407067,
-		"verified_iso":	"2026-12-27T21:31:07Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Halloween Mansion [7008]",
-		"subcats":	"",
-		"primary_t":	401.35,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/y616j51m"
-	}, {
-		"run_id":	"y4dr6dky",
-		"verified_epoch":	1798407030,
-		"verified_iso":	"2026-12-27T21:30:30Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
-		"category":	"ve1.8",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Set Seed, Sub-category: Any% Glitched, Difficulty: Normal, Grandpa: Grandpa, Ending: Cellar Ending",
-		"primary_t":	31.233,
-		"players":	"findersss",
-		"players_data":	[{
-				"name":	"findersss",
-				"weblink":	"https://www.speedrun.com/users/findersss",
-				"image":	"https://www.speedrun.com/static/user/j9ywv6ox/image.png?v=8c6b86c"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/y4dr6dky"
-	}, {
-		"run_id":	"z0g6054y",
-		"verified_epoch":	1798406950,
-		"verified_iso":	"2026-12-27T21:29:10Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"The Classic! [6686]",
-		"subcats":	"",
-		"primary_t":	969.78,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/z0g6054y"
-	}, {
-		"run_id":	"yw7rqp2z",
-		"verified_epoch":	1798406942,
-		"verified_iso":	"2026-12-27T21:29:02Z",
-		"game":	"Age of History 3",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxyp8y6/cover.png?v=5704e79",
-		"category":	"1836",
-		"level":	"Sacro Imperio do Brasil",
-		"subcats":	"Difficulty: Very Easy, Civilization: Brazil, Map: EarthM, Ruleset: Full control",
-		"primary_t":	898.3,
-		"players":	"KonohaZ",
-		"players_data":	[{
-				"name":	"KonohaZ",
-				"weblink":	"https://www.speedrun.com/users/KonohaZ",
-				"image":	"https://www.speedrun.com/static/user/xznneerx/image.png?v=e79bc50"
-			}],
-		"weblink":	"https://www.speedrun.com/AOH3/runs/yw7rqp2z"
-	}, {
-		"run_id":	"y2ovv2wm",
-		"verified_epoch":	1798406898,
-		"verified_iso":	"2026-12-27T21:28:18Z",
-		"game":	"Alien: Isolation",
-		"game_cover":	"https://www.speedrun.com/static/game/kdkqxgdm/cover.png?v=0b72c66",
-		"category":	"Console",
-		"level":	"",
-		"subcats":	"Console Platform: PlayStation, Difficulty: Nightmare, Glitch Tech: NMG",
-		"primary_t":	11174,
-		"players":	"Cedex_239",
-		"players_data":	[{
-				"name":	"Cedex_239",
-				"weblink":	"https://www.speedrun.com/users/Cedex_239",
-				"image":	"https://www.speedrun.com/static/user/xkpl9w2j/image.png?v=9bcf2a2"
-			}],
-		"weblink":	"https://www.speedrun.com/ai/runs/y2ovv2wm"
-	}, {
-		"run_id":	"zx1gqpgy",
-		"verified_epoch":	1798406883,
-		"verified_iso":	"2026-12-27T21:28:03Z",
-		"game":	"Neon White",
-		"game_cover":	"https://www.speedrun.com/static/game/pdv27nv6/cover.png?v=fcbf150",
-		"category":	"Playstation",
-		"level":	"Violet's Sidequests",
-		"subcats":	"Violet's Sidequests: Doghouse",
-		"primary_t":	18.752,
-		"players":	"RVA205",
-		"players_data":	[{
-				"name":	"RVA205",
-				"weblink":	"https://www.speedrun.com/users/RVA205",
-				"image":	"https://www.speedrun.com/static/user/j4235pmx/image.png?v=fb83d42"
-			}],
-		"weblink":	"https://www.speedrun.com/neon_white/runs/zx1gqpgy"
-	}, {
-		"run_id":	"z0g6058y",
-		"verified_epoch":	1798406862,
-		"verified_iso":	"2026-12-27T21:27:42Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Bedroom Breakout [4258]",
-		"subcats":	"",
-		"primary_t":	341.37,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/z0g6058y"
-	}, {
-		"run_id":	"zqlgpw8y",
-		"verified_epoch":	1798406799,
-		"verified_iso":	"2026-12-27T21:26:39Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Landmarks [3522]",
-		"subcats":	"",
-		"primary_t":	250.57,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/zqlgpw8y"
-	}, {
-		"run_id":	"yj01en7z",
-		"verified_epoch":	1798406709,
-		"verified_iso":	"2026-12-27T21:25:09Z",
-		"game":	"Nancy Drew: Stay Tuned for Danger",
-		"game_cover":	"https://www.speedrun.com/static/game/369o936l/cover.png?v=c563704",
-		"category":	"No-Save",
-		"level":	"",
-		"subcats":	"Difficulty: Junior",
-		"primary_t":	800,
-		"players":	"ersapon",
-		"players_data":	[{
-				"name":	"ersapon",
-				"weblink":	"https://www.speedrun.com/users/ersapon",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/nd_stfd/runs/yj01en7z"
-	}, {
-		"run_id":	"zx1gx98y",
-		"verified_epoch":	1798406706,
-		"verified_iso":	"2026-12-27T21:25:06Z",
-		"game":	"Kingdom Hearts III",
-		"game_cover":	"https://www.speedrun.com/static/game/j1llyq71/cover.png?v=e2eef7c",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Patch: 1.0.0.0 PC, Hardrive Type: SSD, New Game or NG+ - Any%: New Game, Difficulty - Any%: Beginner, Re:Mind Installed: Yes, PC/Console: PC",
-		"primary_t":	7015,
-		"players":	"Yidamoda",
-		"players_data":	[{
-				"name":	"Yidamoda",
-				"weblink":	"https://www.speedrun.com/users/Yidamoda",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/kh3/runs/zx1gx98y"
-	}, {
-		"run_id":	"y2oxw36m",
-		"verified_epoch":	1798406677,
-		"verified_iso":	"2026-12-27T21:24:37Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
-		"category":	"ve1.8",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: v1.2/v1.3, Seed System: Set Seed, Sub-category: Any% Glitched, Difficulty: No Granny, Grandpa: No Grandpa, Ending: Door Ending",
-		"primary_t":	13.733,
-		"players":	"hurtzzkkkj",
-		"players_data":	[{
-				"name":	"hurtzzkkkj",
-				"weblink":	"https://www.speedrun.com/users/hurtzzkkkj",
-				"image":	"https://www.speedrun.com/static/user/xz5ey6ex/image.png?v=99fb909"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/y2oxw36m"
-	}, {
-		"run_id":	"z1ern3ry",
-		"verified_epoch":	1798406654,
-		"verified_iso":	"2026-12-27T21:24:14Z",
-		"game":	"Kingdom Hearts III",
-		"game_cover":	"https://www.speedrun.com/static/game/j1llyq71/cover.png?v=e2eef7c",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"Patch: 1.0.0.0 PC, Hardrive Type: SSD, New Game or NG+ - Any%: New Game, Difficulty - Any%: Beginner, Re:Mind Installed: Yes, PC/Console: Console",
-		"primary_t":	8684,
-		"players":	"Yidamoda",
-		"players_data":	[{
-				"name":	"Yidamoda",
-				"weblink":	"https://www.speedrun.com/users/Yidamoda",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/kh3/runs/z1ern3ry"
-	}, {
-		"run_id":	"mrg40vgz",
-		"verified_epoch":	1798406624,
-		"verified_iso":	"2026-12-27T21:23:44Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Solo",
-		"level":	"Lonely Cabin [559]",
-		"subcats":	"",
-		"primary_t":	41.67,
-		"players":	"Tomoya_ry",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/mrg40vgz"
-	}, {
-		"run_id":	"y9rnpjey",
-		"verified_epoch":	1798406589,
-		"verified_iso":	"2026-12-27T21:23:09Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Solo",
-		"level":	"Good Islands [9254]",
-		"subcats":	"",
-		"primary_t":	87.55,
-		"players":	"Tomoya_ry",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/y9rnpjey"
-	}, {
-		"run_id":	"zg5xjley",
-		"verified_epoch":	1798406527,
-		"verified_iso":	"2026-12-27T21:22:07Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Solo",
-		"level":	"Grillby's [39428]",
-		"subcats":	"",
-		"primary_t":	84.23,
-		"players":	"Tomoya_ry",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/zg5xjley"
-	}, {
-		"run_id":	"yvd2nloy",
-		"verified_epoch":	1798406478,
-		"verified_iso":	"2026-12-27T21:21:18Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Seaside Trail [2437]",
-		"subcats":	"",
-		"primary_t":	58.53,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/yvd2nloy"
-	}, {
-		"run_id":	"y2ovn25m",
-		"verified_epoch":	1798406390,
-		"verified_iso":	"2026-12-27T21:19:50Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Madotsuki's Room (Vurniah) [1360]",
-		"subcats":	"",
-		"primary_t":	188.46,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/y2ovn25m"
-	}, {
-		"run_id":	"y4d2j63y",
-		"verified_epoch":	1798406344,
-		"verified_iso":	"2026-12-27T21:19:04Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Minecraft: Color Book Edition [1187]",
-		"subcats":	"",
-		"primary_t":	688.11,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/y4d2j63y"
-	}, {
-		"run_id":	"mrg1xj7z",
-		"verified_epoch":	1798406241,
-		"verified_iso":	"2026-12-27T21:17:21Z",
-		"game":	"Notoriety",
-		"game_cover":	"https://www.speedrun.com/static/game/pdvwr96w/cover.png?v=c4ff02e",
-		"category":	"Nightmare (Solo)",
-		"level":	"Card Shop",
-		"subcats":	"Bag Collection (Card Shop): Standard, Method: Stealth, Game Version: Latest, Run Type: Glitchless",
-		"primary_t":	137.377,
-		"players":	"reminderIknowsspeed",
-		"players_data":	[{
-				"name":	"reminderIknowsspeed",
-				"weblink":	"https://www.speedrun.com/users/reminderIknowsspeed",
-				"image":	"https://www.speedrun.com/static/user/8w0y01zj/image.png?v=c7c2192"
-			}],
-		"weblink":	"https://www.speedrun.com/notoriety/runs/mrg1xj7z"
-	}, {
-		"run_id":	"m7kdo1wz",
-		"verified_epoch":	1798406237,
-		"verified_iso":	"2026-12-27T21:17:17Z",
-		"game":	"Notoriety",
-		"game_cover":	"https://www.speedrun.com/static/game/pdvwr96w/cover.png?v=c4ff02e",
-		"category":	"Nightmare (Solo)",
-		"level":	"Card Shop",
-		"subcats":	"Bag Collection (Card Shop): Standard, Method: Stealth, Game Version: Latest, Run Type: Any%",
-		"primary_t":	137.377,
-		"players":	"reminderIknowsspeed",
-		"players_data":	[{
-				"name":	"reminderIknowsspeed",
-				"weblink":	"https://www.speedrun.com/users/reminderIknowsspeed",
-				"image":	"https://www.speedrun.com/static/user/8w0y01zj/image.png?v=c7c2192"
-			}],
-		"weblink":	"https://www.speedrun.com/notoriety/runs/m7kdo1wz"
-	}, {
-		"run_id":	"z5q0l85z",
-		"verified_epoch":	1798406202,
-		"verified_iso":	"2026-12-27T21:16:42Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Happy Town [997]",
-		"subcats":	"",
-		"primary_t":	232.24,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/z5q0l85z"
-	}, {
-		"run_id":	"z1e8vk7y",
-		"verified_epoch":	1798406156,
-		"verified_iso":	"2026-12-27T21:15:56Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Crossy Road [638]",
-		"subcats":	"",
-		"primary_t":	241.24,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/z1e8vk7y"
-	}, {
-		"run_id":	"z5qr84dz",
-		"verified_epoch":	1798406143,
-		"verified_iso":	"2026-12-27T21:15:43Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
-		"category":	"ve1.8",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Set Seed, Sub-category: Any% Glitched, Difficulty: No Granny, Grandpa: Grandpa, Ending: Cellar Ending",
-		"primary_t":	31.283,
-		"players":	"findersss",
-		"players_data":	[{
-				"name":	"findersss",
-				"weblink":	"https://www.speedrun.com/users/findersss",
-				"image":	"https://www.speedrun.com/static/user/j9ywv6ox/image.png?v=8c6b86c"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/z5qr84dz"
-	}, {
-		"run_id":	"y2oxw9wm",
-		"verified_epoch":	1798406136,
-		"verified_iso":	"2026-12-27T21:15:36Z",
-		"game":	"Granny: Legacy",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
-		"category":	"ve1.8",
-		"level":	"",
-		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Set Seed, Sub-category: Any% Glitched, Difficulty: No Granny, Grandpa: No Grandpa, Ending: Door Ending",
-		"primary_t":	13.883,
-		"players":	"hurtzzkkkj",
-		"players_data":	[{
-				"name":	"hurtzzkkkj",
-				"weblink":	"https://www.speedrun.com/users/hurtzzkkkj",
-				"image":	"https://www.speedrun.com/static/user/xz5ey6ex/image.png?v=99fb909"
-			}],
-		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/y2oxw9wm"
-	}, {
-		"run_id":	"z0grdg8y",
-		"verified_epoch":	1798406083,
-		"verified_iso":	"2026-12-27T21:14:43Z",
-		"game":	"Table Top Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/o1y3oeo6/cover.png?v=0ce554a",
-		"category":	"Time Race Forward",
-		"level":	"Nighttime Noodles",
-		"subcats":	"Single Lap: Single Lap",
-		"primary_t":	10.16,
-		"players":	"Danitigre232",
-		"players_data":	[{
-				"name":	"Danitigre232",
-				"weblink":	"https://www.speedrun.com/users/Danitigre232",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Table_Top_Racing/runs/z0grdg8y"
-	}, {
-		"run_id":	"y9rnpkey",
-		"verified_epoch":	1798406075,
-		"verified_iso":	"2026-12-27T21:14:35Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Nuke Silo [257]",
-		"subcats":	"",
-		"primary_t":	26.28,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/y9rnpkey"
-	}, {
-		"run_id":	"yow9qo0z",
-		"verified_epoch":	1798406052,
-		"verified_iso":	"2026-12-27T21:14:12Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Happy Day In Robloxia City [113]",
-		"subcats":	"",
-		"primary_t":	700.29,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/yow9qo0z"
-	}, {
-		"run_id":	"yogn2w1m",
-		"verified_epoch":	1798405972,
-		"verified_iso":	"2026-12-27T21:12:52Z",
-		"game":	"Age of History 3",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxyp8y6/cover.png?v=5704e79",
-		"category":	"2022",
-		"level":	"Sokoto",
-		"subcats":	"Difficulty: Very Easy, Civilization: Nigeria, Map: EarthM, Ruleset: Full control",
-		"primary_t":	57.9,
-		"players":	"KonohaZ",
-		"players_data":	[{
-				"name":	"KonohaZ",
-				"weblink":	"https://www.speedrun.com/users/KonohaZ",
-				"image":	"https://www.speedrun.com/static/user/xznneerx/image.png?v=e79bc50"
-			}],
-		"weblink":	"https://www.speedrun.com/AOH3/runs/yogn2w1m"
-	}, {
-		"run_id":	"yl8o22xz",
-		"verified_epoch":	1798405969,
-		"verified_iso":	"2026-12-27T21:12:49Z",
-		"game":	"Fun! Fun! Pingu Yokuso Nankyoku",
-		"game_cover":	"https://www.speedrun.com/static/game/y6553r86/cover.png?v=4906956",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	5347,
-		"players":	"wotln",
-		"players_data":	[{
-				"name":	"wotln",
-				"weblink":	"https://www.speedrun.com/users/wotln",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/fun_fun_pingu/runs/yl8o22xz"
-	}, {
-		"run_id":	"yj01ewdz",
-		"verified_epoch":	1798405866,
-		"verified_iso":	"2026-12-27T21:11:06Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Winter Cliff [19]",
-		"subcats":	"",
-		"primary_t":	165.76,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/yj01ewdz"
-	}, {
-		"run_id":	"y616gq6m",
-		"verified_epoch":	1798405828,
-		"verified_iso":	"2026-12-27T21:10:28Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Toy Box [10479]",
-		"subcats":	"",
-		"primary_t":	10.52,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/y616gq6m"
-	}, {
-		"run_id":	"zqoex51y",
-		"verified_epoch":	1798405826,
-		"verified_iso":	"2026-12-27T21:10:26Z",
-		"game":	"Age of History 3",
-		"game_cover":	"https://www.speedrun.com/static/game/3dxyp8y6/cover.png?v=5704e79",
-		"category":	"2022",
-		"level":	"Cossacks",
-		"subcats":	"Difficulty: Very Easy, Civilization: Ukraine, Map: EarthM, Ruleset: Full control",
-		"primary_t":	38.967,
-		"players":	"KonohaZ",
-		"players_data":	[{
-				"name":	"KonohaZ",
-				"weblink":	"https://www.speedrun.com/users/KonohaZ",
-				"image":	"https://www.speedrun.com/static/user/xznneerx/image.png?v=e79bc50"
-			}],
-		"weblink":	"https://www.speedrun.com/AOH3/runs/zqoex51y"
-	}, {
-		"run_id":	"y2ovnk5m",
-		"verified_epoch":	1798405796,
-		"verified_iso":	"2026-12-27T21:09:56Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Crazy Domino Palace (Experimental) [74567]",
-		"subcats":	"",
-		"primary_t":	88.25,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/y2ovnk5m"
-	}, {
-		"run_id":	"y4d2jk3y",
-		"verified_epoch":	1798405772,
-		"verified_iso":	"2026-12-27T21:09:32Z",
-		"game":	"Color Book Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/y65r2k41/cover.png?v=4efdeb0",
-		"category":	"Duo",
-		"level":	"Church (Revamp) [74483]",
-		"subcats":	"",
-		"primary_t":	50.51,
-		"players":	"Tomoya_ry, kottu",
-		"players_data":	[{
-				"name":	"Tomoya_ry",
-				"weblink":	"https://www.speedrun.com/users/Tomoya_ry",
-				"image":	"https://www.speedrun.com/static/user/jpymmrkj/image.png?v=820bfbb"
-			}, {
-				"name":	"kottu",
-				"weblink":	"https://www.speedrun.com/users/kottu",
-				"image":	"https://www.speedrun.com/static/user/8wlw6w4j/image.png?v=36fa902"
-			}],
-		"weblink":	"https://www.speedrun.com/Color_Book_CE/runs/y4d2jk3y"
 	}]
