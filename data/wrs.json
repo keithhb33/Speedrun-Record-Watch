@@ -1,4 +1,296 @@
 [{
+		"run_id":	"zg5g46ey",
+		"verified_epoch":	1798558442,
+		"verified_iso":	"2026-12-29T15:34:02Z",
+		"game":	"Bratz Babyz",
+		"game_cover":	"https://www.speedrun.com/static/game/3dxz8e41/cover.png?v=e238f86",
+		"category":	"Any%",
+		"level":	"",
+		"subcats":	"",
+		"primary_t":	2285.77,
+		"players":	"White1",
+		"players_data":	[{
+				"name":	"White1",
+				"weblink":	"https://www.speedrun.com/users/White1",
+				"image":	"https://www.speedrun.com/static/user/8l2qqlvx/image.png?v=57216c3"
+			}],
+		"weblink":	"https://www.speedrun.com/Bratz_Babyz/runs/zg5g46ey"
+	}, {
+		"run_id":	"y61d4xpm",
+		"verified_epoch":	1798558367,
+		"verified_iso":	"2026-12-29T15:32:47Z",
+		"game":	"Hill Climb Racing 2",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2erm5d/cover.png?v=807bb89",
+		"category":	"Time Trial",
+		"level":	"Downtown Madness",
+		"subcats":	"Vehicle: Havoc",
+		"primary_t":	10.731,
+		"players":	"Xsped",
+		"players_data":	[{
+				"name":	"Xsped",
+				"weblink":	"https://www.speedrun.com/users/Xsped",
+				"image":	"https://www.speedrun.com/static/user/8gy1o928/image.png?v=9b55cb4"
+			}],
+		"weblink":	"https://www.speedrun.com/hcr2/runs/y61d4xpm"
+	}, {
+		"run_id":	"mrg1p12z",
+		"verified_epoch":	1798558320,
+		"verified_iso":	"2026-12-29T15:32:00Z",
+		"game":	"Hill Climb Racing 2",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2erm5d/cover.png?v=807bb89",
+		"category":	"Time Trial",
+		"level":	"Fury Road",
+		"subcats":	"Vehicle: Havoc",
+		"primary_t":	15.898,
+		"players":	"Xsped",
+		"players_data":	[{
+				"name":	"Xsped",
+				"weblink":	"https://www.speedrun.com/users/Xsped",
+				"image":	"https://www.speedrun.com/static/user/8gy1o928/image.png?v=9b55cb4"
+			}],
+		"weblink":	"https://www.speedrun.com/hcr2/runs/mrg1p12z"
+	}, {
+		"run_id":	"yd7rx90y",
+		"verified_epoch":	1798558279,
+		"verified_iso":	"2026-12-29T15:31:19Z",
+		"game":	"Hill Climb Racing 2",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2erm5d/cover.png?v=807bb89",
+		"category":	"Time Trial",
+		"level":	"Racing Wild",
+		"subcats":	"Vehicle: Offroader",
+		"primary_t":	7.911,
+		"players":	"Xsped",
+		"players_data":	[{
+				"name":	"Xsped",
+				"weblink":	"https://www.speedrun.com/users/Xsped",
+				"image":	"https://www.speedrun.com/static/user/8gy1o928/image.png?v=9b55cb4"
+			}],
+		"weblink":	"https://www.speedrun.com/hcr2/runs/yd7rx90y"
+	}, {
+		"run_id":	"yw9qo5nm",
+		"verified_epoch":	1798558252,
+		"verified_iso":	"2026-12-29T15:30:52Z",
+		"game":	"Hill Climb Racing 2",
+		"game_cover":	"https://www.speedrun.com/static/game/nd2erm5d/cover.png?v=807bb89",
+		"category":	"Time Trial",
+		"level":	"Nature Calls",
+		"subcats":	"Vehicle: Offroader",
+		"primary_t":	10.81,
+		"players":	"Xsped",
+		"players_data":	[{
+				"name":	"Xsped",
+				"weblink":	"https://www.speedrun.com/users/Xsped",
+				"image":	"https://www.speedrun.com/static/user/8gy1o928/image.png?v=9b55cb4"
+			}],
+		"weblink":	"https://www.speedrun.com/hcr2/runs/yw9qo5nm"
+	}, {
+		"run_id":	"m7kdre4z",
+		"verified_epoch":	1798557988,
+		"verified_iso":	"2026-12-29T15:26:28Z",
+		"game":	"Drive UP Together",
+		"game_cover":	"https://www.speedrun.com/static/game/268p8jkd/cover.png?v=35efa7a",
+		"category":	"Unrestricted",
+		"level":	"",
+		"subcats":	"Players: P1, Maps: Neon Junction",
+		"primary_t":	1,
+		"players":	"HEMNET",
+		"players_data":	[{
+				"name":	"HEMNET",
+				"weblink":	"https://www.speedrun.com/users/HEMNET",
+				"image":	"https://www.speedrun.com/static/user/8g293lpj/image.png?v=3e2f9d7"
+			}],
+		"weblink":	"https://www.speedrun.com/DriveUPTogether/runs/m7kdre4z"
+	}, {
+		"run_id":	"y2ovo45m",
+		"verified_epoch":	1798557824,
+		"verified_iso":	"2026-12-29T15:23:44Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
+		"category":	"Grandparents%",
+		"level":	"",
+		"subcats":	"Platform Sub-category: Mobile, Game Version: v1.2/v1.3, Seed System: Set Seed, Grandparents: Grandpa, Action: Kill",
+		"primary_t":	4.85,
+		"players":	"UnCrownZ",
+		"players_data":	[{
+				"name":	"UnCrownZ",
+				"weblink":	"https://www.speedrun.com/users/UnCrownZ",
+				"image":	"https://www.speedrun.com/static/user/jolwpn3j/image.png?v=760f436"
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/y2ovo45m"
+	}, {
+		"run_id":	"zql1o05y",
+		"verified_epoch":	1798557776,
+		"verified_iso":	"2026-12-29T15:22:56Z",
+		"game":	"Google Snake Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/9dow0go1/cover.png?v=02e8dd5",
+		"category":	"All Apples",
+		"level":	"Chess Mode (Modded)",
+		"subcats":	"Multi Apple Amount: 5 Apples, Board Size: Small, Speed: Slow",
+		"primary_t":	238.442,
+		"players":	"Never_Always",
+		"players_data":	[{
+				"name":	"Never_Always",
+				"weblink":	"https://www.speedrun.com/users/Never_Always",
+				"image":	"https://www.speedrun.com/static/user/j5qn00nj/image.png?v=adc021d"
+			}],
+		"weblink":	"https://www.speedrun.com/snake_game_ce/runs/zql1o05y"
+	}, {
+		"run_id":	"znn1np8z",
+		"verified_epoch":	1798557711,
+		"verified_iso":	"2026-12-29T15:21:51Z",
+		"game":	"Streets of Rage 2 : New Era",
+		"game_cover":	"https://www.speedrun.com/static/game/v1pxkj46/cover.png?v=522a9eb",
+		"category":	"3 Players",
+		"level":	"",
+		"subcats":	"Difficulty: Mania, P1: Max, P2: Shiva, P3: Blaze, Patch: V3.2.x",
+		"primary_t":	1692.49,
+		"players":	"Kendoelduro, Drondweller, MiraiMik",
+		"players_data":	[{
+				"name":	"Kendoelduro",
+				"weblink":	"https://www.speedrun.com/users/Kendoelduro",
+				"image":	"https://www.speedrun.com/static/user/j5w0m06j/image.png?v=e253846"
+			}, {
+				"name":	"Drondweller",
+				"weblink":	"https://www.speedrun.com/users/Drondweller",
+				"image":	"https://www.speedrun.com/static/user/x35nveqj/image.png?v=78e7d8a"
+			}, {
+				"name":	"MiraiMik",
+				"weblink":	"https://www.speedrun.com/users/MiraiMik",
+				"image":	"https://www.speedrun.com/static/user/j2pqyn78/image.png?v=a5bad8b"
+			}],
+		"weblink":	"https://www.speedrun.com/sor2newera/runs/znn1np8z"
+	}, {
+		"run_id":	"z5q0e9ez",
+		"verified_epoch":	1798557655,
+		"verified_iso":	"2026-12-29T15:20:55Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
+		"category":	"ve1.7",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: v1.2/v1.3, Seed System: Set Seed, Sub-category: Any% Glitched, Difficulty: Extreme, Grandpa: No Grandpa, Ending: Car Ending",
+		"primary_t":	102.333,
+		"players":	"Shahbazyan",
+		"players_data":	[{
+				"name":	"Shahbazyan",
+				"weblink":	"https://www.speedrun.com/users/Shahbazyan",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/z5q0e9ez"
+	}, {
+		"run_id":	"znn1d97z",
+		"verified_epoch":	1798557609,
+		"verified_iso":	"2026-12-29T15:20:09Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
+		"category":	"ve1.4",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: Rust Rewrite, Seed System: Set Seed, Sub-category: Any% Glitchless, Difficulty: No Granny, Grandpa: No Grandpa, Difficulty (No Granny): Easy",
+		"primary_t":	12.95,
+		"players":	"2019",
+		"players_data":	[{
+				"name":	"2019",
+				"weblink":	"https://www.speedrun.com/users/2019",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/znn1d97z"
+	}, {
+		"run_id":	"y61dnlpm",
+		"verified_epoch":	1798557336,
+		"verified_iso":	"2026-12-29T15:15:36Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
+		"category":	"Shotgun Assemble%",
+		"level":	"",
+		"subcats":	"Platform Sub-category: Mobile, Game Version: v1.2/v1.3, Seed System: Set Seed",
+		"primary_t":	13.8,
+		"players":	"qicaoq",
+		"players_data":	[{
+				"name":	"qicaoq",
+				"weblink":	"https://www.speedrun.com/users/qicaoq",
+				"image":	"https://www.speedrun.com/static/user/8e5gen28/image.png?v=4fd6680"
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/y61dnlpm"
+	}, {
+		"run_id":	"zql1xqxy",
+		"verified_epoch":	1798557324,
+		"verified_iso":	"2026-12-29T15:15:24Z",
+		"game":	"WRC Generations",
+		"game_cover":	"https://www.speedrun.com/static/game/9d38n5y1/cover.png?v=69d63fb",
+		"category":	"WRC2",
+		"level":	"Monte Carlo - Agnières-en-Dévoluy",
+		"subcats":	"Car Used (WRC2): Hyundai i20 N Rally2",
+		"primary_t":	311.594,
+		"players":	"Tonix",
+		"players_data":	[{
+				"name":	"Tonix",
+				"weblink":	"https://www.speedrun.com/users/Tonix",
+				"image":	"https://www.speedrun.com/static/user/j4p5lowj/image.png?v=e95e583"
+			}],
+		"weblink":	"https://www.speedrun.com/wrc_generations/runs/zql1xqxy"
+	}, {
+		"run_id":	"z5qrx5gz",
+		"verified_epoch":	1798557174,
+		"verified_iso":	"2026-12-29T15:12:54Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
+		"category":	"ve1.8",
+		"level":	"",
+		"subcats":	"Platform Sub-category: PC, Game Version: v1.9, Seed System: Random Seed, Sub-category: Any% Glitchless, Difficulty: No Granny, Grandpa: No Grandpa, Ending: All Endings, Difficulty (No Granny): Easy",
+		"primary_t":	1060.933,
+		"players":	"airboom1",
+		"players_data":	[{
+				"name":	"airboom1",
+				"weblink":	"https://www.speedrun.com/users/airboom1",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/z5qrx5gz"
+	}, {
+		"run_id":	"y2oxo76m",
+		"verified_epoch":	1798557115,
+		"verified_iso":	"2026-12-29T15:11:55Z",
+		"game":	"Streets of Rage 2 : New Era",
+		"game_cover":	"https://www.speedrun.com/static/game/v1pxkj46/cover.png?v=522a9eb",
+		"category":	"4 Players",
+		"level":	"",
+		"subcats":	"Difficulty: Normal, P1: Max, P2: Axel, P3: Skate, P4: Shiva, Patch: V3.2.x",
+		"primary_t":	1075.2,
+		"players":	"Kendoelduro, MiraiMik, apinardo_, Drondweller",
+		"players_data":	[{
+				"name":	"Kendoelduro",
+				"weblink":	"https://www.speedrun.com/users/Kendoelduro",
+				"image":	"https://www.speedrun.com/static/user/j5w0m06j/image.png?v=e253846"
+			}, {
+				"name":	"MiraiMik",
+				"weblink":	"https://www.speedrun.com/users/MiraiMik",
+				"image":	"https://www.speedrun.com/static/user/j2pqyn78/image.png?v=a5bad8b"
+			}, {
+				"name":	"apinardo_",
+				"weblink":	"https://www.speedrun.com/users/apinardo_",
+				"image":	"https://www.speedrun.com/static/user/jpmr5qyj/image.png?v=0bf4fa7"
+			}, {
+				"name":	"Drondweller",
+				"weblink":	"https://www.speedrun.com/users/Drondweller",
+				"image":	"https://www.speedrun.com/static/user/x35nveqj/image.png?v=78e7d8a"
+			}],
+		"weblink":	"https://www.speedrun.com/sor2newera/runs/y2oxo76m"
+	}, {
+		"run_id":	"y61dkn1m",
+		"verified_epoch":	1798557039,
+		"verified_iso":	"2026-12-29T15:10:39Z",
+		"game":	"Kirby: Triple Deluxe",
+		"game_cover":	"https://www.speedrun.com/static/game/29d3z91l/cover.png?v=ad081a6",
+		"category":	"Normal",
+		"level":	"Kirby Fighters: Hammer",
+		"subcats":	"Version: Digital",
+		"primary_t":	173.71,
+		"players":	"Bliem_xx",
+		"players_data":	[{
+				"name":	"Bliem_xx",
+				"weblink":	"https://www.speedrun.com/users/Bliem_xx",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/ktd/runs/y61dkn1m"
+	}, {
 		"run_id":	"y87d5enz",
 		"verified_epoch":	1798556755,
 		"verified_iso":	"2026-12-29T15:05:55Z",
@@ -16145,1211 +16437,4 @@
 				"image":	"https://www.speedrun.com/static/user/jn11ym18/image.png?v=05903cd"
 			}],
 		"weblink":	"https://www.speedrun.com/stdo/runs/y87dnj1z"
-	}, {
-		"run_id":	"y61d8npm",
-		"verified_epoch":	1798472072,
-		"verified_iso":	"2026-12-28T15:34:32Z",
-		"game":	"Save the Doge Online",
-		"game_cover":	"https://www.speedrun.com/static/game/9d377xy6/cover.png?v=8ffad42",
-		"category":	"Any%",
-		"level":	"38",
-		"subcats":	"",
-		"primary_t":	9.1,
-		"players":	"Twitawoo36",
-		"players_data":	[{
-				"name":	"Twitawoo36",
-				"weblink":	"https://www.speedrun.com/users/Twitawoo36",
-				"image":	"https://www.speedrun.com/static/user/jn11ym18/image.png?v=05903cd"
-			}],
-		"weblink":	"https://www.speedrun.com/stdo/runs/y61d8npm"
-	}, {
-		"run_id":	"z0grkoey",
-		"verified_epoch":	1798472034,
-		"verified_iso":	"2026-12-28T15:33:54Z",
-		"game":	"Save the Doge Online",
-		"game_cover":	"https://www.speedrun.com/static/game/9d377xy6/cover.png?v=8ffad42",
-		"category":	"Any%",
-		"level":	"37",
-		"subcats":	"",
-		"primary_t":	8.333,
-		"players":	"Twitawoo36",
-		"players_data":	[{
-				"name":	"Twitawoo36",
-				"weblink":	"https://www.speedrun.com/users/Twitawoo36",
-				"image":	"https://www.speedrun.com/static/user/jn11ym18/image.png?v=05903cd"
-			}],
-		"weblink":	"https://www.speedrun.com/stdo/runs/z0grkoey"
-	}, {
-		"run_id":	"m7k8415z",
-		"verified_epoch":	1798472026,
-		"verified_iso":	"2026-12-28T15:33:46Z",
-		"game":	"Star Wars: Rogue Squadron - Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/9d3w7g91/cover.png?v=1033c05",
-		"category":	"ATST",
-		"level":	"Chicken",
-		"subcats":	"Medal: Any medal",
-		"primary_t":	147,
-		"players":	"FlickyBirb",
-		"players_data":	[{
-				"name":	"FlickyBirb",
-				"weblink":	"https://www.speedrun.com/users/FlickyBirb",
-				"image":	"https://www.speedrun.com/static/user/j5rrl6qx/image.png?v=5c6e708"
-			}],
-		"weblink":	"https://www.speedrun.com/Star_Wars_Rogue_Squadron__Category_Extensions/runs/m7k8415z"
-	}, {
-		"run_id":	"zql1441y",
-		"verified_epoch":	1798471995,
-		"verified_iso":	"2026-12-28T15:33:15Z",
-		"game":	"Doritos Crash Course 2",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gn9zo1/cover.png?v=19c11a3",
-		"category":	"No Chicken Glitchless",
-		"level":	"Antarctic 3: Shockwave",
-		"subcats":	"",
-		"primary_t":	38.454,
-		"players":	"nixleton",
-		"players_data":	[{
-				"name":	"nixleton",
-				"weblink":	"https://www.speedrun.com/users/nixleton",
-				"image":	"https://www.speedrun.com/static/user/j9pooqwx/image.png?v=a36e66b"
-			}],
-		"weblink":	"https://www.speedrun.com/doritoscc2/runs/zql1441y"
-	}, {
-		"run_id":	"y61d891m",
-		"verified_epoch":	1798471992,
-		"verified_iso":	"2026-12-28T15:33:12Z",
-		"game":	"Save the Doge Online",
-		"game_cover":	"https://www.speedrun.com/static/game/9d377xy6/cover.png?v=8ffad42",
-		"category":	"Any%",
-		"level":	"36",
-		"subcats":	"",
-		"primary_t":	11.633,
-		"players":	"Twitawoo36",
-		"players_data":	[{
-				"name":	"Twitawoo36",
-				"weblink":	"https://www.speedrun.com/users/Twitawoo36",
-				"image":	"https://www.speedrun.com/static/user/jn11ym18/image.png?v=05903cd"
-			}],
-		"weblink":	"https://www.speedrun.com/stdo/runs/y61d891m"
-	}, {
-		"run_id":	"zql1pw5y",
-		"verified_epoch":	1798471974,
-		"verified_iso":	"2026-12-28T15:32:54Z",
-		"game":	"DUSK",
-		"game_cover":	"https://www.speedrun.com/static/game/268ykodp/cover.png?v=b3bf2a6",
-		"category":	"Any%",
-		"level":	"E1M1 (Head Cheese)",
-		"subcats":	"Boundaries: Inbounds, Difficulty: Standard, Platform: PC AutoBhop",
-		"primary_t":	7.97,
-		"players":	"lachlannmagnus",
-		"players_data":	[{
-				"name":	"lachlannmagnus",
-				"weblink":	"https://www.speedrun.com/users/lachlannmagnus",
-				"image":	"https://www.speedrun.com/static/user/8rm5wegj/image.png?v=cb0ee96"
-			}],
-		"weblink":	"https://www.speedrun.com/dusk/runs/zql1pw5y"
-	}, {
-		"run_id":	"yw71512z",
-		"verified_epoch":	1798471971,
-		"verified_iso":	"2026-12-28T15:32:51Z",
-		"game":	"Payback 2",
-		"game_cover":	"https://www.speedrun.com/static/game/j1llm971/cover.png?v=d07b808",
-		"category":	"Story Mode",
-		"level":	"",
-		"subcats":	"Chapter: Remote Control Spec., Glitch: Glitchless",
-		"primary_t":	80.036,
-		"players":	"NongpatPlaza748",
-		"players_data":	[{
-				"name":	"NongpatPlaza748",
-				"weblink":	"https://www.speedrun.com/users/NongpatPlaza748",
-				"image":	"https://www.speedrun.com/static/user/81931yqx/image.png?v=4ef436a"
-			}],
-		"weblink":	"https://www.speedrun.com/payback2/runs/yw71512z"
-	}, {
-		"run_id":	"zql15v5y",
-		"verified_epoch":	1798471948,
-		"verified_iso":	"2026-12-28T15:32:28Z",
-		"game":	"SPLASHrooms: Backrooms Horror",
-		"game_cover":	"https://www.speedrun.com/static/game/46wje7nd/cover.png?v=5b1e3a5",
-		"category":	"Any%",
-		"level":	"13",
-		"subcats":	"",
-		"primary_t":	11.86,
-		"players":	"SRV_BUTCHER",
-		"players_data":	[{
-				"name":	"SRV_BUTCHER",
-				"weblink":	"https://www.speedrun.com/users/SRV_BUTCHER",
-				"image":	"https://www.speedrun.com/static/user/jp95pgk8/image.png?v=8fcbaf1"
-			}],
-		"weblink":	"https://www.speedrun.com/SPLASHrooms_Backrooms_Horror/runs/zql15v5y"
-	}, {
-		"run_id":	"y2oxr76m",
-		"verified_epoch":	1798471941,
-		"verified_iso":	"2026-12-28T15:32:21Z",
-		"game":	"Save the Doge Online",
-		"game_cover":	"https://www.speedrun.com/static/game/9d377xy6/cover.png?v=8ffad42",
-		"category":	"Any%",
-		"level":	"35",
-		"subcats":	"",
-		"primary_t":	8.767,
-		"players":	"Twitawoo36",
-		"players_data":	[{
-				"name":	"Twitawoo36",
-				"weblink":	"https://www.speedrun.com/users/Twitawoo36",
-				"image":	"https://www.speedrun.com/static/user/jn11ym18/image.png?v=05903cd"
-			}],
-		"weblink":	"https://www.speedrun.com/stdo/runs/y2oxr76m"
-	}, {
-		"run_id":	"m3prgggz",
-		"verified_epoch":	1798471927,
-		"verified_iso":	"2026-12-28T15:32:07Z",
-		"game":	"Doritos Crash Course 2",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gn9zo1/cover.png?v=19c11a3",
-		"category":	"No Chicken Glitchless",
-		"level":	"Antarctic 2*: Double Trouble",
-		"subcats":	"",
-		"primary_t":	42.316,
-		"players":	"nixleton",
-		"players_data":	[{
-				"name":	"nixleton",
-				"weblink":	"https://www.speedrun.com/users/nixleton",
-				"image":	"https://www.speedrun.com/static/user/j9pooqwx/image.png?v=a36e66b"
-			}],
-		"weblink":	"https://www.speedrun.com/doritoscc2/runs/m3prgggz"
-	}, {
-		"run_id":	"z5qr6dgz",
-		"verified_epoch":	1798471884,
-		"verified_iso":	"2026-12-28T15:31:24Z",
-		"game":	"Save the Doge Online",
-		"game_cover":	"https://www.speedrun.com/static/game/9d377xy6/cover.png?v=8ffad42",
-		"category":	"Any%",
-		"level":	"34",
-		"subcats":	"",
-		"primary_t":	10.05,
-		"players":	"Twitawoo36",
-		"players_data":	[{
-				"name":	"Twitawoo36",
-				"weblink":	"https://www.speedrun.com/users/Twitawoo36",
-				"image":	"https://www.speedrun.com/static/user/jn11ym18/image.png?v=05903cd"
-			}],
-		"weblink":	"https://www.speedrun.com/stdo/runs/z5qr6dgz"
-	}, {
-		"run_id":	"yjrqlpdz",
-		"verified_epoch":	1798471862,
-		"verified_iso":	"2026-12-28T15:31:02Z",
-		"game":	"Payback 2",
-		"game_cover":	"https://www.speedrun.com/static/game/j1llm971/cover.png?v=d07b808",
-		"category":	"Story Mode",
-		"level":	"",
-		"subcats":	"Chapter: Ready or Not Spec., Glitch: Glitch",
-		"primary_t":	0.001,
-		"players":	"!Do not submit here!",
-		"players_data":	[{
-				"name":	"!Do not submit here!",
-				"weblink":	"",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/payback2/runs/yjrqlpdz"
-	}, {
-		"run_id":	"z5qr33jz",
-		"verified_epoch":	1798471847,
-		"verified_iso":	"2026-12-28T15:30:47Z",
-		"game":	"Doritos Crash Course 2",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gn9zo1/cover.png?v=19c11a3",
-		"category":	"No Chicken Glitchless",
-		"level":	"Egypt 1: Sand Shenanigans",
-		"subcats":	"",
-		"primary_t":	43.883,
-		"players":	"nixleton",
-		"players_data":	[{
-				"name":	"nixleton",
-				"weblink":	"https://www.speedrun.com/users/nixleton",
-				"image":	"https://www.speedrun.com/static/user/j9pooqwx/image.png?v=a36e66b"
-			}],
-		"weblink":	"https://www.speedrun.com/doritoscc2/runs/z5qr33jz"
-	}, {
-		"run_id":	"zx1g5oqy",
-		"verified_epoch":	1798471846,
-		"verified_iso":	"2026-12-28T15:30:46Z",
-		"game":	"Save the Doge Online",
-		"game_cover":	"https://www.speedrun.com/static/game/9d377xy6/cover.png?v=8ffad42",
-		"category":	"Any%",
-		"level":	"33",
-		"subcats":	"",
-		"primary_t":	8.417,
-		"players":	"Twitawoo36",
-		"players_data":	[{
-				"name":	"Twitawoo36",
-				"weblink":	"https://www.speedrun.com/users/Twitawoo36",
-				"image":	"https://www.speedrun.com/static/user/jn11ym18/image.png?v=05903cd"
-			}],
-		"weblink":	"https://www.speedrun.com/stdo/runs/zx1g5oqy"
-	}, {
-		"run_id":	"zg5x06ey",
-		"verified_epoch":	1798471752,
-		"verified_iso":	"2026-12-28T15:29:12Z",
-		"game":	"Doritos Crash Course 2",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gn9zo1/cover.png?v=19c11a3",
-		"category":	"No Chicken Glitchless",
-		"level":	"Egypt 1: Sand Shenanigans",
-		"subcats":	"",
-		"primary_t":	44.816,
-		"players":	"luigit1010",
-		"players_data":	[{
-				"name":	"luigit1010",
-				"weblink":	"https://www.speedrun.com/users/luigit1010",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/doritoscc2/runs/zg5x06ey"
-	}, {
-		"run_id":	"m7kdv70z",
-		"verified_epoch":	1798471748,
-		"verified_iso":	"2026-12-28T15:29:08Z",
-		"game":	"Save the Doge Online",
-		"game_cover":	"https://www.speedrun.com/static/game/9d377xy6/cover.png?v=8ffad42",
-		"category":	"Any%",
-		"level":	"32",
-		"subcats":	"",
-		"primary_t":	10.95,
-		"players":	"Twitawoo36",
-		"players_data":	[{
-				"name":	"Twitawoo36",
-				"weblink":	"https://www.speedrun.com/users/Twitawoo36",
-				"image":	"https://www.speedrun.com/static/user/jn11ym18/image.png?v=05903cd"
-			}],
-		"weblink":	"https://www.speedrun.com/stdo/runs/m7kdv70z"
-	}, {
-		"run_id":	"yog56ddm",
-		"verified_epoch":	1798471747,
-		"verified_iso":	"2026-12-28T15:29:07Z",
-		"game":	"Stardew Valley Category Extension",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zkvv01/cover.png?v=6e896f7",
-		"category":	"Meme",
-		"level":	"",
-		"subcats":	"Version: 1.6x, Animation Canceling: No, Number of players: 1, Meme: HatMouse, Coop: Singleplayer, Glitches: Glitchless",
-		"primary_t":	198.64,
-		"players":	"DucksIt",
-		"players_data":	[{
-				"name":	"DucksIt",
-				"weblink":	"https://www.speedrun.com/users/DucksIt",
-				"image":	"https://www.speedrun.com/static/user/8eonwk7j/image.png?v=7a2dbc6"
-			}],
-		"weblink":	"https://www.speedrun.com/stardew_valley_category_extension/runs/yog56ddm"
-	}, {
-		"run_id":	"mk6gr5vz",
-		"verified_epoch":	1798471709,
-		"verified_iso":	"2026-12-28T15:28:29Z",
-		"game":	"Save the Doge Online",
-		"game_cover":	"https://www.speedrun.com/static/game/9d377xy6/cover.png?v=8ffad42",
-		"category":	"Any%",
-		"level":	"31",
-		"subcats":	"",
-		"primary_t":	9.05,
-		"players":	"Twitawoo36",
-		"players_data":	[{
-				"name":	"Twitawoo36",
-				"weblink":	"https://www.speedrun.com/users/Twitawoo36",
-				"image":	"https://www.speedrun.com/static/user/jn11ym18/image.png?v=05903cd"
-			}],
-		"weblink":	"https://www.speedrun.com/stdo/runs/mk6gr5vz"
-	}, {
-		"run_id":	"yvd2k7oy",
-		"verified_epoch":	1798471691,
-		"verified_iso":	"2026-12-28T15:28:11Z",
-		"game":	"Doritos Crash Course 2",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gn9zo1/cover.png?v=19c11a3",
-		"category":	"No Chicken Glitchless",
-		"level":	"Pirate Island 3: Walkin' da Plank",
-		"subcats":	"",
-		"primary_t":	49.455,
-		"players":	"luigit1010",
-		"players_data":	[{
-				"name":	"luigit1010",
-				"weblink":	"https://www.speedrun.com/users/luigit1010",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/doritoscc2/runs/yvd2k7oy"
-	}, {
-		"run_id":	"y9r9w3vy",
-		"verified_epoch":	1798471637,
-		"verified_iso":	"2026-12-28T15:27:17Z",
-		"game":	"SPLASHrooms: Backrooms Horror",
-		"game_cover":	"https://www.speedrun.com/static/game/46wje7nd/cover.png?v=5b1e3a5",
-		"category":	"Any%",
-		"level":	"12",
-		"subcats":	"",
-		"primary_t":	13.04,
-		"players":	"SRV_BUTCHER",
-		"players_data":	[{
-				"name":	"SRV_BUTCHER",
-				"weblink":	"https://www.speedrun.com/users/SRV_BUTCHER",
-				"image":	"https://www.speedrun.com/static/user/jp95pgk8/image.png?v=8fcbaf1"
-			}],
-		"weblink":	"https://www.speedrun.com/SPLASHrooms_Backrooms_Horror/runs/y9r9w3vy"
-	}, {
-		"run_id":	"yw90gl9m",
-		"verified_epoch":	1798471584,
-		"verified_iso":	"2026-12-28T15:26:24Z",
-		"game":	"Doritos Crash Course 2",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gn9zo1/cover.png?v=19c11a3",
-		"category":	"No Chicken Glitchless",
-		"level":	"Antarctic 5: Iceberg Alley",
-		"subcats":	"",
-		"primary_t":	59.868,
-		"players":	"nixleton",
-		"players_data":	[{
-				"name":	"nixleton",
-				"weblink":	"https://www.speedrun.com/users/nixleton",
-				"image":	"https://www.speedrun.com/static/user/j9pooqwx/image.png?v=a36e66b"
-			}],
-		"weblink":	"https://www.speedrun.com/doritoscc2/runs/yw90gl9m"
-	}, {
-		"run_id":	"yow7567z",
-		"verified_epoch":	1798471503,
-		"verified_iso":	"2026-12-28T15:25:03Z",
-		"game":	"Yamanosusume Next Sum mit ~ Ano Yama ni, Mou Ichido ~",
-		"game_cover":	"https://www.speedrun.com/static/game/yd47zjpd/cover.png?v=ab0fad6",
-		"category":	"Mount Takao summit",
-		"level":	"",
-		"subcats":	"Started console: Switch/PS4, Mount Takao hiking route: Cable car",
-		"primary_t":	284,
-		"players":	"Katsushi1998",
-		"players_data":	[{
-				"name":	"Katsushi1998",
-				"weblink":	"https://www.speedrun.com/users/Katsushi1998",
-				"image":	"https://www.speedrun.com/static/user/1xyed5n8/image.png?v=5a42861"
-			}],
-		"weblink":	"https://www.speedrun.com/Yamanosusume_Next_Sum_mit__Ano_Yama_ni_Mou_Ichido_/runs/yow7567z"
-	}, {
-		"run_id":	"yj0g753z",
-		"verified_epoch":	1798471373,
-		"verified_iso":	"2026-12-28T15:22:53Z",
-		"game":	"The Last Elevator",
-		"game_cover":	"https://www.speedrun.com/static/game/369yoml1/cover.png?v=1c90ae3",
-		"category":	"Any% (50 Floors)",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	158.32,
-		"players":	"KonyaliAbyss",
-		"players_data":	[{
-				"name":	"KonyaliAbyss",
-				"weblink":	"https://www.speedrun.com/users/KonyaliAbyss",
-				"image":	"https://www.speedrun.com/static/user/8ez9dy68/image.png?v=65e6a42"
-			}],
-		"weblink":	"https://www.speedrun.com/The_Last_Elevator/runs/yj0g753z"
-	}, {
-		"run_id":	"znn1508z",
-		"verified_epoch":	1798471344,
-		"verified_iso":	"2026-12-28T15:22:24Z",
-		"game":	"Mario Kart DS Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/pdv2jjk6/cover.png?v=15f5f44",
-		"category":	"No-R",
-		"level":	"Rainbow Road",
-		"subcats":	"Category: Full Course, No-R Restrictions: Unrestricted",
-		"primary_t":	134.336,
-		"players":	"NorthernForrest",
-		"players_data":	[{
-				"name":	"NorthernForrest",
-				"weblink":	"https://www.speedrun.com/users/NorthernForrest",
-				"image":	"https://www.speedrun.com/static/user/8lp5po4j/image.png?v=a14c130"
-			}],
-		"weblink":	"https://www.speedrun.com/mkdsce/runs/znn1508z"
-	}, {
-		"run_id":	"mrpvl48z",
-		"verified_epoch":	1798471314,
-		"verified_iso":	"2026-12-28T15:21:54Z",
-		"game":	"Stardew Valley",
-		"game_cover":	"https://www.speedrun.com/static/game/9d3q7e1l/cover.png?v=6e896f7",
-		"category":	"Restoration",
-		"level":	"",
-		"subcats":	"Subcategory: The Missing Bundle, Version: 1.6x, Farm Type: Forest, Remixed Bundles: Standard, Coop: Singleplayer, Glitches: Glitches, Remixed Mines: No, Used Cart: No, Animation Canceling: No, Number of players: 1",
-		"primary_t":	32.2,
-		"players":	"lpandak",
-		"players_data":	[{
-				"name":	"lpandak",
-				"weblink":	"https://www.speedrun.com/users/lpandak",
-				"image":	"https://www.speedrun.com/static/user/8d06dvgx/image.png?v=4c82a69"
-			}],
-		"weblink":	"https://www.speedrun.com/stardew_valley/runs/mrpvl48z"
-	}, {
-		"run_id":	"zx1g075y",
-		"verified_epoch":	1798471297,
-		"verified_iso":	"2026-12-28T15:21:37Z",
-		"game":	"Exoracer",
-		"game_cover":	"https://www.speedrun.com/static/game/9d38pre1/cover.png?v=cb2a4a5",
-		"category":	"All Easy Levels",
-		"level":	"",
-		"subcats":	"Easy version: 2.3+, Generation: Generation 1",
-		"primary_t":	131.508,
-		"players":	"qnavu",
-		"players_data":	[{
-				"name":	"qnavu",
-				"weblink":	"https://www.speedrun.com/users/qnavu",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/exoracer/runs/zx1g075y"
-	}, {
-		"run_id":	"zql1515y",
-		"verified_epoch":	1798471289,
-		"verified_iso":	"2026-12-28T15:21:29Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"8. Les Docks du ciel",
-		"subcats":	"",
-		"primary_t":	19.251,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/zql1515y"
-	}, {
-		"run_id":	"m3pr2rwz",
-		"verified_epoch":	1798471285,
-		"verified_iso":	"2026-12-28T15:21:25Z",
-		"game":	"Save the Doge Online",
-		"game_cover":	"https://www.speedrun.com/static/game/9d377xy6/cover.png?v=8ffad42",
-		"category":	"Any%",
-		"level":	"30",
-		"subcats":	"",
-		"primary_t":	14.833,
-		"players":	"Twitawoo36",
-		"players_data":	[{
-				"name":	"Twitawoo36",
-				"weblink":	"https://www.speedrun.com/users/Twitawoo36",
-				"image":	"https://www.speedrun.com/static/user/jn11ym18/image.png?v=05903cd"
-			}],
-		"weblink":	"https://www.speedrun.com/stdo/runs/m3pr2rwz"
-	}, {
-		"run_id":	"z5qr6rgz",
-		"verified_epoch":	1798471282,
-		"verified_iso":	"2026-12-28T15:21:22Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"8. Les Docks du ciel",
-		"subcats":	"",
-		"primary_t":	19.251,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/z5qr6rgz"
-	}, {
-		"run_id":	"zx1g5gqy",
-		"verified_epoch":	1798471275,
-		"verified_iso":	"2026-12-28T15:21:15Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"6. La Fonderie",
-		"subcats":	"",
-		"primary_t":	18.671,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/zx1g5gqy"
-	}, {
-		"run_id":	"m7kdvd0z",
-		"verified_epoch":	1798471267,
-		"verified_iso":	"2026-12-28T15:21:07Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"6. La Fonderie",
-		"subcats":	"",
-		"primary_t":	18.671,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/m7kdvd0z"
-	}, {
-		"run_id":	"mk6grgvz",
-		"verified_epoch":	1798471261,
-		"verified_iso":	"2026-12-28T15:21:01Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"5. Le Bois des Lucioles",
-		"subcats":	"",
-		"primary_t":	19.296,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/mk6grgvz"
-	}, {
-		"run_id":	"z1er7rgy",
-		"verified_epoch":	1798471254,
-		"verified_iso":	"2026-12-28T15:20:54Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"5. Le Bois des Lucioles",
-		"subcats":	"",
-		"primary_t":	19.296,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/z1er7rgy"
-	}, {
-		"run_id":	"yd7rorwy",
-		"verified_epoch":	1798471250,
-		"verified_iso":	"2026-12-28T15:20:50Z",
-		"game":	"Spider-Man 3",
-		"game_cover":	"https://www.speedrun.com/static/game/9d35ge1l/cover.png?v=1d0b1be",
-		"category":	"100%",
-		"level":	"",
-		"subcats":	"Suit: Black Suit (NG+)",
-		"primary_t":	24645,
-		"players":	"Just_Faze",
-		"players_data":	[{
-				"name":	"Just_Faze",
-				"weblink":	"https://www.speedrun.com/users/Just_Faze",
-				"image":	"https://www.speedrun.com/static/user/jo343n7j/image.png?v=02681f1"
-			}],
-		"weblink":	"https://www.speedrun.com/spiderman3/runs/yd7rorwy"
-	}, {
-		"run_id":	"zpj1518z",
-		"verified_epoch":	1798471248,
-		"verified_iso":	"2026-12-28T15:20:48Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"4. La Canopée en fleurs",
-		"subcats":	"",
-		"primary_t":	23.333,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/zpj1518z"
-	}, {
-		"run_id":	"yow7577z",
-		"verified_epoch":	1798471240,
-		"verified_iso":	"2026-12-28T15:20:40Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"4. La Canopée en fleurs",
-		"subcats":	"",
-		"primary_t":	23.333,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/yow7577z"
-	}, {
-		"run_id":	"meq7p79m",
-		"verified_epoch":	1798471233,
-		"verified_iso":	"2026-12-28T15:20:33Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"3. La Serre",
-		"subcats":	"",
-		"primary_t":	21.842,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/meq7p79m"
-	}, {
-		"run_id":	"zg5g9gvy",
-		"verified_epoch":	1798471226,
-		"verified_iso":	"2026-12-28T15:20:26Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"3. La Serre",
-		"subcats":	"",
-		"primary_t":	21.842,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/zg5g9gvy"
-	}, {
-		"run_id":	"yj0g7g3z",
-		"verified_epoch":	1798471220,
-		"verified_iso":	"2026-12-28T15:20:20Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"2. Les Égouts",
-		"subcats":	"",
-		"primary_t":	24.544,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/yj0g7g3z"
-	}, {
-		"run_id":	"yw9q5qpm",
-		"verified_epoch":	1798471213,
-		"verified_iso":	"2026-12-28T15:20:13Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"2. Les Égouts",
-		"subcats":	"",
-		"primary_t":	24.544,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/yw9q5qpm"
-	}, {
-		"run_id":	"znn1518z",
-		"verified_epoch":	1798471206,
-		"verified_iso":	"2026-12-28T15:20:06Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"1. La Traversée des Lanternes",
-		"subcats":	"",
-		"primary_t":	21.94,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/znn1518z"
-	}, {
-		"run_id":	"yvd1514y",
-		"verified_epoch":	1798471199,
-		"verified_iso":	"2026-12-28T15:19:59Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"1. La Traversée des Lanternes",
-		"subcats":	"",
-		"primary_t":	21.94,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/yvd1514y"
-	}, {
-		"run_id":	"y61d861m",
-		"verified_epoch":	1798471193,
-		"verified_iso":	"2026-12-28T15:19:53Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"Tutorial: La Ville-Puits",
-		"subcats":	"",
-		"primary_t":	20.887,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/y61d861m"
-	}, {
-		"run_id":	"y2oxrv6m",
-		"verified_epoch":	1798471185,
-		"verified_iso":	"2026-12-28T15:19:45Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"Tutorial: La Ville-Puits",
-		"subcats":	"",
-		"primary_t":	20.887,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/y2oxrv6m"
-	}, {
-		"run_id":	"zqlg5exy",
-		"verified_epoch":	1798471169,
-		"verified_iso":	"2026-12-28T15:19:29Z",
-		"game":	"Mario & Wario",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjko36/cover.png?v=f201c7e",
-		"category":	"Extra Stages",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	513,
-		"players":	"wakky",
-		"players_data":	[{
-				"name":	"wakky",
-				"weblink":	"https://www.speedrun.com/users/wakky",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/marioandwario/runs/zqlg5exy"
-	}, {
-		"run_id":	"y4dr02ny",
-		"verified_epoch":	1798471135,
-		"verified_iso":	"2026-12-28T15:18:55Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	403.922,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/y4dr02ny"
-	}, {
-		"run_id":	"z5qr60gz",
-		"verified_epoch":	1798471127,
-		"verified_iso":	"2026-12-28T15:18:47Z",
-		"game":	"Spider-Man 3",
-		"game_cover":	"https://www.speedrun.com/static/game/9d35ge1l/cover.png?v=1d0b1be",
-		"category":	"100%",
-		"level":	"",
-		"subcats":	"Suit: Red Suit (NG)",
-		"primary_t":	25381,
-		"players":	"Just_Faze",
-		"players_data":	[{
-				"name":	"Just_Faze",
-				"weblink":	"https://www.speedrun.com/users/Just_Faze",
-				"image":	"https://www.speedrun.com/static/user/jo343n7j/image.png?v=02681f1"
-			}],
-		"weblink":	"https://www.speedrun.com/spiderman3/runs/z5qr60gz"
-	}, {
-		"run_id":	"z1er78gy",
-		"verified_epoch":	1798471095,
-		"verified_iso":	"2026-12-28T15:18:15Z",
-		"game":	"SPLASHrooms: Backrooms Horror",
-		"game_cover":	"https://www.speedrun.com/static/game/46wje7nd/cover.png?v=5b1e3a5",
-		"category":	"Any%",
-		"level":	"11",
-		"subcats":	"",
-		"primary_t":	13.58,
-		"players":	"SRV_BUTCHER",
-		"players_data":	[{
-				"name":	"SRV_BUTCHER",
-				"weblink":	"https://www.speedrun.com/users/SRV_BUTCHER",
-				"image":	"https://www.speedrun.com/static/user/jp95pgk8/image.png?v=8fcbaf1"
-			}],
-		"weblink":	"https://www.speedrun.com/SPLASHrooms_Backrooms_Horror/runs/z1er78gy"
-	}, {
-		"run_id":	"z0xlr09z",
-		"verified_epoch":	1798471022,
-		"verified_iso":	"2026-12-28T15:17:02Z",
-		"game":	"Payback 2",
-		"game_cover":	"https://www.speedrun.com/static/game/j1llm971/cover.png?v=d07b808",
-		"category":	"Story Mode",
-		"level":	"",
-		"subcats":	"Chapter: Ready or Not, Glitch: Glitch",
-		"primary_t":	4.1,
-		"players":	"ThomasM09",
-		"players_data":	[{
-				"name":	"ThomasM09",
-				"weblink":	"https://www.speedrun.com/users/ThomasM09",
-				"image":	"https://www.speedrun.com/static/user/x76wrrvj/image.png?v=b822f00"
-			}],
-		"weblink":	"https://www.speedrun.com/payback2/runs/z0xlr09z"
-	}, {
-		"run_id":	"meq7p99m",
-		"verified_epoch":	1798470949,
-		"verified_iso":	"2026-12-28T15:15:49Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"10. Le Sommet",
-		"subcats":	"",
-		"primary_t":	48.632,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/meq7p99m"
-	}, {
-		"run_id":	"zg5g9xvy",
-		"verified_epoch":	1798470941,
-		"verified_iso":	"2026-12-28T15:15:41Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"10. Le Sommet",
-		"subcats":	"",
-		"primary_t":	48.632,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/zg5g9xvy"
-	}, {
-		"run_id":	"yl8q5okz",
-		"verified_epoch":	1798470934,
-		"verified_iso":	"2026-12-28T15:15:34Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"9. Les Toits de l'Aube",
-		"subcats":	"",
-		"primary_t":	48.801,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/yl8q5okz"
-	}, {
-		"run_id":	"yj0g713z",
-		"verified_epoch":	1798470926,
-		"verified_iso":	"2026-12-28T15:15:26Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"9. Les Toits de l'Aube",
-		"subcats":	"",
-		"primary_t":	48.801,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/yj0g713z"
-	}, {
-		"run_id":	"yw9q50pm",
-		"verified_epoch":	1798470920,
-		"verified_iso":	"2026-12-28T15:15:20Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"No Fast Route",
-		"level":	"7. La Centrale",
-		"subcats":	"",
-		"primary_t":	20.78,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/yw9q50pm"
-	}, {
-		"run_id":	"z0grn8jy",
-		"verified_epoch":	1798470917,
-		"verified_iso":	"2026-12-28T15:15:17Z",
-		"game":	"Payback 2",
-		"game_cover":	"https://www.speedrun.com/static/game/j1llm971/cover.png?v=d07b808",
-		"category":	"Story Mode",
-		"level":	"",
-		"subcats":	"Chapter: Ready or Not, Glitch: Glitchless",
-		"primary_t":	46.6,
-		"players":	"ThomasM09",
-		"players_data":	[{
-				"name":	"ThomasM09",
-				"weblink":	"https://www.speedrun.com/users/ThomasM09",
-				"image":	"https://www.speedrun.com/static/user/x76wrrvj/image.png?v=b822f00"
-			}],
-		"weblink":	"https://www.speedrun.com/payback2/runs/z0grn8jy"
-	}, {
-		"run_id":	"znn15o8z",
-		"verified_epoch":	1798470912,
-		"verified_iso":	"2026-12-28T15:15:12Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"7. La Centrale",
-		"subcats":	"",
-		"primary_t":	20.78,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/znn15o8z"
-	}, {
-		"run_id":	"yjvo2kdy",
-		"verified_epoch":	1798470909,
-		"verified_iso":	"2026-12-28T15:15:09Z",
-		"game":	"Stardew Valley",
-		"game_cover":	"https://www.speedrun.com/static/game/9d3q7e1l/cover.png?v=6e896f7",
-		"category":	"Restoration",
-		"level":	"",
-		"subcats":	"Subcategory: Boat, Version: 1.6x, Farm Type: Forest, Remixed Bundles: Standard, Coop: Singleplayer, Glitches: Glitches, Remixed Mines: No, Used Cart: No, Animation Canceling: No, Number of players: 1",
-		"primary_t":	30.366,
-		"players":	"lpandak",
-		"players_data":	[{
-				"name":	"lpandak",
-				"weblink":	"https://www.speedrun.com/users/lpandak",
-				"image":	"https://www.speedrun.com/static/user/8d06dvgx/image.png?v=4c82a69"
-			}],
-		"weblink":	"https://www.speedrun.com/stardew_valley/runs/yjvo2kdy"
-	}, {
-		"run_id":	"yvd1524y",
-		"verified_epoch":	1798470906,
-		"verified_iso":	"2026-12-28T15:15:06Z",
-		"game":	"Runner Demo",
-		"game_cover":	"https://www.speedrun.com/static/game/pd05zvw1/cover.png?v=df9a6f2",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	403.922,
-		"players":	"Duhan",
-		"players_data":	[{
-				"name":	"Duhan",
-				"weblink":	"https://www.speedrun.com/users/Duhan",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Runner_Demo/runs/yvd1524y"
-	}, {
-		"run_id":	"yj0g9jnz",
-		"verified_epoch":	1798470895,
-		"verified_iso":	"2026-12-28T15:14:55Z",
-		"game":	"Valheim",
-		"game_cover":	"https://www.speedrun.com/static/game/yd4kmnp6/cover.png?v=b6b3d9a",
-		"category":	"Random Seed Glitchless",
-		"level":	"The Elder",
-		"subcats":	"Game Start Type: New Game, Version: Deep North",
-		"primary_t":	702,
-		"players":	"Batgrego",
-		"players_data":	[{
-				"name":	"Batgrego",
-				"weblink":	"https://www.speedrun.com/users/Batgrego",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/valheim/runs/yj0g9jnz"
-	}, {
-		"run_id":	"y804k35m",
-		"verified_epoch":	1798470854,
-		"verified_iso":	"2026-12-28T15:14:14Z",
-		"game":	"Payback 2",
-		"game_cover":	"https://www.speedrun.com/static/game/j1llm971/cover.png?v=d07b808",
-		"category":	"Story Mode",
-		"level":	"",
-		"subcats":	"Chapter: Ready or Not, Glitch: Glitchless",
-		"primary_t":	51.233,
-		"players":	"Matthew9762",
-		"players_data":	[{
-				"name":	"Matthew9762",
-				"weblink":	"https://www.speedrun.com/users/Matthew9762",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/payback2/runs/y804k35m"
-	}, {
-		"run_id":	"meqk8k3m",
-		"verified_epoch":	1798470836,
-		"verified_iso":	"2026-12-28T15:13:56Z",
-		"game":	"Payback 2",
-		"game_cover":	"https://www.speedrun.com/static/game/j1llm971/cover.png?v=d07b808",
-		"category":	"Story Mode",
-		"level":	"",
-		"subcats":	"Chapter: Ready or Not, Glitch: Glitchless",
-		"primary_t":	51.809,
-		"players":	"NongpatPlaza748",
-		"players_data":	[{
-				"name":	"NongpatPlaza748",
-				"weblink":	"https://www.speedrun.com/users/NongpatPlaza748",
-				"image":	"https://www.speedrun.com/static/user/81931yqx/image.png?v=4ef436a"
-			}],
-		"weblink":	"https://www.speedrun.com/payback2/runs/meqk8k3m"
-	}, {
-		"run_id":	"y64v236m",
-		"verified_epoch":	1798470790,
-		"verified_iso":	"2026-12-28T15:13:10Z",
-		"game":	"Stardew Valley",
-		"game_cover":	"https://www.speedrun.com/static/game/9d3q7e1l/cover.png?v=6e896f7",
-		"category":	"Bundles",
-		"level":	"",
-		"subcats":	"Version: 1.6x, Bundles: Bulletin Board, Farm Type: Forest, Remixed Bundles: Standard, Coop: Singleplayer, Glitches: Glitches, Remixed Mines: No, Used Cart: No, Animation Canceling: Yes, Number of players: 1",
-		"primary_t":	103.383,
-		"players":	"lpandak",
-		"players_data":	[{
-				"name":	"lpandak",
-				"weblink":	"https://www.speedrun.com/users/lpandak",
-				"image":	"https://www.speedrun.com/static/user/8d06dvgx/image.png?v=4c82a69"
-			}],
-		"weblink":	"https://www.speedrun.com/stardew_valley/runs/y64v236m"
-	}, {
-		"run_id":	"m3pr2gwz",
-		"verified_epoch":	1798470786,
-		"verified_iso":	"2026-12-28T15:13:06Z",
-		"game":	"SPLASHrooms: Backrooms Horror",
-		"game_cover":	"https://www.speedrun.com/static/game/46wje7nd/cover.png?v=5b1e3a5",
-		"category":	"Any%",
-		"level":	"1",
-		"subcats":	"",
-		"primary_t":	6.26,
-		"players":	"SRV_BUTCHER",
-		"players_data":	[{
-				"name":	"SRV_BUTCHER",
-				"weblink":	"https://www.speedrun.com/users/SRV_BUTCHER",
-				"image":	"https://www.speedrun.com/static/user/jp95pgk8/image.png?v=8fcbaf1"
-			}],
-		"weblink":	"https://www.speedrun.com/SPLASHrooms_Backrooms_Horror/runs/m3pr2gwz"
-	}, {
-		"run_id":	"y4dr0eny",
-		"verified_epoch":	1798470761,
-		"verified_iso":	"2026-12-28T15:12:41Z",
-		"game":	"Save the Doge Online",
-		"game_cover":	"https://www.speedrun.com/static/game/9d377xy6/cover.png?v=8ffad42",
-		"category":	"Any%",
-		"level":	"29",
-		"subcats":	"",
-		"primary_t":	8.05,
-		"players":	"Twitawoo36",
-		"players_data":	[{
-				"name":	"Twitawoo36",
-				"weblink":	"https://www.speedrun.com/users/Twitawoo36",
-				"image":	"https://www.speedrun.com/static/user/jn11ym18/image.png?v=05903cd"
-			}],
-		"weblink":	"https://www.speedrun.com/stdo/runs/y4dr0eny"
-	}, {
-		"run_id":	"yvd1nn8y",
-		"verified_epoch":	1798470751,
-		"verified_iso":	"2026-12-28T15:12:31Z",
-		"game":	"Mario Kart DS Category Extensions",
-		"game_cover":	"https://www.speedrun.com/static/game/pdv2jjk6/cover.png?v=15f5f44",
-		"category":	"No-R",
-		"level":	"Rainbow Road",
-		"subcats":	"Category: Best Lap, No-R Restrictions: Unrestricted",
-		"primary_t":	42.053,
-		"players":	"NorthernForrest",
-		"players_data":	[{
-				"name":	"NorthernForrest",
-				"weblink":	"https://www.speedrun.com/users/NorthernForrest",
-				"image":	"https://www.speedrun.com/static/user/8lp5po4j/image.png?v=a14c130"
-			}],
-		"weblink":	"https://www.speedrun.com/mkdsce/runs/yvd1nn8y"
-	}, {
-		"run_id":	"z0l0864z",
-		"verified_epoch":	1798470701,
-		"verified_iso":	"2026-12-28T15:11:41Z",
-		"game":	"Payback 2",
-		"game_cover":	"https://www.speedrun.com/static/game/j1llm971/cover.png?v=d07b808",
-		"category":	"Story Mode",
-		"level":	"",
-		"subcats":	"Chapter: Ready or Not, Glitch: Glitchless",
-		"primary_t":	58.6,
-		"players":	"kekis",
-		"players_data":	[{
-				"name":	"kekis",
-				"weblink":	"https://www.speedrun.com/users/kekis",
-				"image":	"https://www.speedrun.com/static/user/qjow44n8/image.png?v=793d0d5"
-			}],
-		"weblink":	"https://www.speedrun.com/payback2/runs/z0l0864z"
-	}, {
-		"run_id":	"znnkx5vz",
-		"verified_epoch":	1798470694,
-		"verified_iso":	"2026-12-28T15:11:34Z",
-		"game":	"Pou 3D",
-		"game_cover":	"https://www.speedrun.com/static/game/4d7x72l1/cover.png?v=a7afeff",
-		"category":	"Achievements",
-		"level":	"",
-		"subcats":	"Minigame: Cannon, Achievement: 4th Achievement",
-		"primary_t":	471.9,
-		"players":	"picaYcaba",
-		"players_data":	[{
-				"name":	"picaYcaba",
-				"weblink":	"https://www.speedrun.com/users/picaYcaba",
-				"image":	"https://www.speedrun.com/static/user/xkzdmy6x/image.png?v=bca1be8"
-			}],
-		"weblink":	"https://www.speedrun.com/pou_3d/runs/znnkx5vz"
-	}, {
-		"run_id":	"z0gr02jy",
-		"verified_epoch":	1798470691,
-		"verified_iso":	"2026-12-28T15:11:31Z",
-		"game":	"MMX Hill Dash",
-		"game_cover":	"https://www.speedrun.com/static/game/4d7n83l6/cover.png?v=4dafc59",
-		"category":	"S",
-		"level":	"City: Stage 3",
-		"subcats":	"Vehicle: The Micro",
-		"primary_t":	43.45,
-		"players":	"Junsun123",
-		"players_data":	[{
-				"name":	"Junsun123",
-				"weblink":	"https://www.speedrun.com/users/Junsun123",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/mmx_hill_dash/runs/z0gr02jy"
-	}, {
-		"run_id":	"y4drnv2y",
-		"verified_epoch":	1798470660,
-		"verified_iso":	"2026-12-28T15:11:00Z",
-		"game":	"MMX Hill Dash",
-		"game_cover":	"https://www.speedrun.com/static/game/4d7n83l6/cover.png?v=4dafc59",
-		"category":	"GT",
-		"level":	"City: Stage 3",
-		"subcats":	"Vehicle: The Racer",
-		"primary_t":	42.35,
-		"players":	"Junsun123",
-		"players_data":	[{
-				"name":	"Junsun123",
-				"weblink":	"https://www.speedrun.com/users/Junsun123",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/mmx_hill_dash/runs/y4drnv2y"
-	}, {
-		"run_id":	"mk6gwxlz",
-		"verified_epoch":	1798470632,
-		"verified_iso":	"2026-12-28T15:10:32Z",
-		"game":	"MMX Hill Dash",
-		"game_cover":	"https://www.speedrun.com/static/game/4d7n83l6/cover.png?v=4dafc59",
-		"category":	"SX+",
-		"level":	"City: Stage 3",
-		"subcats":	"Vehicle: The Racer",
-		"primary_t":	40.58,
-		"players":	"Junsun123",
-		"players_data":	[{
-				"name":	"Junsun123",
-				"weblink":	"https://www.speedrun.com/users/Junsun123",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/mmx_hill_dash/runs/mk6gwxlz"
-	}, {
-		"run_id":	"zn6n443y",
-		"verified_epoch":	1798470604,
-		"verified_iso":	"2026-12-28T15:10:04Z",
-		"game":	"Payback 2",
-		"game_cover":	"https://www.speedrun.com/static/game/j1llm971/cover.png?v=d07b808",
-		"category":	"Story Mode",
-		"level":	"",
-		"subcats":	"Chapter: Ready or Not, Glitch: Glitchless",
-		"primary_t":	61.883,
-		"players":	"SpyDraft",
-		"players_data":	[{
-				"name":	"SpyDraft",
-				"weblink":	"https://www.speedrun.com/users/SpyDraft",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/payback2/runs/zn6n443y"
 	}]
