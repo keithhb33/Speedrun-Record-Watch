@@ -1,4 +1,55 @@
 [{
+		"run_id":	"yd7e1jqy",
+		"verified_epoch":	1798770707,
+		"verified_iso":	"2027-01-01T02:31:47Z",
+		"game":	"Twilight Princess Category Extensions",
+		"game_cover":	"https://www.speedrun.com/static/game/kdkz3ked/cover.png?v=58cf836",
+		"category":	"Main Categories Emulated",
+		"level":	"",
+		"subcats":	"Main Category: All Mirror Shards",
+		"primary_t":	3686,
+		"players":	"Ynohtz",
+		"players_data":	[{
+				"name":	"Ynohtz",
+				"weblink":	"https://www.speedrun.com/users/Ynohtz",
+				"image":	"https://www.speedrun.com/static/user/8g9oq17x/image.png?v=8036341"
+			}],
+		"weblink":	"https://www.speedrun.com/tpext/runs/yd7e1jqy"
+	}, {
+		"run_id":	"y4d716ny",
+		"verified_epoch":	1798770486,
+		"verified_iso":	"2027-01-01T02:28:06Z",
+		"game":	"Star Wars: Galactic Racer",
+		"game_cover":	"https://www.speedrun.com/static/game/9dokr5m1/cover.png?v=e7c556d",
+		"category":	"Scenarios",
+		"level":	"Event Time",
+		"subcats":	"Scenarios: Malis Vazosk, Copy: Digital, Storage: SSD",
+		"primary_t":	497.28,
+		"players":	"des_ondency",
+		"players_data":	[{
+				"name":	"des_ondency",
+				"weblink":	"https://www.speedrun.com/users/des_ondency",
+				"image":	"https://www.speedrun.com/static/user/81ed5y3j/image.png?v=087e194"
+			}],
+		"weblink":	"https://www.speedrun.com/Star_Wars_Galactic_Racer/runs/y4d716ny"
+	}, {
+		"run_id":	"mk67vw3z",
+		"verified_epoch":	1798769802,
+		"verified_iso":	"2027-01-01T02:16:42Z",
+		"game":	"Granny: Legacy",
+		"game_cover":	"https://www.speedrun.com/static/game/w6jg0ex6/cover.png?v=78d3d10",
+		"category":	"ve1.5",
+		"level":	"",
+		"subcats":	"Platform Sub-category: Mobile, Game Version: v1.2/v1.3, Seed System: Set Seed, Sub-category: Any% Glitched, Difficulty: Hollow, Grandpa: No Grandpa, Ending: Door Ending",
+		"primary_t":	84.2,
+		"players":	"TL_Cutie",
+		"players_data":	[{
+				"name":	"TL_Cutie",
+				"weblink":	"https://www.speedrun.com/users/TL_Cutie",
+				"image":	"https://www.speedrun.com/static/user/8vyz6328/image.png?v=4867272"
+			}],
+		"weblink":	"https://www.speedrun.com/Granny_Legacy/runs/mk67vw3z"
+	}, {
 		"run_id":	"y9r3xvry",
 		"verified_epoch":	1798769456,
 		"verified_iso":	"2027-01-01T02:10:56Z",
@@ -24126,327 +24177,4 @@
 				"image":	"https://www.speedrun.com/static/user/e8e4k6x0/image.png?v=3ed0349"
 			}],
 		"weblink":	"https://www.speedrun.com/fh1/runs/zql4q68y"
-	}, {
-		"run_id":	"zg5rx6vy",
-		"verified_epoch":	1798684392,
-		"verified_iso":	"2026-12-31T02:33:12Z",
-		"game":	"Shadowrun (SNES)",
-		"game_cover":	"https://www.speedrun.com/static/game/w6j49x6j/cover.png?v=8a3f22e",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	4061,
-		"players":	"DentedRazor",
-		"players_data":	[{
-				"name":	"DentedRazor",
-				"weblink":	"https://www.speedrun.com/users/DentedRazor",
-				"image":	"https://www.speedrun.com/static/user/j5wmoywj/image.png?v=afec3f2"
-			}],
-		"weblink":	"https://www.speedrun.com/shadowrun_snes/runs/zg5rx6vy"
-	}, {
-		"run_id":	"z5qd0kez",
-		"verified_epoch":	1798684379,
-		"verified_iso":	"2026-12-31T02:32:59Z",
-		"game":	"Splatoon 2",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gmpx62/cover.png?v=38a5135",
-		"category":	"All Collectables",
-		"level":	"",
-		"subcats":	"Version: 5.5.2",
-		"primary_t":	5748,
-		"players":	"LPhantom",
-		"players_data":	[{
-				"name":	"LPhantom",
-				"weblink":	"https://www.speedrun.com/users/LPhantom",
-				"image":	"https://www.speedrun.com/static/user/j92k73o8/image.png?v=25b3bac"
-			}],
-		"weblink":	"https://www.speedrun.com/Splatoon2/runs/z5qd0kez"
-	}, {
-		"run_id":	"y87evo5z",
-		"verified_epoch":	1798684374,
-		"verified_iso":	"2026-12-31T02:32:54Z",
-		"game":	"Resident Evil HD Remaster (Steam)",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zkl3x1/cover.png?v=f2e366b",
-		"category":	"Knife Only",
-		"level":	"",
-		"subcats":	"Character: Chris",
-		"primary_t":	2992,
-		"players":	"Elexiana_",
-		"players_data":	[{
-				"name":	"Elexiana_",
-				"weblink":	"https://www.speedrun.com/users/Elexiana_",
-				"image":	"https://www.speedrun.com/static/user/joll5w7j/image.png?v=85b6031"
-			}],
-		"weblink":	"https://www.speedrun.com/resident_evil_hd_remaster_steam/runs/y87evo5z"
-	}, {
-		"run_id":	"znn0k7lz",
-		"verified_epoch":	1798683877,
-		"verified_iso":	"2026-12-31T02:24:37Z",
-		"game":	"Baseball Simulator 1.000",
-		"game_cover":	"https://www.speedrun.com/static/game/268ex7o6/cover.png?v=9ff9539",
-		"category":	"165 Game season",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	92722,
-		"players":	"Smartball",
-		"players_data":	[{
-				"name":	"Smartball",
-				"weblink":	"https://www.speedrun.com/users/Smartball",
-				"image":	"https://www.speedrun.com/static/user/qjn30owx/icon?v=0f4793b"
-			}],
-		"weblink":	"https://www.speedrun.com/baseball_simulator_1.000/runs/znn0k7lz"
-	}, {
-		"run_id":	"yd7e68xy",
-		"verified_epoch":	1798683828,
-		"verified_iso":	"2026-12-31T02:23:48Z",
-		"game":	"WALL-E (PC/PS2/PSP)",
-		"game_cover":	"https://www.speedrun.com/static/game/o1y95p26/cover.png?v=ebee8e4",
-		"category":	"Any%",
-		"level":	"Life On The Axiom",
-		"subcats":	"",
-		"primary_t":	255.817,
-		"players":	"PaperMarioParty",
-		"players_data":	[{
-				"name":	"PaperMarioParty",
-				"weblink":	"https://www.speedrun.com/users/PaperMarioParty",
-				"image":	"https://www.speedrun.com/static/user/8rpdrl6j/image.png?v=20ecfdd"
-			}],
-		"weblink":	"https://www.speedrun.com/wallepc/runs/yd7e68xy"
-	}, {
-		"run_id":	"m7k5v95z",
-		"verified_epoch":	1798683799,
-		"verified_iso":	"2026-12-31T02:23:19Z",
-		"game":	"Painkiller",
-		"game_cover":	"https://www.speedrun.com/static/game/o6gkzx12/cover.png?v=a71cd26",
-		"category":	"Any%",
-		"level":	"C1L1 - Cemetery",
-		"subcats":	"Difficulty: Daydream, Black Tarot Cards: No TC, FPS: High, Version: 1.64, Progress: NG, BOOH Glitch: No BOOHG, Edition: Black Edition/Gold Edition, Region: International",
-		"primary_t":	30,
-		"players":	"chesh1r",
-		"players_data":	[{
-				"name":	"chesh1r",
-				"weblink":	"https://www.speedrun.com/users/chesh1r",
-				"image":	"https://www.speedrun.com/static/user/jpp6yz2j/image.png?v=f24154d"
-			}],
-		"weblink":	"https://www.speedrun.com/painkiller/runs/m7k5v95z"
-	}, {
-		"run_id":	"mk63r85z",
-		"verified_epoch":	1798683665,
-		"verified_iso":	"2026-12-31T02:21:05Z",
-		"game":	"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
-		"game_cover":	"https://www.speedrun.com/static/game/v1ppx5m1/cover.png?v=f952656",
-		"category":	"World Map",
-		"level":	"",
-		"subcats":	"Maps (World Map): Dairy Plant, Subcategories (World Map): Any%, Crawlers (World Map): Others, Crawlers: Pugnala Provola",
-		"primary_t":	128,
-		"players":	"Atropo",
-		"players_data":	[{
-				"name":	"Atropo",
-				"weblink":	"https://www.speedrun.com/users/Atropo",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Vampire_Crawlers/runs/mk63r85z"
-	}, {
-		"run_id":	"zpjr5rrz",
-		"verified_epoch":	1798683663,
-		"verified_iso":	"2026-12-31T02:21:03Z",
-		"game":	"Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
-		"game_cover":	"https://www.speedrun.com/static/game/v1ppx5m1/cover.png?v=f952656",
-		"category":	"World Map",
-		"level":	"",
-		"subcats":	"Maps (World Map): Milk Factory, Subcategories (World Map): Any%, Crawlers (World Map): Others, Crawlers: Pugnala Provola",
-		"primary_t":	159,
-		"players":	"Atropo",
-		"players_data":	[{
-				"name":	"Atropo",
-				"weblink":	"https://www.speedrun.com/users/Atropo",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/Vampire_Crawlers/runs/zpjr5rrz"
-	}, {
-		"run_id":	"z0grn9ey",
-		"verified_epoch":	1798683573,
-		"verified_iso":	"2026-12-31T02:19:33Z",
-		"game":	"WALL-E (PC/PS2/PSP)",
-		"game_cover":	"https://www.speedrun.com/static/game/o1y95p26/cover.png?v=ebee8e4",
-		"category":	"Any%",
-		"level":	"Trash Shoot",
-		"subcats":	"",
-		"primary_t":	29.967,
-		"players":	"PaperMarioParty",
-		"players_data":	[{
-				"name":	"PaperMarioParty",
-				"weblink":	"https://www.speedrun.com/users/PaperMarioParty",
-				"image":	"https://www.speedrun.com/static/user/8rpdrl6j/image.png?v=20ecfdd"
-			}],
-		"weblink":	"https://www.speedrun.com/wallepc/runs/z0grn9ey"
-	}, {
-		"run_id":	"yj01vogz",
-		"verified_epoch":	1798683513,
-		"verified_iso":	"2026-12-31T02:18:33Z",
-		"game":	"Fortune Mill",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2ww3rd/cover.png?v=95c0536",
-		"category":	"Speedrun",
-		"level":	"Lotto",
-		"subcats":	"",
-		"primary_t":	1489,
-		"players":	"rooslugs",
-		"players_data":	[{
-				"name":	"rooslugs",
-				"weblink":	"https://www.speedrun.com/users/rooslugs",
-				"image":	"https://www.speedrun.com/static/user/kj9dk5ox/image.png?v=1696683"
-			}],
-		"weblink":	"https://www.speedrun.com/Fortune_Mill/runs/yj01vogz"
-	}, {
-		"run_id":	"mrg45e7z",
-		"verified_epoch":	1798683508,
-		"verified_iso":	"2026-12-31T02:18:28Z",
-		"game":	"Fortune Mill",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2ww3rd/cover.png?v=95c0536",
-		"category":	"Speedrun",
-		"level":	"Gacha",
-		"subcats":	"",
-		"primary_t":	7940,
-		"players":	"rooslugs",
-		"players_data":	[{
-				"name":	"rooslugs",
-				"weblink":	"https://www.speedrun.com/users/rooslugs",
-				"image":	"https://www.speedrun.com/static/user/kj9dk5ox/image.png?v=1696683"
-			}],
-		"weblink":	"https://www.speedrun.com/Fortune_Mill/runs/mrg45e7z"
-	}, {
-		"run_id":	"z1e87jry",
-		"verified_epoch":	1798683503,
-		"verified_iso":	"2026-12-31T02:18:23Z",
-		"game":	"Fortune Mill",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2ww3rd/cover.png?v=95c0536",
-		"category":	"Speedrun",
-		"level":	"Sushi",
-		"subcats":	"",
-		"primary_t":	5408,
-		"players":	"rooslugs",
-		"players_data":	[{
-				"name":	"rooslugs",
-				"weblink":	"https://www.speedrun.com/users/rooslugs",
-				"image":	"https://www.speedrun.com/static/user/kj9dk5ox/image.png?v=1696683"
-			}],
-		"weblink":	"https://www.speedrun.com/Fortune_Mill/runs/z1e87jry"
-	}, {
-		"run_id":	"y2o7vw6m",
-		"verified_epoch":	1798683500,
-		"verified_iso":	"2026-12-31T02:18:20Z",
-		"game":	"Victory Heat Rally",
-		"game_cover":	"https://www.speedrun.com/static/game/26893p51/cover.png?v=7d2a5be",
-		"category":	"Time Attack",
-		"level":	"Regal Road",
-		"subcats":	"Driver: Tommy, Verified: No",
-		"primary_t":	55.816,
-		"players":	"Stacy1199",
-		"players_data":	[{
-				"name":	"Stacy1199",
-				"weblink":	"https://www.speedrun.com/users/Stacy1199",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/victory_heat_rally/runs/y2o7vw6m"
-	}, {
-		"run_id":	"y9rnw5ny",
-		"verified_epoch":	1798683495,
-		"verified_iso":	"2026-12-31T02:18:15Z",
-		"game":	"Fortune Mill",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2ww3rd/cover.png?v=95c0536",
-		"category":	"Speedrun",
-		"level":	"Dice",
-		"subcats":	"",
-		"primary_t":	3017,
-		"players":	"rooslugs",
-		"players_data":	[{
-				"name":	"rooslugs",
-				"weblink":	"https://www.speedrun.com/users/rooslugs",
-				"image":	"https://www.speedrun.com/static/user/kj9dk5ox/image.png?v=1696683"
-			}],
-		"weblink":	"https://www.speedrun.com/Fortune_Mill/runs/y9rnw5ny"
-	}, {
-		"run_id":	"zg5x9kny",
-		"verified_epoch":	1798683477,
-		"verified_iso":	"2026-12-31T02:17:57Z",
-		"game":	"Fortune Mill",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2ww3rd/cover.png?v=95c0536",
-		"category":	"Lethal Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	7940,
-		"players":	"rooslugs",
-		"players_data":	[{
-				"name":	"rooslugs",
-				"weblink":	"https://www.speedrun.com/users/rooslugs",
-				"image":	"https://www.speedrun.com/static/user/kj9dk5ox/image.png?v=1696683"
-			}],
-		"weblink":	"https://www.speedrun.com/Fortune_Mill/runs/zg5x9kny"
-	}, {
-		"run_id":	"yl8owdrz",
-		"verified_epoch":	1798683472,
-		"verified_iso":	"2026-12-31T02:17:52Z",
-		"game":	"Fortune Mill",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2ww3rd/cover.png?v=95c0536",
-		"category":	"Speedrun",
-		"level":	"Darts",
-		"subcats":	"",
-		"primary_t":	551,
-		"players":	"rooslugs",
-		"players_data":	[{
-				"name":	"rooslugs",
-				"weblink":	"https://www.speedrun.com/users/rooslugs",
-				"image":	"https://www.speedrun.com/static/user/kj9dk5ox/image.png?v=1696683"
-			}],
-		"weblink":	"https://www.speedrun.com/Fortune_Mill/runs/yl8owdrz"
-	}, {
-		"run_id":	"m7k7p85z",
-		"verified_epoch":	1798683417,
-		"verified_iso":	"2026-12-31T02:16:57Z",
-		"game":	"Star Wars: Galactic Racer",
-		"game_cover":	"https://www.speedrun.com/static/game/9dokr5m1/cover.png?v=e7c556d",
-		"category":	"Scenarios",
-		"level":	"Event Time",
-		"subcats":	"Scenarios: Griff Halloran, Copy: Digital, Storage: SSD",
-		"primary_t":	607.72,
-		"players":	"joanhdpg92",
-		"players_data":	[{
-				"name":	"joanhdpg92",
-				"weblink":	"https://www.speedrun.com/users/joanhdpg92",
-				"image":	"https://www.speedrun.com/static/user/j2qqd4pj/image.png?v=96663b4"
-			}],
-		"weblink":	"https://www.speedrun.com/Star_Wars_Galactic_Racer/runs/m7k7p85z"
-	}, {
-		"run_id":	"mrgn448z",
-		"verified_epoch":	1798683411,
-		"verified_iso":	"2026-12-31T02:16:51Z",
-		"game":	"League of Legends",
-		"game_cover":	"https://www.speedrun.com/static/game/268xm51p/cover.png?v=76a6908",
-		"category":	"Tutorial",
-		"level":	"",
-		"subcats":	"Patch: 11.24, Season: Season 12, Tutorial: 100%",
-		"primary_t":	152,
-		"players":	"Jssica",
-		"players_data":	[{
-				"name":	"Jssica",
-				"weblink":	"https://www.speedrun.com/users/Jssica",
-				"image":	""
-			}],
-		"weblink":	"https://www.speedrun.com/lol/runs/mrgn448z"
-	}, {
-		"run_id":	"z0grdo9y",
-		"verified_epoch":	1798683241,
-		"verified_iso":	"2026-12-31T02:14:01Z",
-		"game":	"Monster Boy and the Cursed Kingdom",
-		"game_cover":	"https://www.speedrun.com/static/game/nd2ezjed/cover.png?v=a5a724a",
-		"category":	"any%",
-		"level":	"",
-		"subcats":	"Version: 1.0.4",
-		"primary_t":	5096,
-		"players":	"Sagaz",
-		"players_data":	[{
-				"name":	"Sagaz",
-				"weblink":	"https://www.speedrun.com/users/Sagaz",
-				"image":	"https://www.speedrun.com/static/user/18vr7d2x/image.png?v=44a8556"
-			}],
-		"weblink":	"https://www.speedrun.com/monster_boy/runs/z0grdo9y"
 	}]
