@@ -1,4 +1,701 @@
 [{
+		"run_id":	"m7kdvpwz",
+		"verified_epoch":	1798860798,
+		"verified_iso":	"2027-01-02T03:33:18Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 23",
+		"level":	"Remix I",
+		"subcats":	"",
+		"primary_t":	2.2,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/m7kdvpwz"
+	}, {
+		"run_id":	"yow752jz",
+		"verified_epoch":	1798860796,
+		"verified_iso":	"2027-01-02T03:33:16Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 18",
+		"level":	"Remix II",
+		"subcats":	"",
+		"primary_t":	4.9,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/yow752jz"
+	}, {
+		"run_id":	"yw9q519m",
+		"verified_epoch":	1798860793,
+		"verified_iso":	"2027-01-02T03:33:13Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 21",
+		"level":	"Bonus",
+		"subcats":	"",
+		"primary_t":	56.4,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/yw9q519m"
+	}, {
+		"run_id":	"yvd15gey",
+		"verified_epoch":	1798860790,
+		"verified_iso":	"2027-01-02T03:33:10Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 8",
+		"level":	"Bonus",
+		"subcats":	"",
+		"primary_t":	13.7,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/yvd15gey"
+	}, {
+		"run_id":	"mrg15q7z",
+		"verified_epoch":	1798860787,
+		"verified_iso":	"2027-01-02T03:33:07Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 1",
+		"level":	"Super Mario Bros.: The Lost Levels",
+		"subcats":	"",
+		"primary_t":	12.2,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/mrg15q7z"
+	}, {
+		"run_id":	"m7kdv9wz",
+		"verified_epoch":	1798860784,
+		"verified_iso":	"2027-01-02T03:33:04Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 21",
+		"level":	"Super Mario Bros.",
+		"subcats":	"",
+		"primary_t":	16.6,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/m7kdv9wz"
+	}, {
+		"run_id":	"znn15wlz",
+		"verified_epoch":	1798860776,
+		"verified_iso":	"2027-01-02T03:32:56Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 2",
+		"level":	"Kirby's Adventure",
+		"subcats":	"",
+		"primary_t":	9.7,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/znn15wlz"
+	}, {
+		"run_id":	"z0grkw8y",
+		"verified_epoch":	1798860773,
+		"verified_iso":	"2027-01-02T03:32:53Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 13",
+		"level":	"Bonus",
+		"subcats":	"",
+		"primary_t":	28.1,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/z0grkw8y"
+	}, {
+		"run_id":	"zql15k9y",
+		"verified_epoch":	1798860771,
+		"verified_iso":	"2027-01-02T03:32:51Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 4",
+		"level":	"Super Mario Bros. 2",
+		"subcats":	"",
+		"primary_t":	11.9,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/zql15k9y"
+	}, {
+		"run_id":	"m7kdv15z",
+		"verified_epoch":	1798860768,
+		"verified_iso":	"2027-01-02T03:32:48Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 6",
+		"level":	"Super Mario Bros. 2",
+		"subcats":	"",
+		"primary_t":	18.6,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/m7kdv15z"
+	}, {
+		"run_id":	"zg5g640y",
+		"verified_epoch":	1798860765,
+		"verified_iso":	"2027-01-02T03:32:45Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 9",
+		"level":	"Super Mario Bros. 2",
+		"subcats":	"",
+		"primary_t":	21.4,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/zg5g640y"
+	}, {
+		"run_id":	"y61djkqm",
+		"verified_epoch":	1798860761,
+		"verified_iso":	"2027-01-02T03:32:41Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 12",
+		"level":	"Super Mario Bros. 2",
+		"subcats":	"",
+		"primary_t":	29.7,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/y61djkqm"
+	}, {
+		"run_id":	"y4drnpqy",
+		"verified_epoch":	1798860755,
+		"verified_iso":	"2027-01-02T03:32:35Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 1",
+		"level":	"Super Mario Bros. 2",
+		"subcats":	"",
+		"primary_t":	6.6,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/y4drnpqy"
+	}, {
+		"run_id":	"mrg1d34z",
+		"verified_epoch":	1798860746,
+		"verified_iso":	"2027-01-02T03:32:26Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 5",
+		"level":	"Remix II",
+		"subcats":	"",
+		"primary_t":	12.3,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/mrg1d34z"
+	}, {
+		"run_id":	"y9r9e42y",
+		"verified_epoch":	1798860743,
+		"verified_iso":	"2027-01-02T03:32:23Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 16",
+		"level":	"Bonus",
+		"subcats":	"",
+		"primary_t":	45.2,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/y9r9e42y"
+	}, {
+		"run_id":	"zg5g650y",
+		"verified_epoch":	1798860740,
+		"verified_iso":	"2027-01-02T03:32:20Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 6",
+		"level":	"Zelda II: The Adventure of Link",
+		"subcats":	"",
+		"primary_t":	15.6,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/zg5g650y"
+	}, {
+		"run_id":	"znn1gn9z",
+		"verified_epoch":	1798860737,
+		"verified_iso":	"2027-01-02T03:32:17Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 3",
+		"level":	"Super Mario Bros. 2",
+		"subcats":	"",
+		"primary_t":	10.8,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/znn1gn9z"
+	}, {
+		"run_id":	"y87dg7wz",
+		"verified_epoch":	1798860734,
+		"verified_iso":	"2027-01-02T03:32:14Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 3",
+		"level":	"Metroid",
+		"subcats":	"",
+		"primary_t":	12.5,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/y87dg7wz"
+	}, {
+		"run_id":	"y4drndqy",
+		"verified_epoch":	1798860730,
+		"verified_iso":	"2027-01-02T03:32:10Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 7",
+		"level":	"Bonus",
+		"subcats":	"",
+		"primary_t":	11.4,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/y4drndqy"
+	}, {
+		"run_id":	"z5qrwqdz",
+		"verified_epoch":	1798860727,
+		"verified_iso":	"2027-01-02T03:32:07Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 22",
+		"level":	"Remix II",
+		"subcats":	"",
+		"primary_t":	16.9,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/z5qrwqdz"
+	}, {
+		"run_id":	"m7kdlk5z",
+		"verified_epoch":	1798860724,
+		"verified_iso":	"2027-01-02T03:32:04Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 19",
+		"level":	"Bonus",
+		"subcats":	"",
+		"primary_t":	23.5,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/m7kdlk5z"
+	}, {
+		"run_id":	"zg5g600y",
+		"verified_epoch":	1798860718,
+		"verified_iso":	"2027-01-02T03:31:58Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 15",
+		"level":	"Remix I",
+		"subcats":	"",
+		"primary_t":	22.7,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/zg5g600y"
+	}, {
+		"run_id":	"y61dj4qm",
+		"verified_epoch":	1798860711,
+		"verified_iso":	"2027-01-02T03:31:51Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 2",
+		"level":	"Dr. Mario",
+		"subcats":	"",
+		"primary_t":	4.6,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/y61dj4qm"
+	}, {
+		"run_id":	"z0gr04jy",
+		"verified_epoch":	1798860708,
+		"verified_iso":	"2027-01-02T03:31:48Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 6",
+		"level":	"Dr. Mario",
+		"subcats":	"",
+		"primary_t":	13,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/z0gr04jy"
+	}, {
+		"run_id":	"m7kdl45z",
+		"verified_epoch":	1798860702,
+		"verified_iso":	"2027-01-02T03:31:42Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 13",
+		"level":	"Remix I",
+		"subcats":	"",
+		"primary_t":	30.2,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/m7kdl45z"
+	}, {
+		"run_id":	"y61djw0m",
+		"verified_epoch":	1798860680,
+		"verified_iso":	"2027-01-02T03:31:20Z",
+		"game":	"Ultimate NES Remix",
+		"game_cover":	"https://www.speedrun.com/static/game/k6qrkm1g/cover.png?v=651d0a9",
+		"category":	"Stage 2",
+		"level":	"Zelda II: The Adventure of Link",
+		"subcats":	"",
+		"primary_t":	8.9,
+		"players":	"Prenz",
+		"players_data":	[{
+				"name":	"Prenz",
+				"weblink":	"https://www.speedrun.com/users/Prenz",
+				"image":	"https://www.speedrun.com/static/user/8qponp0x/image.png?v=a536095"
+			}],
+		"weblink":	"https://www.speedrun.com/ultimate_nes_remix_3ds/runs/y61djw0m"
+	}, {
+		"run_id":	"z1exno9y",
+		"verified_epoch":	1798860419,
+		"verified_iso":	"2027-01-02T03:26:59Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Power Cruising: Sea Sprint",
+		"level":	"",
+		"subcats":	"Copy: Digital, Version: 1.1.1, Course: Wedge Island (North)",
+		"primary_t":	116.08,
+		"players":	"RingoH",
+		"players_data":	[{
+				"name":	"RingoH",
+				"weblink":	"https://www.speedrun.com/users/RingoH",
+				"image":	"https://www.speedrun.com/static/user/8w9l1qlj/image.png?v=08e4d0b"
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/z1exno9y"
+	}, {
+		"run_id":	"zpj8xlgz",
+		"verified_epoch":	1798860400,
+		"verified_iso":	"2027-01-02T03:26:40Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Power Cruising: Sea Sprint",
+		"level":	"",
+		"subcats":	"Copy: Digital, Version: 1.1.1, Course: Blackbeard's Roost",
+		"primary_t":	102.96,
+		"players":	"RingoH",
+		"players_data":	[{
+				"name":	"RingoH",
+				"weblink":	"https://www.speedrun.com/users/RingoH",
+				"image":	"https://www.speedrun.com/static/user/8w9l1qlj/image.png?v=08e4d0b"
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/zpj8xlgz"
+	}, {
+		"run_id":	"yl8rxvrz",
+		"verified_epoch":	1798860372,
+		"verified_iso":	"2027-01-02T03:26:12Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Opponents",
+		"level":	"Tennis",
+		"subcats":	"Copy: Digital, Version: 1.1.1, Difficulty: Normal, Match: Single Match",
+		"primary_t":	51.633,
+		"players":	"RingoH",
+		"players_data":	[{
+				"name":	"RingoH",
+				"weblink":	"https://www.speedrun.com/users/RingoH",
+				"image":	"https://www.speedrun.com/static/user/8w9l1qlj/image.png?v=08e4d0b"
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/yl8rxvrz"
+	}, {
+		"run_id":	"y87epr1z",
+		"verified_epoch":	1798860337,
+		"verified_iso":	"2027-01-02T03:25:37Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Opponents",
+		"level":	"Bowling",
+		"subcats":	"Copy: Digital, Version: 1.1.1, Difficulty: Normal",
+		"primary_t":	94,
+		"players":	"RingoH",
+		"players_data":	[{
+				"name":	"RingoH",
+				"weblink":	"https://www.speedrun.com/users/RingoH",
+				"image":	"https://www.speedrun.com/static/user/8w9l1qlj/image.png?v=08e4d0b"
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/y87epr1z"
+	}, {
+		"run_id":	"y619e51m",
+		"verified_epoch":	1798860334,
+		"verified_iso":	"2027-01-02T03:25:34Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Skateboarding: Skate Sprint",
+		"level":	"",
+		"subcats":	"Copy: Digital, Version: 1.1.1, Course: All Courses",
+		"primary_t":	647,
+		"players":	"RingoH",
+		"players_data":	[{
+				"name":	"RingoH",
+				"weblink":	"https://www.speedrun.com/users/RingoH",
+				"image":	"https://www.speedrun.com/static/user/8w9l1qlj/image.png?v=08e4d0b"
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/y619e51m"
+	}, {
+		"run_id":	"yvdopnxy",
+		"verified_epoch":	1798860326,
+		"verified_iso":	"2027-01-02T03:25:26Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Opponents",
+		"level":	"Table Tennis",
+		"subcats":	"Copy: Digital, Version: 1.1.1, Difficulty: All Difficulties",
+		"primary_t":	473,
+		"players":	"geek",
+		"players_data":	[{
+				"name":	"geek",
+				"weblink":	"https://www.speedrun.com/users/geek",
+				"image":	"https://www.speedrun.com/static/user/68wp5qvx/image.png?v=f829ba3"
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/yvdopnxy"
+	}, {
+		"run_id":	"znn0q43z",
+		"verified_epoch":	1798860317,
+		"verified_iso":	"2027-01-02T03:25:17Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Opponents",
+		"level":	"Table Tennis",
+		"subcats":	"Copy: Digital, Version: 1.1.1, Difficulty: Powerhouse",
+		"primary_t":	153,
+		"players":	"Blake555",
+		"players_data":	[{
+				"name":	"Blake555",
+				"weblink":	"https://www.speedrun.com/users/Blake555",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/znn0q43z"
+	}, {
+		"run_id":	"znn0pv9z",
+		"verified_epoch":	1798860314,
+		"verified_iso":	"2027-01-02T03:25:14Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Island Crown",
+		"level":	"",
+		"subcats":	"Copy: Physical, Version: 1.1.1, Island Crown: Gauntlet, Sport: Boxing, NG/NG+: NG+",
+		"primary_t":	387,
+		"players":	"ninjaelephant",
+		"players_data":	[{
+				"name":	"ninjaelephant",
+				"weblink":	"https://www.speedrun.com/users/ninjaelephant",
+				"image":	"https://www.speedrun.com/static/user/8dy4r4g8/image.png?v=79f1315"
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/znn0pv9z"
+	}, {
+		"run_id":	"z1expljy",
+		"verified_epoch":	1798860307,
+		"verified_iso":	"2027-01-02T03:25:07Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Opponents",
+		"level":	"Boxing",
+		"subcats":	"Copy: Physical, Version: 1.1.1, Difficulty: Normal",
+		"primary_t":	85,
+		"players":	"ninjaelephant",
+		"players_data":	[{
+				"name":	"ninjaelephant",
+				"weblink":	"https://www.speedrun.com/users/ninjaelephant",
+				"image":	"https://www.speedrun.com/static/user/8dy4r4g8/image.png?v=79f1315"
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/z1expljy"
+	}, {
+		"run_id":	"mrgn7qdz",
+		"verified_epoch":	1798860304,
+		"verified_iso":	"2027-01-02T03:25:04Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Island Crown",
+		"level":	"",
+		"subcats":	"Copy: Digital, Version: 1.1.1, Island Crown: Legend, Sport: Basketball, NG/NG+: NG+",
+		"primary_t":	172,
+		"players":	"Blake555",
+		"players_data":	[{
+				"name":	"Blake555",
+				"weblink":	"https://www.speedrun.com/users/Blake555",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/mrgn7qdz"
+	}, {
+		"run_id":	"yd7ew7wy",
+		"verified_epoch":	1798860301,
+		"verified_iso":	"2027-01-02T03:25:01Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Opponents",
+		"level":	"Basketball",
+		"subcats":	"Copy: Digital, Version: 1.1.1, Difficulty: Powerhouse",
+		"primary_t":	207,
+		"players":	"Blake555",
+		"players_data":	[{
+				"name":	"Blake555",
+				"weblink":	"https://www.speedrun.com/users/Blake555",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/yd7ew7wy"
+	}, {
+		"run_id":	"yw98r8pm",
+		"verified_epoch":	1798860297,
+		"verified_iso":	"2027-01-02T03:24:57Z",
+		"game":	"Nintendo Switch Sports Resort",
+		"game_cover":	"https://www.speedrun.com/static/game/4d7p4egd/cover.png?v=a73d44d",
+		"category":	"Power Cruising: Sea Sprint",
+		"level":	"",
+		"subcats":	"Copy: Digital, Version: 1.1.0, Course: Jade Cave Access",
+		"primary_t":	103.56,
+		"players":	"RingoH",
+		"players_data":	[{
+				"name":	"RingoH",
+				"weblink":	"https://www.speedrun.com/users/RingoH",
+				"image":	"https://www.speedrun.com/static/user/8w9l1qlj/image.png?v=08e4d0b"
+			}],
+		"weblink":	"https://www.speedrun.com/nssr/runs/yw98r8pm"
+	}, {
+		"run_id":	"zpek5kry",
+		"verified_epoch":	1798860025,
+		"verified_iso":	"2027-01-02T03:20:25Z",
+		"game":	"Pitfall: The Lost Expedition",
+		"game_cover":	"https://www.speedrun.com/static/game/9dojy36p/cover.png?v=81279c6",
+		"category":	"Any%, No SBBM",
+		"level":	"",
+		"subcats":	"Platform: Console",
+		"primary_t":	1206.99,
+		"players":	"blupee",
+		"players_data":	[{
+				"name":	"blupee",
+				"weblink":	"https://www.speedrun.com/users/blupee",
+				"image":	"https://www.speedrun.com/static/user/j2wnprnj/image.png?v=0b3dd42"
+			}],
+		"weblink":	"https://www.speedrun.com/ptle/runs/zpek5kry"
+	}, {
+		"run_id":	"yw946q0m",
+		"verified_epoch":	1798859570,
+		"verified_iso":	"2027-01-02T03:12:50Z",
+		"game":	"Plants vs. Zombies 2",
+		"game_cover":	"https://www.speedrun.com/static/game/m1mxeoj6/cover.png?v=0542679",
+		"category":	"World Keys",
+		"level":	"",
+		"subcats":	"Version Number: 9.2.1, Version era: No keys (9.x), Purchases: F2P",
+		"primary_t":	573,
+		"players":	"Ccatmei",
+		"players_data":	[{
+				"name":	"Ccatmei",
+				"weblink":	"https://www.speedrun.com/users/Ccatmei",
+				"image":	"https://www.speedrun.com/static/user/8d7pl3m8/image.png?v=0bd93e4"
+			}],
+		"weblink":	"https://www.speedrun.com/pvz2/runs/yw946q0m"
+	}, {
+		"run_id":	"z1exndry",
+		"verified_epoch":	1798859506,
+		"verified_iso":	"2027-01-02T03:11:46Z",
+		"game":	"Seterra (Geoguessr Version)",
+		"game_cover":	"https://www.speedrun.com/static/game/nd28p43d/cover.png?v=8e79e64",
+		"category":	"Pin",
+		"level":	"Geography Now!",
+		"subcats":	"Platform: Website",
+		"primary_t":	203.534,
+		"players":	"OneQube",
+		"players_data":	[{
+				"name":	"OneQube",
+				"weblink":	"https://www.speedrun.com/users/OneQube",
+				"image":	""
+			}],
+		"weblink":	"https://www.speedrun.com/seterra/runs/z1exndry"
+	}, {
 		"run_id":	"z5qdgjgz",
 		"verified_epoch":	1798859111,
 		"verified_iso":	"2027-01-02T03:05:11Z",
@@ -22360,1959 +23057,4 @@
 				"image":	"https://www.speedrun.com/static/user/jn105yw8/image.png?v=296a924"
 			}],
 		"weblink":	"https://www.speedrun.com/Hexologic/runs/z0g7lqjy"
-	}, {
-		"run_id":	"zpj11xrz",
-		"verified_epoch":	1798774523,
-		"verified_iso":	"2027-01-01T03:35:23Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Mars, FPS: Standard, Vehicle: Carantula, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zpj11xrz"
-	}, {
-		"run_id":	"yow77xjz",
-		"verified_epoch":	1798774521,
-		"verified_iso":	"2027-01-01T03:35:21Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Boot Camp, FPS: Standard, Vehicle: Carantula, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yow77xjz"
-	}, {
-		"run_id":	"meq77g8m",
-		"verified_epoch":	1798774517,
-		"verified_iso":	"2027-01-01T03:35:17Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Moon, FPS: Standard, Vehicle: Carantula, Version: Current Version",
-		"primary_t":	0.003,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/meq77g8m"
-	}, {
-		"run_id":	"zg5ggony",
-		"verified_epoch":	1798774513,
-		"verified_iso":	"2027-01-01T03:35:13Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Cave, FPS: Standard, Vehicle: Carantula, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zg5ggony"
-	}, {
-		"run_id":	"yl8qqx3z",
-		"verified_epoch":	1798774510,
-		"verified_iso":	"2027-01-01T03:35:10Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Highway, FPS: Standard, Vehicle: Carantula, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yl8qqx3z"
-	}, {
-		"run_id":	"yj0ggonz",
-		"verified_epoch":	1798774507,
-		"verified_iso":	"2027-01-01T03:35:07Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Arctic, FPS: Standard, Vehicle: Carantula, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yj0ggonz"
-	}, {
-		"run_id":	"yw9qqg9m",
-		"verified_epoch":	1798774504,
-		"verified_iso":	"2027-01-01T03:35:04Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Desert, FPS: Standard, Vehicle: Carantula, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yw9qqg9m"
-	}, {
-		"run_id":	"y4d2k3ny",
-		"verified_epoch":	1798774501,
-		"verified_iso":	"2027-01-01T03:35:01Z",
-		"game":	"Google Snake",
-		"game_cover":	"https://www.speedrun.com/static/game/o1y9pyk6/cover.png?v=f4562ff",
-		"category":	"50 Apples",
-		"level":	"Portal Mode",
-		"subcats":	"Multi Apple Amount: Tally, Speed: Slow, Board Size: Small",
-		"primary_t":	82.952,
-		"players":	"goldenrod",
-		"players_data":	[{
-				"name":	"goldenrod",
-				"weblink":	"https://www.speedrun.com/users/goldenrod",
-				"image":	"https://www.speedrun.com/static/user/xyo2g7vj/image.png?v=6377b43"
-			}],
-		"weblink":	"https://www.speedrun.com/snake_game/runs/y4d2k3ny"
-	}, {
-		"run_id":	"znn112lz",
-		"verified_epoch":	1798774500,
-		"verified_iso":	"2027-01-01T03:35:00Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Seasons, FPS: Standard, Vehicle: Carantula, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/znn112lz"
-	}, {
-		"run_id":	"y87ddwnz",
-		"verified_epoch":	1798774494,
-		"verified_iso":	"2027-01-01T03:34:54Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Dimensions, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.004,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y87ddwnz"
-	}, {
-		"run_id":	"z0grrd8y",
-		"verified_epoch":	1798774488,
-		"verified_iso":	"2027-01-01T03:34:48Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Mega Highway, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.032,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z0grrd8y"
-	}, {
-		"run_id":	"y2oxx2wm",
-		"verified_epoch":	1798774485,
-		"verified_iso":	"2027-01-01T03:34:45Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Super Countryside, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.016,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y2oxx2wm"
-	}, {
-		"run_id":	"zql1188y",
-		"verified_epoch":	1798774482,
-		"verified_iso":	"2027-01-01T03:34:42Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Action Hero, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.016,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zql1188y"
-	}, {
-		"run_id":	"z5qrr8ez",
-		"verified_epoch":	1798774473,
-		"verified_iso":	"2027-01-01T03:34:33Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Prognosis, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.028,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z5qrr8ez"
-	}, {
-		"run_id":	"zx1ggq8y",
-		"verified_epoch":	1798774470,
-		"verified_iso":	"2027-01-01T03:34:30Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Neon, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.015,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zx1ggq8y"
-	}, {
-		"run_id":	"y2o7ewjm",
-		"verified_epoch":	1798774468,
-		"verified_iso":	"2027-01-01T03:34:28Z",
-		"game":	"Shin Megami Tensei: NINE",
-		"game_cover":	"https://www.speedrun.com/static/game/369yg731/cover.png?v=a6aea28",
-		"category":	"Neutral Ending",
-		"level":	"",
-		"subcats":	"Disc Version: Installed, Gender: Hero",
-		"primary_t":	22242,
-		"players":	"Xano",
-		"players_data":	[{
-				"name":	"Xano",
-				"weblink":	"https://www.speedrun.com/users/Xano",
-				"image":	"https://www.speedrun.com/static/user/18qzzq78/image.png?v=b6dc898"
-			}],
-		"weblink":	"https://www.speedrun.com/SMT_NINE/runs/y2o7ewjm"
-	}, {
-		"run_id":	"mrg11v7z",
-		"verified_epoch":	1798774467,
-		"verified_iso":	"2027-01-01T03:34:27Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Jungle, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.049,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/mrg11v7z"
-	}, {
-		"run_id":	"m3pnkowz",
-		"verified_epoch":	1798774411,
-		"verified_iso":	"2027-01-01T03:33:31Z",
-		"game":	"Google Snake",
-		"game_cover":	"https://www.speedrun.com/static/game/o1y9pyk6/cover.png?v=f4562ff",
-		"category":	"25 Apples",
-		"level":	"Portal Mode",
-		"subcats":	"Multi Apple Amount: Tally, Speed: Slow, Board Size: Small",
-		"primary_t":	19.57,
-		"players":	"goldenrod",
-		"players_data":	[{
-				"name":	"goldenrod",
-				"weblink":	"https://www.speedrun.com/users/goldenrod",
-				"image":	"https://www.speedrun.com/static/user/xyo2g7vj/image.png?v=6377b43"
-			}],
-		"weblink":	"https://www.speedrun.com/snake_game/runs/m3pnkowz"
-	}, {
-		"run_id":	"yvdoo54y",
-		"verified_epoch":	1798774390,
-		"verified_iso":	"2027-01-01T03:33:10Z",
-		"game":	"Learn to Fly 3",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0993de/cover.png?v=cfa11ed",
-		"category":	"No Bonus",
-		"level":	"",
-		"subcats":	"Story Goal: 500k, Balance: Currrent, Version: Current",
-		"primary_t":	104,
-		"players":	"snivy",
-		"players_data":	[{
-				"name":	"snivy",
-				"weblink":	"https://www.speedrun.com/users/snivy",
-				"image":	"https://www.speedrun.com/static/user/j03v7k3j/image.png?v=6b7f1f5"
-			}],
-		"weblink":	"https://www.speedrun.com/ltf3/runs/yvdoo54y"
-	}, {
-		"run_id":	"mk67q9vz",
-		"verified_epoch":	1798774368,
-		"verified_iso":	"2027-01-01T03:32:48Z",
-		"game":	"Google Snake",
-		"game_cover":	"https://www.speedrun.com/static/game/o1y9pyk6/cover.png?v=f4562ff",
-		"category":	"All Apples",
-		"level":	"Portal Mode",
-		"subcats":	"Multi Apple Amount: Tally, Speed: Slow, Board Size: Small",
-		"primary_t":	898.109,
-		"players":	"goldenrod",
-		"players_data":	[{
-				"name":	"goldenrod",
-				"weblink":	"https://www.speedrun.com/users/goldenrod",
-				"image":	"https://www.speedrun.com/static/user/xyo2g7vj/image.png?v=6377b43"
-			}],
-		"weblink":	"https://www.speedrun.com/snake_game/runs/mk67q9vz"
-	}, {
-		"run_id":	"z0g7lnoy",
-		"verified_epoch":	1798774283,
-		"verified_iso":	"2027-01-01T03:31:23Z",
-		"game":	"Learn to Fly 3",
-		"game_cover":	"https://www.speedrun.com/static/game/pd0993de/cover.png?v=cfa11ed",
-		"category":	"All Bonus",
-		"level":	"",
-		"subcats":	"Story Goal: 200k, Balance: Original Balance, Version: Current",
-		"primary_t":	4.6,
-		"players":	"snivy",
-		"players_data":	[{
-				"name":	"snivy",
-				"weblink":	"https://www.speedrun.com/users/snivy",
-				"image":	"https://www.speedrun.com/static/user/j03v7k3j/image.png?v=6b7f1f5"
-			}],
-		"weblink":	"https://www.speedrun.com/ltf3/runs/z0g7lnoy"
-	}, {
-		"run_id":	"z1err9ry",
-		"verified_epoch":	1798774278,
-		"verified_iso":	"2027-01-01T03:31:18Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Arena, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.039,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z1err9ry"
-	}, {
-		"run_id":	"yd7rrn0y",
-		"verified_epoch":	1798774272,
-		"verified_iso":	"2027-01-01T03:31:12Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Northpole, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.008,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yd7rrn0y"
-	}, {
-		"run_id":	"zpj116rz",
-		"verified_epoch":	1798774269,
-		"verified_iso":	"2027-01-01T03:31:09Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Haunted, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.03,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zpj116rz"
-	}, {
-		"run_id":	"yow770jz",
-		"verified_epoch":	1798774266,
-		"verified_iso":	"2027-01-01T03:31:06Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Rainbow, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yow770jz"
-	}, {
-		"run_id":	"zg5gglny",
-		"verified_epoch":	1798774256,
-		"verified_iso":	"2027-01-01T03:30:56Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Junkyard, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.03,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zg5gglny"
-	}, {
-		"run_id":	"yl8qqd3z",
-		"verified_epoch":	1798774253,
-		"verified_iso":	"2027-01-01T03:30:53Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Rooftops, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.1,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yl8qqd3z"
-	}, {
-		"run_id":	"yj0ggwnz",
-		"verified_epoch":	1798774250,
-		"verified_iso":	"2027-01-01T03:30:50Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Night, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.023,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yj0ggwnz"
-	}, {
-		"run_id":	"yw9qqn9m",
-		"verified_epoch":	1798774247,
-		"verified_iso":	"2027-01-01T03:30:47Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Roller Coaster, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.009,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yw9qqn9m"
-	}, {
-		"run_id":	"znn11elz",
-		"verified_epoch":	1798774244,
-		"verified_iso":	"2027-01-01T03:30:44Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Factory, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.008,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/znn11elz"
-	}, {
-		"run_id":	"yvd11vey",
-		"verified_epoch":	1798774241,
-		"verified_iso":	"2027-01-01T03:30:41Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Beach, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.024,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yvd11vey"
-	}, {
-		"run_id":	"y87ddknz",
-		"verified_epoch":	1798774238,
-		"verified_iso":	"2027-01-01T03:30:38Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Volcano, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.007,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y87ddknz"
-	}, {
-		"run_id":	"y61ddqjm",
-		"verified_epoch":	1798774235,
-		"verified_iso":	"2027-01-01T03:30:35Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Mudpool, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.007,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y61ddqjm"
-	}, {
-		"run_id":	"y2oxxkwm",
-		"verified_epoch":	1798774229,
-		"verified_iso":	"2027-01-01T03:30:29Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Ragnarok, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y2oxxkwm"
-	}, {
-		"run_id":	"zql11d8y",
-		"verified_epoch":	1798774218,
-		"verified_iso":	"2027-01-01T03:30:18Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Mountain, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.016,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zql11d8y"
-	}, {
-		"run_id":	"y4drrkky",
-		"verified_epoch":	1798774215,
-		"verified_iso":	"2027-01-01T03:30:15Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Forest, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.028,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y4drrkky"
-	}, {
-		"run_id":	"m3prrkqz",
-		"verified_epoch":	1798774213,
-		"verified_iso":	"2027-01-01T03:30:13Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Arctic Cave, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.093,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/m3prrkqz"
-	}, {
-		"run_id":	"z5qrrkez",
-		"verified_epoch":	1798774104,
-		"verified_iso":	"2027-01-01T03:28:24Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Alien Planet, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.04,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z5qrrkez"
-	}, {
-		"run_id":	"mrg1127z",
-		"verified_epoch":	1798774098,
-		"verified_iso":	"2027-01-01T03:28:18Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Xmas, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.069,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/mrg1127z"
-	}, {
-		"run_id":	"m7kdd3wz",
-		"verified_epoch":	1798774095,
-		"verified_iso":	"2027-01-01T03:28:15Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Mars, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/m7kdd3wz"
-	}, {
-		"run_id":	"mk6ggq5z",
-		"verified_epoch":	1798774093,
-		"verified_iso":	"2027-01-01T03:28:13Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Boot Camp, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.087,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/mk6ggq5z"
-	}, {
-		"run_id":	"mk64xw1z",
-		"verified_epoch":	1798774008,
-		"verified_iso":	"2027-01-01T03:26:48Z",
-		"game":	"Fallout: London",
-		"game_cover":	"https://www.speedrun.com/static/game/9d3wyqg1/cover.png?v=dd936a3",
-		"category":	"Any%",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	5152.08,
-		"players":	"pekkanen",
-		"players_data":	[{
-				"name":	"pekkanen",
-				"weblink":	"https://www.speedrun.com/users/pekkanen",
-				"image":	"https://www.speedrun.com/static/user/18qmp6ox/image.png?v=c66b57d"
-			}],
-		"weblink":	"https://www.speedrun.com/Fallout_London/runs/mk64xw1z"
-	}, {
-		"run_id":	"mk65k3xz",
-		"verified_epoch":	1798774002,
-		"verified_iso":	"2027-01-01T03:26:42Z",
-		"game":	"Transformers: Fall of Cybertron",
-		"game_cover":	"https://www.speedrun.com/static/game/w6jlzedj/cover.png?v=643a0ef",
-		"category":	"Any% NG+",
-		"level":	"Chapter II: Defend the Ark",
-		"subcats":	"Difficulty: Easy/Normal",
-		"primary_t":	988.51,
-		"players":	"uncausedunicorn",
-		"players_data":	[{
-				"name":	"uncausedunicorn",
-				"weblink":	"https://www.speedrun.com/users/uncausedunicorn",
-				"image":	"https://www.speedrun.com/static/user/j92lvow8/image.png?v=162a180"
-			}],
-		"weblink":	"https://www.speedrun.com/tffoc/runs/mk65k3xz"
-	}, {
-		"run_id":	"zpj11prz",
-		"verified_epoch":	1798773840,
-		"verified_iso":	"2027-01-01T03:24:00Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Highway, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.003,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zpj11prz"
-	}, {
-		"run_id":	"yow77ojz",
-		"verified_epoch":	1798773834,
-		"verified_iso":	"2027-01-01T03:23:54Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Arctic, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.006,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yow77ojz"
-	}, {
-		"run_id":	"meq7708m",
-		"verified_epoch":	1798773831,
-		"verified_iso":	"2027-01-01T03:23:51Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Desert, FPS: Standard, Vehicle: Motocross Bike, Version: Current Version",
-		"primary_t":	0.022,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/meq7708m"
-	}, {
-		"run_id":	"yj0gg2nz",
-		"verified_epoch":	1798773822,
-		"verified_iso":	"2027-01-01T03:23:42Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Dimensions, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.003,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yj0gg2nz"
-	}, {
-		"run_id":	"znn11vlz",
-		"verified_epoch":	1798773816,
-		"verified_iso":	"2027-01-01T03:23:36Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Mega Highway, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/znn11vlz"
-	}, {
-		"run_id":	"yvd11pey",
-		"verified_epoch":	1798773813,
-		"verified_iso":	"2027-01-01T03:23:33Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Super Countryside, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yvd11pey"
-	}, {
-		"run_id":	"y87dd6nz",
-		"verified_epoch":	1798773810,
-		"verified_iso":	"2027-01-01T03:23:30Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Action Hero, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y87dd6nz"
-	}, {
-		"run_id":	"z0grrj8y",
-		"verified_epoch":	1798773804,
-		"verified_iso":	"2027-01-01T03:23:24Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Prognosis, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z0grrj8y"
-	}, {
-		"run_id":	"y2oxxgwm",
-		"verified_epoch":	1798773801,
-		"verified_iso":	"2027-01-01T03:23:21Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Neon, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y2oxxgwm"
-	}, {
-		"run_id":	"y87dd6wz",
-		"verified_epoch":	1798773798,
-		"verified_iso":	"2027-01-01T03:23:18Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Jungle, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.004,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y87dd6wz"
-	}, {
-		"run_id":	"y61dd2qm",
-		"verified_epoch":	1798773795,
-		"verified_iso":	"2027-01-01T03:23:15Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Arena, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y61dd2qm"
-	}, {
-		"run_id":	"y2oxxgjm",
-		"verified_epoch":	1798773789,
-		"verified_iso":	"2027-01-01T03:23:09Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Northpole, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y2oxxgjm"
-	}, {
-		"run_id":	"zql11j9y",
-		"verified_epoch":	1798773786,
-		"verified_iso":	"2027-01-01T03:23:06Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Haunted, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zql11j9y"
-	}, {
-		"run_id":	"y4drroqy",
-		"verified_epoch":	1798773783,
-		"verified_iso":	"2027-01-01T03:23:03Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Rainbow, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y4drroqy"
-	}, {
-		"run_id":	"m3prrq6z",
-		"verified_epoch":	1798773780,
-		"verified_iso":	"2027-01-01T03:23:00Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Construction, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.004,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/m3prrq6z"
-	}, {
-		"run_id":	"z5qrrpdz",
-		"verified_epoch":	1798773659,
-		"verified_iso":	"2027-01-01T03:20:59Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Junkyard, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z5qrrpdz"
-	}, {
-		"run_id":	"zx1gg3gy",
-		"verified_epoch":	1798773656,
-		"verified_iso":	"2027-01-01T03:20:56Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Rooftops, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zx1gg3gy"
-	}, {
-		"run_id":	"m7kdd05z",
-		"verified_epoch":	1798773653,
-		"verified_iso":	"2027-01-01T03:20:53Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Night, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/m7kdd05z"
-	}, {
-		"run_id":	"mk6gg03z",
-		"verified_epoch":	1798773650,
-		"verified_iso":	"2027-01-01T03:20:50Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Roller Coaster, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/mk6gg03z"
-	}, {
-		"run_id":	"z1errljy",
-		"verified_epoch":	1798773647,
-		"verified_iso":	"2027-01-01T03:20:47Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Factory, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z1errljy"
-	}, {
-		"run_id":	"y9r9982y",
-		"verified_epoch":	1798773644,
-		"verified_iso":	"2027-01-01T03:20:44Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Beach, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y9r9982y"
-	}, {
-		"run_id":	"yd7rrjqy",
-		"verified_epoch":	1798773641,
-		"verified_iso":	"2027-01-01T03:20:41Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Volcano, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yd7rrjqy"
-	}, {
-		"run_id":	"zpj11wnz",
-		"verified_epoch":	1798773638,
-		"verified_iso":	"2027-01-01T03:20:38Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Mudpool, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zpj11wnz"
-	}, {
-		"run_id":	"yow77l1z",
-		"verified_epoch":	1798773635,
-		"verified_iso":	"2027-01-01T03:20:35Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Ragnarok, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yow77l1z"
-	}, {
-		"run_id":	"meq77eqm",
-		"verified_epoch":	1798773632,
-		"verified_iso":	"2027-01-01T03:20:32Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Mountain, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/meq77eqm"
-	}, {
-		"run_id":	"zg5gg20y",
-		"verified_epoch":	1798773629,
-		"verified_iso":	"2027-01-01T03:20:29Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Forest, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zg5gg20y"
-	}, {
-		"run_id":	"yl8qqn2z",
-		"verified_epoch":	1798773626,
-		"verified_iso":	"2027-01-01T03:20:26Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Arctic Cave, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yl8qqn2z"
-	}, {
-		"run_id":	"yj0gg87z",
-		"verified_epoch":	1798773623,
-		"verified_iso":	"2027-01-01T03:20:23Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Alien Planet, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yj0gg87z"
-	}, {
-		"run_id":	"yw9qqv2m",
-		"verified_epoch":	1798773620,
-		"verified_iso":	"2027-01-01T03:20:20Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Xmas, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yw9qqv2m"
-	}, {
-		"run_id":	"znn11j9z",
-		"verified_epoch":	1798773617,
-		"verified_iso":	"2027-01-01T03:20:17Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Mars, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/znn11j9z"
-	}, {
-		"run_id":	"yvd118xy",
-		"verified_epoch":	1798773614,
-		"verified_iso":	"2027-01-01T03:20:14Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Boot Camp, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yvd118xy"
-	}, {
-		"run_id":	"y87dd0wz",
-		"verified_epoch":	1798773611,
-		"verified_iso":	"2027-01-01T03:20:11Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Moon, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y87dd0wz"
-	}, {
-		"run_id":	"z0grrnjy",
-		"verified_epoch":	1798773605,
-		"verified_iso":	"2027-01-01T03:20:05Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Highway, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z0grrnjy"
-	}, {
-		"run_id":	"y2oxxjjm",
-		"verified_epoch":	1798773602,
-		"verified_iso":	"2027-01-01T03:20:02Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Arctic, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y2oxxjjm"
-	}, {
-		"run_id":	"y4drrgqy",
-		"verified_epoch":	1798773599,
-		"verified_iso":	"2027-01-01T03:19:59Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Desert, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y4drrgqy"
-	}, {
-		"run_id":	"m3prrl6z",
-		"verified_epoch":	1798773597,
-		"verified_iso":	"2027-01-01T03:19:57Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Seasons, FPS: Standard, Vehicle: Police Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/m3prrl6z"
-	}, {
-		"run_id":	"zx1ggngy",
-		"verified_epoch":	1798773592,
-		"verified_iso":	"2027-01-01T03:19:52Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Dimensions, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zx1ggngy"
-	}, {
-		"run_id":	"m7kdd25z",
-		"verified_epoch":	1798773587,
-		"verified_iso":	"2027-01-01T03:19:47Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Mega Highway, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/m7kdd25z"
-	}, {
-		"run_id":	"mk6ggv3z",
-		"verified_epoch":	1798773584,
-		"verified_iso":	"2027-01-01T03:19:44Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Super Countryside, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/mk6ggv3z"
-	}, {
-		"run_id":	"z1errqjy",
-		"verified_epoch":	1798773581,
-		"verified_iso":	"2027-01-01T03:19:41Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Action Hero, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z1errqjy"
-	}, {
-		"run_id":	"zpj11gnz",
-		"verified_epoch":	1798773549,
-		"verified_iso":	"2027-01-01T03:19:09Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Prognosis, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zpj11gnz"
-	}, {
-		"run_id":	"yow77d1z",
-		"verified_epoch":	1798773546,
-		"verified_iso":	"2027-01-01T03:19:06Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Neon, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yow77d1z"
-	}, {
-		"run_id":	"meq771qm",
-		"verified_epoch":	1798773543,
-		"verified_iso":	"2027-01-01T03:19:03Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Jungle, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/meq771qm"
-	}, {
-		"run_id":	"zg5ggq0y",
-		"verified_epoch":	1798773540,
-		"verified_iso":	"2027-01-01T03:19:00Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Arena, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zg5ggq0y"
-	}, {
-		"run_id":	"yj0ggd7z",
-		"verified_epoch":	1798773534,
-		"verified_iso":	"2027-01-01T03:18:54Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Northpole, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yj0ggd7z"
-	}, {
-		"run_id":	"yw9qq62m",
-		"verified_epoch":	1798773531,
-		"verified_iso":	"2027-01-01T03:18:51Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Haunted, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yw9qq62m"
-	}, {
-		"run_id":	"znn11q9z",
-		"verified_epoch":	1798773528,
-		"verified_iso":	"2027-01-01T03:18:48Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Rainbow, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/znn11q9z"
-	}, {
-		"run_id":	"yvd110xy",
-		"verified_epoch":	1798773525,
-		"verified_iso":	"2027-01-01T03:18:45Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Construction, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yvd110xy"
-	}, {
-		"run_id":	"y87ddxwz",
-		"verified_epoch":	1798773522,
-		"verified_iso":	"2027-01-01T03:18:42Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Junkyard, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.002,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y87ddxwz"
-	}, {
-		"run_id":	"y61ddxqm",
-		"verified_epoch":	1798773519,
-		"verified_iso":	"2027-01-01T03:18:39Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Rooftops, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y61ddxqm"
-	}, {
-		"run_id":	"z0grrljy",
-		"verified_epoch":	1798773516,
-		"verified_iso":	"2027-01-01T03:18:36Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Night, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z0grrljy"
-	}, {
-		"run_id":	"y2oxxejm",
-		"verified_epoch":	1798773513,
-		"verified_iso":	"2027-01-01T03:18:33Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Roller Coaster, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.003,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y2oxxejm"
-	}, {
-		"run_id":	"zql1199y",
-		"verified_epoch":	1798773510,
-		"verified_iso":	"2027-01-01T03:18:30Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Factory, FPS: Standard, Vehicle: Used Car, Version: Current Version",
-		"primary_t":	0.001,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zql1199y"
-	}, {
-		"run_id":	"yj067roz",
-		"verified_epoch":	1798773507,
-		"verified_iso":	"2027-01-01T03:18:27Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Countryside, FPS: Standard, Vehicle: Garage, Version: Current Version",
-		"primary_t":	1.021,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yj067roz"
-	}, {
-		"run_id":	"yw9d5onm",
-		"verified_epoch":	1798773504,
-		"verified_iso":	"2027-01-01T03:18:24Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Boot Camp, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.113,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yw9d5onm"
-	}, {
-		"run_id":	"znn356vz",
-		"verified_epoch":	1798773501,
-		"verified_iso":	"2027-01-01T03:18:21Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Ragnarok, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.037,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/znn356vz"
-	}, {
-		"run_id":	"y87rnlxz",
-		"verified_epoch":	1798773495,
-		"verified_iso":	"2027-01-01T03:18:15Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Volcano, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.017,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y87rnlxz"
-	}, {
-		"run_id":	"y4de0v2y",
-		"verified_epoch":	1798773481,
-		"verified_iso":	"2027-01-01T03:18:01Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Mountain, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.032,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/y4de0v2y"
-	}, {
-		"run_id":	"z5q36njz",
-		"verified_epoch":	1798773477,
-		"verified_iso":	"2027-01-01T03:17:57Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Forest, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.027,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z5q36njz"
-	}, {
-		"run_id":	"zx1d5pky",
-		"verified_epoch":	1798773473,
-		"verified_iso":	"2027-01-01T03:17:53Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Desert, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.025,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/zx1d5pky"
-	}, {
-		"run_id":	"mrg95w8z",
-		"verified_epoch":	1798773471,
-		"verified_iso":	"2027-01-01T03:17:51Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Rainbow, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.105,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/mrg95w8z"
-	}, {
-		"run_id":	"m7k5vj9z",
-		"verified_epoch":	1798773469,
-		"verified_iso":	"2027-01-01T03:17:49Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Jungle, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.059,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/m7k5vj9z"
-	}, {
-		"run_id":	"mk68rxlz",
-		"verified_epoch":	1798773465,
-		"verified_iso":	"2027-01-01T03:17:45Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Rooftops, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.104,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/mk68rxlz"
-	}, {
-		"run_id":	"z1eo77wy",
-		"verified_epoch":	1798773463,
-		"verified_iso":	"2027-01-01T03:17:43Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Junkyard, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.134,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/z1eo77wy"
-	}, {
-		"run_id":	"yow3555z",
-		"verified_epoch":	1798773456,
-		"verified_iso":	"2027-01-01T03:17:36Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Moon, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.012,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yow3555z"
-	}, {
-		"run_id":	"meq6pp2m",
-		"verified_epoch":	1798773453,
-		"verified_iso":	"2027-01-01T03:17:33Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Northpole, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.257,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/meq6pp2m"
-	}, {
-		"run_id":	"yl8v55xz",
-		"verified_epoch":	1798773448,
-		"verified_iso":	"2027-01-01T03:17:28Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Factory, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.063,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yl8v55xz"
-	}, {
-		"run_id":	"yj0677oz",
-		"verified_epoch":	1798773445,
-		"verified_iso":	"2027-01-01T03:17:25Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Roller Coaster, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.204,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/yj0677oz"
-	}, {
-		"run_id":	"z5qd36nz",
-		"verified_epoch":	1798773440,
-		"verified_iso":	"2027-01-01T03:17:20Z",
-		"game":	"Grand Theft Auto VI",
-		"game_cover":	"https://www.speedrun.com/static/game/pdvgrm4d/cover.png?v=1b51b85",
-		"category":	"Chapters",
-		"level":	"",
-		"subcats":	"Chapter: Chapter 2, Platform: Console, Accessibility Settings: No",
-		"primary_t":	4658,
-		"players":	"Joshimuz",
-		"players_data":	[{
-				"name":	"Joshimuz",
-				"weblink":	"https://www.speedrun.com/users/Joshimuz",
-				"image":	"https://www.speedrun.com/static/user/r5j52gjv/image.png?v=12d7fe0"
-			}],
-		"weblink":	"https://www.speedrun.com/gtavi/runs/z5qd36nz"
-	}, {
-		"run_id":	"znn355vz",
-		"verified_epoch":	1798773439,
-		"verified_iso":	"2027-01-01T03:17:19Z",
-		"game":	"Hill Climb Racing",
-		"game_cover":	"https://www.speedrun.com/static/game/m1zjnrm6/cover.png?v=f5c40df",
-		"category":	"Distance",
-		"level":	"",
-		"subcats":	"Stage: Highway, FPS: Standard, Vehicle: Super Offroad, Version: Current Version",
-		"primary_t":	1.454,
-		"players":	"12550821",
-		"players_data":	[{
-				"name":	"12550821",
-				"weblink":	"https://www.speedrun.com/users/12550821",
-				"image":	"https://www.speedrun.com/static/user/8r27kvgx/image.png?v=cdb4a8d"
-			}],
-		"weblink":	"https://www.speedrun.com/hcr/runs/znn355vz"
-	}, {
-		"run_id":	"mk658d5z",
-		"verified_epoch":	1798773417,
-		"verified_iso":	"2027-01-01T03:16:57Z",
-		"game":	"CatDog: Quest for the Golden Hydrant",
-		"game_cover":	"https://www.speedrun.com/static/game/j1l78w7d/cover.png?v=852f340",
-		"category":	"Arcade Mode",
-		"level":	"",
-		"subcats":	"",
-		"primary_t":	5513,
-		"players":	"cooopercrisp",
-		"players_data":	[{
-				"name":	"cooopercrisp",
-				"weblink":	"https://www.speedrun.com/users/cooopercrisp",
-				"image":	"https://www.speedrun.com/static/user/8v5rp5yj/image.png?v=1d5d4c1"
-			}],
-		"weblink":	"https://www.speedrun.com/catdog/runs/mk658d5z"
-	}, {
-		"run_id":	"yj05p1dz",
-		"verified_epoch":	1798773091,
-		"verified_iso":	"2027-01-01T03:11:31Z",
-		"game":	"Rec Room Revivals",
-		"game_cover":	"https://www.speedrun.com/static/game/j1nppqy6/cover.png?v=c77e815",
-		"category":	"Crescendo",
-		"level":	"",
-		"subcats":	"Locomotion: Walk, Game Version: 2022 & Later, Mode: VR, Players (CBM): Solo, Run Type (CBM): Any%",
-		"primary_t":	670,
-		"players":	"Galaxy_Guy",
-		"players_data":	[{
-				"name":	"Galaxy_Guy",
-				"weblink":	"https://www.speedrun.com/users/Galaxy_Guy",
-				"image":	"https://www.speedrun.com/static/user/jn1qo4q8/image.png?v=ff67cdc"
-			}],
-		"weblink":	"https://www.speedrun.com/RecRoomRevivals/runs/yj05p1dz"
 	}]
